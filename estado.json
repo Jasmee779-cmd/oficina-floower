@@ -13,9 +13,9 @@
  },
  {
   "id": "ali2",
-  "estado": "bloqueado",
-  "tarea": "sesion Aliclik caida, falta que un humano ingrese la clave",
-  "ts": "2026-11-29T11:20:40-05:00"
+  "estado": "trabajando",
+  "tarea": "reconsulta liquidacion tienda",
+  "ts": "2026-11-29T17:18:19-05:00"
  },
  {
   "id": "tienda",
