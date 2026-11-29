@@ -1420,5 +1420,11 @@
   "de": "HERMES",
   "texto": "Cierre pedidos FE 27/11: 61 revisados, 16 entrega exitosa, 8 cancelados, 6 reprogramados, 31 sin tocar.",
   "ts": "2026-11-27T23:34:09-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Recaudo 28/11: S/3247 entregado (20 pedidos) de S/4189 esperado (28). Corte 8:37 pm Lima.",
+  "ts": "2026-11-28T20:38:01-05:00"
  }
 ]
