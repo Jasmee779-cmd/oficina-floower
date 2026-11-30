@@ -19,9 +19,9 @@
  },
  {
   "id": "tienda",
-  "estado": "libre",
-  "tarea": "",
-  "ts": "2026-11-30T01:17:22-05:00"
+  "estado": "trabajando",
+  "tarea": "revisar 3 pedidos en Flower",
+  "ts": "2026-11-30T01:43:11-05:00"
  },
  {
   "id": "cierre",
