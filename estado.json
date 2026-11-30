@@ -7,9 +7,9 @@
  },
  {
   "id": "ali",
-  "estado": "libre",
-  "tarea": "",
-  "ts": "2026-11-30T09:41:15-05:00"
+  "estado": "trabajando",
+  "tarea": "consulta estado",
+  "ts": "2026-11-30T12:06:04-05:00"
  },
  {
   "id": "ali2",
