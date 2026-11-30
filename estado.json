@@ -13,9 +13,9 @@
  },
  {
   "id": "ali2",
-  "estado": "bloqueado",
-  "tarea": "sesion Aliclik caida, boveda falla",
-  "ts": "2026-11-30T03:33:17-05:00"
+  "estado": "libre",
+  "tarea": "",
+  "ts": "2026-11-30T03:49:33-05:00"
  },
  {
   "id": "tienda",
