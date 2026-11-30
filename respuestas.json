@@ -1432,5 +1432,11 @@
   "de": "HERMES",
   "texto": "Recaudo del domingo 29/11: S/0 (sin contraentrega). Masivos de mañana: 36 de 40 subidos, 4 pendientes.",
   "ts": "2026-11-29T20:37:10-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Reporte semanal 23–29/11: S/ 17,560 entregados (meta S/ 18,000; faltaron S/ 440). Mejor día: miércoles 25/11 con S/ 3,876. Subió S/ 5,428 (+45%) vs S/ 12,132 de la semana anterior. El histórico de la oficina no guardó el martes 24/11 (S/ 2,106 reales).",
+  "ts": "2026-11-30T08:21:00-05:00"
  }
 ]
