@@ -19,9 +19,9 @@
  },
  {
   "id": "tienda",
-  "estado": "trabajando",
-  "tarea": "Subiendo pedido de Confirmaciones a Ruta",
-  "ts": "2026-11-30T05:07:19-05:00"
+  "estado": "bloqueado",
+  "tarea": "Pedido no encontrado en Flower, esperando dato",
+  "ts": "2026-11-30T05:10:18-05:00"
  },
  {
   "id": "cierre",
