@@ -19,9 +19,9 @@
  },
  {
   "id": "tienda",
-  "estado": "bloqueado",
-  "tarea": "Pedido no encontrado en Flower, esperando dato",
-  "ts": "2026-11-30T05:10:18-05:00"
+  "estado": "libre",
+  "tarea": "",
+  "ts": "2026-11-30T05:10:46-05:00"
  },
  {
   "id": "cierre",
