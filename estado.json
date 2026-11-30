@@ -13,9 +13,9 @@
  },
  {
   "id": "ali2",
-  "estado": "bloqueado",
-  "tarea": "sesion Aliclik caida, esperando clave y plantilla de masivos",
-  "ts": "2026-11-29T19:44:31-05:00"
+  "estado": "trabajando",
+  "tarea": "reintentando ingreso a Aliclik",
+  "ts": "2026-11-29T20:13:35-05:00"
  },
  {
   "id": "tienda",
