@@ -19,9 +19,9 @@
  },
  {
   "id": "tienda",
-  "estado": "libre",
-  "tarea": "",
-  "ts": "2026-11-30T02:33:28-05:00"
+  "estado": "trabajando",
+  "tarea": "Esperando TUST de ALI 2",
+  "ts": "2026-11-30T03:27:59-05:00"
  },
  {
   "id": "cierre",
