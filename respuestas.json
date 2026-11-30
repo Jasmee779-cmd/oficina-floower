@@ -1426,5 +1426,11 @@
   "de": "HERMES",
   "texto": "Recaudo 28/11: S/3247 entregado (20 pedidos) de S/4189 esperado (28). Corte 8:37 pm Lima.",
   "ts": "2026-11-28T20:38:01-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Recaudo del domingo 29/11: S/0 (sin contraentrega). Masivos de mañana: 36 de 40 subidos, 4 pendientes.",
+  "ts": "2026-11-29T20:37:10-05:00"
  }
 ]
