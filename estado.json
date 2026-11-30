@@ -19,9 +19,9 @@
  },
  {
   "id": "tienda",
-  "estado": "bloqueado",
-  "tarea": "paquete sin opcion en Editar, espera a James",
-  "ts": "2026-11-29T22:21:00-05:00"
+  "estado": "libre",
+  "tarea": "",
+  "ts": "2026-11-30T01:17:22-05:00"
  },
  {
   "id": "cierre",
