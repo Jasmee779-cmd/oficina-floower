@@ -19,9 +19,9 @@
  },
  {
   "id": "tienda",
-  "estado": "trabajando",
-  "tarea": "Rebuscando pedido en Flower",
-  "ts": "2026-11-30T05:39:12-05:00"
+  "estado": "libre",
+  "tarea": "",
+  "ts": "2026-11-30T05:40:48-05:00"
  },
  {
   "id": "cierre",
