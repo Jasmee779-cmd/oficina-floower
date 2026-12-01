@@ -7,9 +7,9 @@
  },
  {
   "id": "ali",
-  "estado": "bloqueado",
-  "tarea": "esperando aprobacion",
-  "ts": "2026-11-30T12:37:46-05:00"
+  "estado": "trabajando",
+  "tarea": "masivos 01/12",
+  "ts": "2026-11-30T19:54:09-05:00"
  },
  {
   "id": "ali2",
