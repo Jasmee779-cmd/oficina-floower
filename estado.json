@@ -19,9 +19,9 @@
  },
  {
   "id": "tienda",
-  "estado": "bloqueado",
-  "tarea": "sin sesion Flower",
-  "ts": "2026-12-01T10:07:01-05:00"
+  "estado": "trabajando",
+  "tarea": "subir 3 pedidos a Ruta",
+  "ts": "2026-12-01T10:07:30-05:00"
  },
  {
   "id": "cierre",
