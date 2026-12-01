@@ -19,9 +19,9 @@
  },
  {
   "id": "tienda",
-  "estado": "libre",
-  "tarea": "",
-  "ts": "2026-12-01T10:37:41-05:00"
+  "estado": "trabajando",
+  "tarea": "subir pedido a Ruta",
+  "ts": "2026-12-01T11:02:35-05:00"
  },
  {
   "id": "cierre",
