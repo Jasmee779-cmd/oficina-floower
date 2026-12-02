@@ -7,9 +7,9 @@
  },
  {
   "id": "ali",
-  "estado": "trabajando",
-  "tarea": "liquidacion FE 01/12",
-  "ts": "2026-12-02T09:12:18-05:00"
+  "estado": "libre",
+  "tarea": "",
+  "ts": "2026-12-02T09:16:05-05:00"
  },
  {
   "id": "ali2",
