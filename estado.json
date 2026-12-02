@@ -19,9 +19,9 @@
  },
  {
   "id": "tienda",
-  "estado": "libre",
-  "tarea": "",
-  "ts": "2026-12-01T21:28:04-05:00"
+  "estado": "trabajando",
+  "tarea": "actualizando pedidos del día",
+  "ts": "2026-12-01T21:34:34-05:00"
  },
  {
   "id": "cierre",
