@@ -19,9 +19,9 @@
  },
  {
   "id": "tienda",
-  "estado": "bloqueado",
-  "tarea": "Pedido manual Diego Nación: falta saber el banco para guardar en Rotulados",
-  "ts": "2026-12-02T18:51:20-05:00"
+  "estado": "trabajando",
+  "tarea": "Reintentando pedido manual Diego Nación con Banco BCP",
+  "ts": "2026-12-02T18:51:40-05:00"
  },
  {
   "id": "cierre",
