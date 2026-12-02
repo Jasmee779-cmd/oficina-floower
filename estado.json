@@ -19,9 +19,9 @@
  },
  {
   "id": "tienda",
-  "estado": "trabajando",
-  "tarea": "subiendo pedido manual a Ruta",
-  "ts": "2026-12-01T20:01:19-05:00"
+  "estado": "bloqueado",
+  "tarea": "esperando decisión de coordenadas",
+  "ts": "2026-12-01T20:35:35-05:00"
  },
  {
   "id": "cierre",
