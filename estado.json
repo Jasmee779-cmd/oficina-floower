@@ -19,9 +19,9 @@
  },
  {
   "id": "tienda",
-  "estado": "trabajando",
-  "tarea": "Reintentando pedido manual Diego Nación con Banco BCP",
-  "ts": "2026-12-02T18:51:40-05:00"
+  "estado": "bloqueado",
+  "tarea": "Flower no guarda pedido manual Rotulados (Diego Nación); escalado a HERMES",
+  "ts": "2026-12-02T19:01:51-05:00"
  },
  {
   "id": "cierre",
