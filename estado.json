@@ -19,9 +19,9 @@
  },
  {
   "id": "tienda",
-  "estado": "libre",
-  "tarea": "",
-  "ts": "2026-12-02T19:55:11-05:00"
+  "estado": "trabajando",
+  "tarea": "Lista pedidos del día 02/12 para HERMES",
+  "ts": "2026-12-02T21:11:16-05:00"
  },
  {
   "id": "cierre",
