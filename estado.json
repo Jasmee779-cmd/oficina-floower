@@ -7,9 +7,9 @@
  },
  {
   "id": "ali",
-  "estado": "trabajando",
-  "tarea": "pedido manual GPS Cusco",
-  "ts": "2026-12-03T01:14:32-05:00"
+  "estado": "bloqueado",
+  "tarea": "espera decision almacen GPS",
+  "ts": "2026-12-03T01:17:58-05:00"
  },
  {
   "id": "ali2",
