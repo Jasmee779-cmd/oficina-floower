@@ -1450,5 +1450,11 @@
   "de": "HERMES",
   "texto": "Recaudo 01/12: S/ 2,973 entregados en 22 pedidos, de S/ 5,486 esperados en 38 (54.2%). Corte 8:34 p. m.",
   "ts": "2026-12-01T20:34:45-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Masivos FE 03/12: 32 subidos, 0 errores (S/5,079). Recaudo FE 02/12: entregado S/3,465 (24/32) de S/4,786 esperado.",
+  "ts": "2026-12-02T22:34:44-05:00"
  }
 ]
