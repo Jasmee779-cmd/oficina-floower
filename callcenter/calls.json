@@ -1,5 +1,5 @@
 {
-  "generado_lima": "2026-12-02 18:00:15 Lima (UTC-5)",
+  "generado_lima": "2026-12-03 17:55:43 Lima (UTC-5)",
   "estado_sistema": "En vivo — lote de confirmaciones reales (desde 25/11/2026 17:39 Lima)",
   "agente": {
     "id": "agent_0001m87br4eqf1nvrs7xcr875ys9",
@@ -26,7 +26,7 @@
     "saldo_nota": "Último dato conocido (25/11/2026)"
   },
   "kpis": {
-    "fecha_referencia_lima": "2026-12-02",
+    "fecha_referencia_lima": "2026-12-03",
     "hoy": {
       "total": 5,
       "conectables": 5,
@@ -39,23 +39,23 @@
       "monto_confirmado": 0
     },
     "semana": {
-      "total": 65,
-      "conectables": 62,
+      "total": 59,
+      "conectables": 57,
       "confirmadas": 1,
       "reprogramadas": 1,
       "canceladas": 1,
-      "no_contesta": 53,
-      "errores": 3,
+      "no_contesta": 46,
+      "errores": 2,
       "tasa_confirmacion_pct": 2,
       "monto_confirmado": 69.0
     },
     "total_historico": {
-      "total": 157,
-      "conectables": 144,
+      "total": 162,
+      "conectables": 149,
       "confirmadas": 12,
       "reprogramadas": 2,
       "canceladas": 5,
-      "no_contesta": 116,
+      "no_contesta": 119,
       "errores": 13,
       "tasa_confirmacion_pct": 8,
       "monto_confirmado": 1768.0
@@ -73,6 +73,350 @@
   },
   "cola": [],
   "llamadas": [
+    {
+      "id": "conv_4901m8z1pk75f9pspj06beyn7qt9",
+      "fecha_unix": 1796338327,
+      "fecha_iso": "2026-12-03",
+      "fecha_corta": "03/12/2026",
+      "hora_lima": "5:52:07 pm",
+      "fecha_hora_lima": "03/12/2026 5:52:07 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Miguel",
+      "celular": "+51 963 228 272",
+      "celular_digits": "51963228272",
+      "celular_mask": "+51 963 *** 272",
+      "celular_ult4": "8272",
+      "pedido_id": "39353",
+      "producto": "TVMax Pro ANTENA FULL HD 4K",
+      "monto_num": 69.0,
+      "monto_texto": "S/69",
+      "direccion": "—",
+      "fecha_entrega": "en 24 a 48 horas",
+      "ciudad": "Chavín de Huántar",
+      "agencia": "Shalom",
+      "tipo_envio": "RECORDATORIO_ADELANTO",
+      "envio_texto": "Shalom · Chavín de Huántar",
+      "acepta_adelanto": false,
+      "resultado": "RECORDATORIO",
+      "es_prueba": false,
+      "duracion_secs": 80,
+      "duracion_texto": "1 min 20 s",
+      "resumen": "El agente contactó al Sr. Miguel para confirmar un pedido de la Antena Digital TeVeProMax. Miguel indicó que se encontraba en San Marcos. El agente propuso el envío a San Marcos, Cajamarca, a través de la agencia Shalom, con un adelanto de 20 soles y el resto al recibir. Miguel solicitó posponer el pedido hasta el 20 de diciembre. El agente accedió, ofreció enviar los números de cuenta por WhatsApp y se comprometió a llamar el 20 de diciembre para coordinar el adelanto y el envío.",
+      "titulo": "Recordatorio de adelanto",
+      "es_recordatorio": true,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": "20 de diciembre",
+      "nota": "20 de diciembre",
+      "nueva_fecha": "20 de diciembre",
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.164,
+      "audio_url": "audio/conv_4901m8z1pk75f9pspj06beyn7qt9.mp3",
+      "transcripcion": [
+        {
+          "segundo": 2,
+          "rol": "agente",
+          "texto": "¿Qué tal, habla el señor Miguel? Le saluda..."
+        },
+        {
+          "segundo": 5,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 7,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido de la Antena Digital TeVeProMax, ¿correcto?"
+        },
+        {
+          "segundo": 13,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 15,
+          "rol": "agente",
+          "texto": "¿En qué ciudad y distrito se encuentra?"
+        },
+        {
+          "segundo": 20,
+          "rol": "cliente",
+          "texto": "Está por acá por San Marcos."
+        },
+        {
+          "segundo": 22,
+          "rol": "agente",
+          "texto": "Entendido, entonces el envío es para San Marcos, en Cajamarca. Se lo podemos enviar por la agencia Shalom, ubicada en el jirón Adolfo Amorín Bueno número ciento cuarenta, con un adelanto de veinte soles. Al llegar a la agencia cancela el restante descontando el adelanto. El pedido llega aproximadamente en veinticuatro a cuarenta y ocho horas después del envío. ¿Estaría bien?"
+        },
+        {
+          "segundo": 49,
+          "rol": "cliente",
+          "texto": "Y a partir de 20 de diciembre, un favor, señorita, ahorita estoy total agotado. Para eso mi pedido. Le hago un favor."
+        },
+        {
+          "segundo": 60,
+          "rol": "agente",
+          "texto": "Está bien, le enviaré los números de cuenta a su WhatsApp para que los tenga a la mano, y el veinte de diciembre le estaré devolviendo la llamada para que nos confirme su adelanto y poder gestionar su envío. Muchas gracias, Miguel. Que tenga un excelente día."
+        },
+        {
+          "segundo": 77,
+          "rol": "cliente",
+          "texto": "Gracias."
+        },
+        {
+          "segundo": 79,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 79,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió y esperé cinco segundos en silencio.]"
+        }
+      ]
+    },
+    {
+      "id": "conv_5601m8z1g8a5emmapjd0zssctmxw",
+      "fecha_unix": 1796338137,
+      "fecha_iso": "2026-12-03",
+      "fecha_corta": "03/12/2026",
+      "hora_lima": "5:48:57 pm",
+      "fecha_hora_lima": "03/12/2026 5:48:57 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Miguel",
+      "celular": "+51 963 228 272",
+      "celular_digits": "51963228272",
+      "celular_mask": "+51 963 *** 272",
+      "celular_ult4": "8272",
+      "pedido_id": "39353",
+      "producto": "TVMax Pro ANTENA FULL HD 4K",
+      "monto_num": 69.0,
+      "monto_texto": "S/69",
+      "direccion": "—",
+      "fecha_entrega": "en 24 a 48 horas",
+      "ciudad": "Chavín de Huántar",
+      "agencia": "Shalom",
+      "tipo_envio": "RECORDATORIO_ADELANTO",
+      "envio_texto": "Shalom · Chavín de Huántar",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 33,
+      "duracion_texto": "33 s",
+      "resumen": "La agente Sofía de FLOOWER contactó al Sr. Miguel para recordarle un adelanto pendiente de S/20 para su pedido de la Antena Digital TeVeProMax, solicitando el envío de la captura del Yape por WhatsApp. La llamada finalizó debido al silencio inicial del usuario.",
+      "titulo": "Recordatorio de adelanto",
+      "es_recordatorio": true,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.0378,
+      "audio_url": "audio/conv_5601m8z1g8a5emmapjd0zssctmxw.mp3",
+      "transcripcion": [
+        {
+          "segundo": 1,
+          "rol": "agente",
+          "texto": "¿Qué tal, habla el señor Miguel? Le saluda Sofía de FLOOWER, le llamaba para recordarle que tenía un adelanto pendiente de S/20 para enviar hoy su pedido de la Antena Digital TeVeProMax, y que solo falta que nos envíe por WhatsApp la captura del Yape de S/20."
+        },
+        {
+          "segundo": 31,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 32,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 32,
+          "rol": "sistema",
+          "texto": "[end_call: Silencio inicial tras el saludo automático.]"
+        }
+      ]
+    },
+    {
+      "id": "conv_6301m8z1d72nevnv1nmqgejdq4y8",
+      "fecha_unix": 1796338029,
+      "fecha_iso": "2026-12-03",
+      "fecha_corta": "03/12/2026",
+      "hora_lima": "5:47:09 pm",
+      "fecha_hora_lima": "03/12/2026 5:47:09 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Juan",
+      "celular": "+51 929 175 622",
+      "celular_digits": "51929175622",
+      "celular_mask": "+51 929 *** 622",
+      "celular_ult4": "5622",
+      "pedido_id": "39346",
+      "producto": "TVMax Pro ANTENA FULL HD 4K",
+      "monto_num": 69.0,
+      "monto_texto": "S/69",
+      "direccion": "—",
+      "fecha_entrega": "en 24 a 48 horas",
+      "ciudad": "Ilave",
+      "agencia": "Shalom",
+      "tipo_envio": "RECORDATORIO_ADELANTO",
+      "envio_texto": "Shalom · Ilave",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 28,
+      "duracion_texto": "28 s",
+      "resumen": "El agente de FLOOWER contactó al Sr. Juan para recordarle un adelanto pendiente de S/20 para su pedido de la Antena Digital TeVeProMax. La llamada finalizó porque el usuario permaneció en silencio tras el saludo inicial.",
+      "titulo": "Recordatorio de adelanto",
+      "es_recordatorio": true,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.0501,
+      "audio_url": "audio/conv_6301m8z1d72nevnv1nmqgejdq4y8.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Qué tal, señor Juan? Le saluda Sofía de FLOOWER, le llamaba para recordarle que tenía un adelanto pendiente de S/20 para enviar hoy su pedido de la Antena Digital TeVeProMax."
+        },
+        {
+          "segundo": 25,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 26,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 27,
+          "rol": "sistema",
+          "texto": "[end_call: Silencio inicial detectado tras el saludo automático.]"
+        }
+      ]
+    },
+    {
+      "id": "conv_7101m8z170mwfegax4byxymzb6sg",
+      "fecha_unix": 1796337795,
+      "fecha_iso": "2026-12-03",
+      "fecha_corta": "03/12/2026",
+      "hora_lima": "5:43:15 pm",
+      "fecha_hora_lima": "03/12/2026 5:43:15 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Juan",
+      "celular": "+51 929 175 622",
+      "celular_digits": "51929175622",
+      "celular_mask": "+51 929 *** 622",
+      "celular_ult4": "5622",
+      "pedido_id": "39346",
+      "producto": "TVMax Pro ANTENA FULL HD 4K",
+      "monto_num": 69.0,
+      "monto_texto": "S/69",
+      "direccion": "—",
+      "fecha_entrega": "en 24 a 48 horas",
+      "ciudad": "Ilave",
+      "agencia": "Shalom",
+      "tipo_envio": "RECORDATORIO_ADELANTO",
+      "envio_texto": "Shalom · Ilave",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Recordatorio de adelanto",
+      "es_recordatorio": true,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": []
+    },
+    {
+      "id": "conv_0101m8z1091dfbes4h4hes98t55a",
+      "fecha_unix": 1796337631,
+      "fecha_iso": "2026-12-03",
+      "fecha_corta": "03/12/2026",
+      "hora_lima": "5:40:31 pm",
+      "fecha_hora_lima": "03/12/2026 5:40:31 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Juan",
+      "celular": "+51 929 175 622",
+      "celular_digits": "51929175622",
+      "celular_mask": "+51 929 *** 622",
+      "celular_ult4": "5622",
+      "pedido_id": "39346",
+      "producto": "TVMax Pro ANTENA FULL HD 4K",
+      "monto_num": 69.0,
+      "monto_texto": "S/69",
+      "direccion": "—",
+      "fecha_entrega": "en 24 a 48 horas",
+      "ciudad": "Ilave",
+      "agencia": "Shalom",
+      "tipo_envio": "RECORDATORIO_ADELANTO",
+      "envio_texto": "Shalom · Ilave",
+      "acepta_adelanto": null,
+      "resultado": "RECORDATORIO",
+      "es_prueba": false,
+      "duracion_secs": 26,
+      "duracion_texto": "26 s",
+      "resumen": "El agente de FLOOWER contactó al Sr. Juan para recordarle un adelanto pendiente de S/20 para el envío de su pedido de la Antena Digital TeVeProMax. La llamada finalizó debido al silencio inicial del usuario.",
+      "titulo": "Recordatorio de adelanto",
+      "es_recordatorio": true,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.0368,
+      "audio_url": "audio/conv_0101m8z1091dfbes4h4hes98t55a.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Qué tal, señor Juan? Le saluda Sofía de FLOOWER, le llamaba para recordarle que tenía un adelanto pendiente de S/20 para enviar hoy su pedido de la Antena Digital TeVeProMax."
+        },
+        {
+          "segundo": 25,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 26,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 26,
+          "rol": "sistema",
+          "texto": "[end_call: Silencio inicial detectado tras el saludo automático.]"
+        }
+      ]
+    },
     {
       "id": "conv_0501m8wfgvmrefyb99eb1nc144c7",
       "fecha_unix": 1796252147,
