@@ -7,9 +7,9 @@
  },
  {
   "id": "ali",
-  "estado": "bloqueado",
-  "tarea": "espera decision almacen GPS",
-  "ts": "2026-12-03T01:17:58-05:00"
+  "estado": "trabajando",
+  "tarea": "masivo 1 fila 03/12",
+  "ts": "2026-12-03T01:28:50-05:00"
  },
  {
   "id": "ali2",
