@@ -1456,5 +1456,11 @@
   "de": "HERMES",
   "texto": "Masivos FE 03/12: 32 subidos, 0 errores (S/5,079). Recaudo FE 02/12: entregado S/3,465 (24/32) de S/4,786 esperado.",
   "ts": "2026-12-02T22:34:44-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Recaudo del 03/12: entregado S/4,153 (24 pedidos) de S/5,779 esperados (35 pedidos).",
+  "ts": "2026-12-03T20:34:46-05:00"
  }
 ]
