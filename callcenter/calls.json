@@ -1,5 +1,5 @@
 {
-  "generado_lima": "2026-12-05 17:47:59 Lima (UTC-5)",
+  "generado_lima": "2026-12-05 17:55:56 Lima (UTC-5)",
   "estado_sistema": "En vivo — lote de confirmaciones reales (desde 25/11/2026 17:39 Lima)",
   "agente": {
     "id": "agent_0001m87br4eqf1nvrs7xcr875ys9",
@@ -28,34 +28,34 @@
   "kpis": {
     "fecha_referencia_lima": "2026-12-05",
     "hoy": {
-      "total": 4,
-      "conectables": 4,
+      "total": 6,
+      "conectables": 6,
       "confirmadas": 0,
       "reprogramadas": 0,
       "canceladas": 0,
-      "no_contesta": 4,
+      "no_contesta": 6,
       "errores": 0,
       "tasa_confirmacion_pct": 0,
       "monto_confirmado": 0
     },
     "semana": {
-      "total": 50,
-      "conectables": 49,
+      "total": 52,
+      "conectables": 51,
       "confirmadas": 0,
       "reprogramadas": 0,
       "canceladas": 0,
-      "no_contesta": 43,
+      "no_contesta": 45,
       "errores": 1,
       "tasa_confirmacion_pct": 0,
       "monto_confirmado": 0
     },
     "total_historico": {
-      "total": 171,
-      "conectables": 158,
+      "total": 173,
+      "conectables": 160,
       "confirmadas": 12,
       "reprogramadas": 2,
       "canceladas": 5,
-      "no_contesta": 128,
+      "no_contesta": 130,
       "errores": 13,
       "tasa_confirmacion_pct": 8,
       "monto_confirmado": 1768.0
@@ -74,6 +74,136 @@
   "cola": [],
   "llamadas": [
     {
+      "id": "conv_8001m946jwmzfh3v5gyjtmv8jzh4",
+      "fecha_unix": 1796511215,
+      "fecha_iso": "2026-12-05",
+      "fecha_corta": "05/12/2026",
+      "hora_lima": "5:53:35 pm",
+      "fecha_hora_lima": "05/12/2026 5:53:35 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Abertano",
+      "celular": "+51 928 774 181",
+      "celular_digits": "51928774181",
+      "celular_mask": "+51 928 *** 181",
+      "celular_ult4": "4181",
+      "pedido_id": "39442",
+      "producto": "Antena Digital HD + Codificador TV Libre",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
+      "direccion": "—",
+      "fecha_entrega": "en 24 a 48 horas",
+      "ciudad": "Moche",
+      "agencia": "Shalom",
+      "tipo_envio": "RECORDATORIO_ADELANTO",
+      "envio_texto": "Shalom · Moche",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 37,
+      "duracion_texto": "37 s",
+      "resumen": "El agente de FLOOWER contactó al Sr. Abertano para recordarle un adelanto pendiente de S/20 para el envío de un kit de antena con decodificador, preguntando si ya había realizado el pago por Yape y a nombre de quién. El usuario no respondió, por lo que el agente finalizó la llamada.",
+      "titulo": "Recordatorio de adelanto",
+      "es_recordatorio": true,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.0631,
+      "audio_url": "audio/conv_8001m946jwmzfh3v5gyjtmv8jzh4.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Qué tal, señor Abertano? Le saluda Sofía de FLOOWER, le llamaba para recordarle que tenía un adelanto pendiente de S/20 para enviar hoy su pedido del kit de antena con decodificador. ¿Ya realizó hoy un Yape de S/20 hacia la 1:56 de la tarde? Si es así, ¿a nombre de quién salió?"
+        },
+        {
+          "segundo": 35,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 36,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 37,
+          "rol": "sistema",
+          "texto": "[end_call: El usuario no respondió tras el saludo inicial.]"
+        }
+      ]
+    },
+    {
+      "id": "conv_6101m946d86rfc3bmbq1wfervaj5",
+      "fecha_unix": 1796511056,
+      "fecha_iso": "2026-12-05",
+      "fecha_corta": "05/12/2026",
+      "hora_lima": "5:50:56 pm",
+      "fecha_hora_lima": "05/12/2026 5:50:56 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Abertano",
+      "celular": "+51 928 774 181",
+      "celular_digits": "51928774181",
+      "celular_mask": "+51 928 *** 181",
+      "celular_ult4": "4181",
+      "pedido_id": "39442",
+      "producto": "Antena Digital HD + Codificador TV Libre",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
+      "direccion": "—",
+      "fecha_entrega": "en 24 a 48 horas",
+      "ciudad": "Moche",
+      "agencia": "Shalom",
+      "tipo_envio": "RECORDATORIO_ADELANTO",
+      "envio_texto": "Shalom · Moche",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 38,
+      "duracion_texto": "38 s",
+      "resumen": "El agente contactó al Sr. Abertano para recordarle un adelanto pendiente de S/20 para un pedido de kit de antena y preguntó si ya había realizado un pago Yape, y a nombre de quién. El usuario no respondió, lo que llevó a la finalización de la llamada por silencio inicial.",
+      "titulo": "Recordatorio de adelanto",
+      "es_recordatorio": true,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.0638,
+      "audio_url": "audio/conv_6101m946d86rfc3bmbq1wfervaj5.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Qué tal, señor Abertano? Le saluda Sofía de FLOOWER, le llamaba para recordarle que tenía un adelanto pendiente de S/20 para enviar hoy su pedido del kit de antena con decodificador. ¿Ya realizó hoy un Yape de S/20 hacia la 1:56 de la tarde? Si es así, ¿a nombre de quién salió?"
+        },
+        {
+          "segundo": 36,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 37,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 37,
+          "rol": "sistema",
+          "texto": "[end_call: El usuario no respondió tras el saludo inicial, por lo que se considera silencio inicial.]"
+        }
+      ]
+    },
+    {
       "id": "conv_0301m9467hqhf2avtvdcnqgsg861",
       "fecha_unix": 1796510868,
       "fecha_iso": "2026-12-05",
@@ -82,29 +212,29 @@
       "fecha_hora_lima": "05/12/2026 5:47:48 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Abertano",
       "celular": "+51 928 774 181",
       "celular_digits": "51928774181",
       "celular_mask": "+51 928 *** 181",
       "celular_ult4": "4181",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
+      "pedido_id": "39442",
+      "producto": "Antena Digital HD + Codificador TV Libre",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
       "direccion": "—",
-      "fecha_entrega": "—",
-      "ciudad": "",
-      "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "fecha_entrega": "en 24 a 48 horas",
+      "ciudad": "Moche",
+      "agencia": "Shalom",
+      "tipo_envio": "RECORDATORIO_ADELANTO",
+      "envio_texto": "Shalom · Moche",
       "acepta_adelanto": null,
       "resultado": "NO CONTESTA",
       "es_prueba": false,
-      "duracion_secs": 0,
-      "duracion_texto": "0 s",
-      "resumen": "Sin resumen disponible.",
-      "titulo": "Llamada de confirmación",
-      "es_recordatorio": false,
+      "duracion_secs": 39,
+      "duracion_texto": "39 s",
+      "resumen": "El agente de FLOOWER contactó al señor Abertano para recordarle un adelanto pendiente de S/20 para el envío de un kit de antena con decodificador, preguntando si ya había realizado un pago por Yape y a nombre de quién. El usuario no respondió, por lo que el agente finalizó la llamada.",
+      "titulo": "Recordatorio de adelanto",
+      "es_recordatorio": true,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
       "nuevo_monto_texto": "",
@@ -112,10 +242,31 @@
       "nota": "",
       "nueva_fecha": null,
       "motivo_cancelacion": null,
-      "terminacion": "",
-      "costo_usd": 0.0,
-      "audio_url": null,
-      "transcripcion": []
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.0652,
+      "audio_url": "audio/conv_0301m9467hqhf2avtvdcnqgsg861.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Qué tal, señor Abertano? Le saluda Sofía de FLOOWER, le llamaba para recordarle que tenía un adelanto pendiente de S/20 para enviar hoy su pedido del kit de antena con decodificador. ¿Ya realizó hoy un Yape de S/20 hacia la 1:56 de la tarde? Si es así, ¿a nombre de quién salió?"
+        },
+        {
+          "segundo": 37,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 38,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 38,
+          "rol": "sistema",
+          "texto": "[end_call: El usuario no respondió tras el saludo inicial, se interpreta como silencio inicial según las instrucciones.]"
+        }
+      ]
     },
     {
       "id": "conv_7101m9464arte7zrj1scyk2vjqjx",
