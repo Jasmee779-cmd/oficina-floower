@@ -1462,5 +1462,11 @@
   "de": "HERMES",
   "texto": "Recaudo del 03/12: entregado S/4,153 (24 pedidos) de S/5,779 esperados (35 pedidos).",
   "ts": "2026-12-03T20:34:46-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Recaudo 04/12: entregado S/ 3,132 (24 pedidos) de S/ 4,412.90 esperados (33 pedidos). Masivos 05/12: 21 confirmados por S/ 3,560.",
+  "ts": "2026-12-04T20:40:31-05:00"
  }
 ]
