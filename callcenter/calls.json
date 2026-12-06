@@ -1,5 +1,5 @@
 {
-  "generado_lima": "2026-12-06 09:51:07 Lima (UTC-5)",
+  "generado_lima": "2026-12-06 09:57:16 Lima (UTC-5)",
   "estado_sistema": "En vivo — lote de confirmaciones reales (desde 25/11/2026 17:39 Lima)",
   "agente": {
     "id": "agent_0001m87br4eqf1nvrs7xcr875ys9",
@@ -28,36 +28,36 @@
   "kpis": {
     "fecha_referencia_lima": "2026-12-06",
     "hoy": {
-      "total": 20,
-      "conectables": 19,
+      "total": 22,
+      "conectables": 21,
       "confirmadas": 0,
       "reprogramadas": 0,
       "canceladas": 0,
-      "no_contesta": 19,
+      "no_contesta": 20,
       "errores": 1,
       "tasa_confirmacion_pct": 0,
       "monto_confirmado": 0
     },
     "semana": {
-      "total": 115,
-      "conectables": 114,
+      "total": 117,
+      "conectables": 116,
       "confirmadas": 3,
       "reprogramadas": 0,
       "canceladas": 2,
-      "no_contesta": 104,
+      "no_contesta": 105,
       "errores": 1,
       "tasa_confirmacion_pct": 3,
       "monto_confirmado": 467.9
     },
     "total_historico": {
-      "total": 243,
-      "conectables": 229,
+      "total": 245,
+      "conectables": 231,
       "confirmadas": 15,
       "reprogramadas": 2,
       "canceladas": 7,
-      "no_contesta": 194,
+      "no_contesta": 195,
       "errores": 14,
-      "tasa_confirmacion_pct": 7,
+      "tasa_confirmacion_pct": 6,
       "monto_confirmado": 2235.9
     }
   },
@@ -74,29 +74,29 @@
   "cola": [],
   "llamadas": [
     {
-      "id": "conv_3401m95xazprfterq69qyfwa6czy",
-      "fecha_unix": 1796568632,
+      "id": "conv_6401m95xnfvze8t9s9nzhhcftmch",
+      "fecha_unix": 1796568957,
       "fecha_iso": "2026-12-06",
       "fecha_corta": "06/12/2026",
-      "hora_lima": "9:50:32 am",
-      "fecha_hora_lima": "06/12/2026 9:50:32 am",
+      "hora_lima": "9:55:57 am",
+      "fecha_hora_lima": "06/12/2026 9:55:57 am",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
-      "celular": "+51 970 572 316",
-      "celular_digits": "51970572316",
-      "celular_mask": "+51 970 *** 316",
-      "celular_ult4": "2316",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
-      "direccion": "—",
-      "fecha_entrega": "—",
-      "ciudad": "",
+      "cliente": "Santiago",
+      "celular": "+51 958 608 844",
+      "celular_digits": "51958608844",
+      "celular_mask": "+51 958 *** 844",
+      "celular_ult4": "8844",
+      "pedido_id": "45144",
+      "producto": "Collar Libro Eterno",
+      "monto_num": 99.9,
+      "monto_texto": "S/99.90",
+      "direccion": "Aranguri 850, Santa Luzmila",
+      "fecha_entrega": "el lunes 7 de diciembre",
+      "ciudad": "Comas",
       "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Comas",
       "acepta_adelanto": null,
       "resultado": "NO CONTESTA",
       "es_prueba": false,
@@ -116,6 +116,206 @@
       "costo_usd": 0.0,
       "audio_url": null,
       "transcripcion": []
+    },
+    {
+      "id": "conv_3601m95xhw9cfssa94xn778rn9d9",
+      "fecha_unix": 1796568847,
+      "fecha_iso": "2026-12-06",
+      "fecha_corta": "06/12/2026",
+      "hora_lima": "9:54:07 am",
+      "fecha_hora_lima": "06/12/2026 9:54:07 am",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Manuel",
+      "celular": "+51 933 094 279",
+      "celular_digits": "51933094279",
+      "celular_mask": "+51 933 *** 279",
+      "celular_ult4": "4279",
+      "pedido_id": "45142",
+      "producto": "Collar Libro Eterno",
+      "monto_num": 99.9,
+      "monto_texto": "S/99.90",
+      "direccion": "Urb. Benjamín Doig Lossio Mz 2F Lt 18, La Perla, Callao",
+      "fecha_entrega": "el lunes 7 de diciembre",
+      "ciudad": "La Perla",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · La Perla",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 12,
+      "duracion_texto": "12 s",
+      "resumen": "El agente inició la conversación con un saludo. El usuario no respondió, lo que llevó al agente a finalizar la llamada debido a la falta de respuesta inicial.",
+      "titulo": "Saludo sin respuesta",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.0175,
+      "audio_url": "audio/conv_3601m95xhw9cfssa94xn778rn9d9.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 11,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 11,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 12,
+          "rol": "sistema",
+          "texto": "[end_call: El usuario no respondió tras el saludo inicial.]"
+        }
+      ]
+    },
+    {
+      "id": "conv_3401m95xazprfterq69qyfwa6czy",
+      "fecha_unix": 1796568632,
+      "fecha_iso": "2026-12-06",
+      "fecha_corta": "06/12/2026",
+      "hora_lima": "9:50:32 am",
+      "fecha_hora_lima": "06/12/2026 9:50:32 am",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Elvira",
+      "celular": "+51 970 572 316",
+      "celular_digits": "51970572316",
+      "celular_mask": "+51 970 *** 316",
+      "celular_ult4": "2316",
+      "pedido_id": "45141 y 45143",
+      "producto": "Collar Libro Eterno (pedido 45141, S/99.90) y brazalete de cuero Nudo Infinito A mi hijo (pedido 45143, S/109)",
+      "monto_num": 208.9,
+      "monto_texto": "S/208.90",
+      "direccion": "El Bucare 175, Camacho, entre la 3 y 4 de la Av. Las Palmeras",
+      "fecha_entrega": "el lunes 7 de diciembre",
+      "ciudad": "La Molina",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · La Molina",
+      "acepta_adelanto": null,
+      "resultado": "CONSULTA PENDIENTE",
+      "es_prueba": false,
+      "duracion_secs": 82,
+      "duracion_texto": "1 min 22 s",
+      "resumen": "El agente llamó para confirmar un pedido de un collar y un brazalete para La Molina. El usuario confirmó el pedido y la dirección, pero indicó que solo estaría disponible hasta las 10:30 a.m. del día de la entrega (lunes 7 de diciembre). Por ello, el agente decidió coordinar los detalles de la entrega por WhatsApp.",
+      "titulo": "Coordinar entrega WhatsApp",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.1264,
+      "audio_url": "audio/conv_3401m95xazprfterq69qyfwa6czy.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Aló, sí."
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "Hola, le llamo para confirmar su pedido del collar Libro Eterno y el brazalete de cuero Nudo Infinito A mi Hijo para La Molina, ¿correcto?"
+        },
+        {
+          "segundo": 15,
+          "rol": "cliente",
+          "texto": "¿Cómo?"
+        },
+        {
+          "segundo": 16,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido del collar Libro Eterno y el brazalete de cuero Nudo Infinito A mi Hijo para La Molina, ¿es correcto?"
+        },
+        {
+          "segundo": 26,
+          "rol": "cliente",
+          "texto": "Ya. Sí, sí, sí. ¿Para cuándo lo van a traer?"
+        },
+        {
+          "segundo": 31,
+          "rol": "agente",
+          "texto": "Su pedido está siendo alistado hoy para entregarse el lunes siete de diciembre. ¿Me confirma si los datos de entrega son correctos? La dirección es El Bucare ciento setenta y cinco, Camacho, entre la tres y cuatro de la avenida Las Palmeras, referencia avenida Las Palmeras, en La Molina."
+        },
+        {
+          "segundo": 50,
+          "rol": "cliente",
+          "texto": "Así es."
+        },
+        {
+          "segundo": 52,
+          "rol": "agente",
+          "texto": "Esté..."
+        },
+        {
+          "segundo": 52,
+          "rol": "cliente",
+          "texto": "Así es."
+        },
+        {
+          "segundo": 53,
+          "rol": "agente",
+          "texto": "Esté pendiente a su celular, el motorizado le escribirá por WhatsApp para coordinar la hora. ..."
+        },
+        {
+          "segundo": 59,
+          "rol": "cliente",
+          "texto": "No, señorita, yo voy a estar acá solamente hasta las 11:00 a.m. Perdón, hasta las-- perdón, hasta las 10:30 a.m."
+        },
+        {
+          "segundo": 68,
+          "rol": "agente",
+          "texto": "Entiendo, le..."
+        },
+        {
+          "segundo": 68,
+          "rol": "cliente",
+          "texto": "No sé a qué hora venga, señor, porque yo después ya no voy a estar acá, hasta en la noche."
+        },
+        {
+          "segundo": 74,
+          "rol": "agente",
+          "texto": "Entiendo, le escribiré por WhatsApp para coordinar los detalles. Que tenga un excelente día..."
+        },
+        {
+          "segundo": 79,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 81,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 81,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente tiene una duda sobre la hora de entrega y pidió coordinar, por lo que se finaliza la llamada para gestionar por WhatsApp. Se esperaron los cinco segundos de silencio tras la despedida.]"
+        }
+      ]
     },
     {
       "id": "conv_4901m95x7b2afx5syj43wg0eh4tr",
