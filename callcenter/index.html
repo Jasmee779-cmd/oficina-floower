@@ -359,6 +359,7 @@
     .pill-test { background: rgba(46, 200, 192, 0.14); color: #9eefe9; border: 1px solid rgba(46, 200, 192, 0.35); }
     .pill-info { background: rgba(255, 255, 255, 0.08); color: var(--soft); border: 1px solid var(--line); }
     .pill-rec { background: rgba(167, 139, 250, 0.16); color: #ddd6fe; border: 1px solid rgba(167, 139, 250, 0.38); }
+    .pill-pendiente { background: rgba(234, 179, 8, 0.14); color: #fde68a; border: 1px solid rgba(234, 179, 8, 0.32); }
     td.td-nota { max-width: 220px; white-space: normal; font-size: 12.5px; color: var(--text); line-height: 1.35; }
 
     /* Filters */
@@ -762,17 +763,20 @@
       padding: 6px 8px;
       gap: 4px;
       justify-content: space-around;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
     }
     .mobile-nav button {
-      flex: 1;
+      flex: 1 0 auto;
       background: transparent;
       border: 0;
       border-radius: 8px;
-      padding: 8px 2px;
+      padding: 8px 6px;
       font-size: 10.5px;
       font-weight: 700;
       color: var(--soft);
       cursor: pointer;
+      white-space: nowrap;
     }
     .mobile-nav button.active {
       background: var(--card);
@@ -826,6 +830,7 @@
         <button class="nav-btn active" data-tab="panel"><span>Panel</span><span class="dot"></span></button>
         <button class="nav-btn" data-tab="llamadas"><span>Llamadas</span><span id="navCount" class="nav-badge">0</span></button>
         <button class="nav-btn" data-tab="confirmados"><span>Confirmados</span><span id="confCount" class="nav-badge">0</span></button>
+        <button class="nav-btn" data-tab="seguimiento"><span>Seguimiento</span><span id="segCount" class="nav-badge">0</span></button>
         <button class="nav-btn" data-tab="cola"><span>Cola por llamar</span><span id="colaCount" class="nav-badge">0</span></button>
         <button class="nav-btn" data-tab="flujo"><span>Cómo funciona</span><span class="dot"></span></button>
         <button class="nav-btn" data-tab="agente"><span>Agente IA</span><span class="dot"></span></button>
@@ -949,7 +954,12 @@
           <div class="card-head">
             <div>
               <h2 class="card-title">Clientes confirmados</h2>
-              <div class="card-sub" id="confirmadosSub">CONFIRMADO, ADELANTO, REPROGRAMADO y CONSULTA PENDIENTE · sin llamadas de prueba</div>
+              <div class="card-sub" id="confirmadosSub">Contraentrega confirmada, o envío con adelanto ya pagado · solo los que están confirmados en la base de datos</div>
+            </div>
+            <div class="seg" id="confTipoSeg">
+              <button type="button" data-tipo="all" class="active">Todos</button>
+              <button type="button" data-tipo="contraentrega">Contraentrega</button>
+              <button type="button" data-tipo="envio">Envío</button>
             </div>
           </div>
           <div class="table-wrap">
@@ -961,14 +971,44 @@
                   <th>Celular</th>
                   <th>Pedido</th>
                   <th>Producto</th>
-                  <th class="td-num">Monto</th>
-                  <th>Agencia / Envío</th>
-                  <th>Resultado</th>
-                  <th>Audio</th>
+                  <th class="td-num">Total</th>
+                  <th>Destino</th>
+                  <th>Estado</th>
+                  <th>Entrega / Ruta</th>
                   <th>Nota</th>
                 </tr>
               </thead>
               <tbody id="confirmadosTbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB: SEGUIMIENTO -->
+      <section id="tab-seguimiento" hidden>
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2 class="card-title">Seguimiento</h2>
+              <div class="card-sub" id="seguimientoSub">Clientes pendientes: dijeron que sí pero aún no dan el adelanto, o no contestaron las 6 llamadas y ya se les envió WhatsApp</div>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Fecha (Lima)</th>
+                  <th>Cliente</th>
+                  <th>Celular</th>
+                  <th>Pedido</th>
+                  <th>Producto</th>
+                  <th class="td-num">Total</th>
+                  <th>Destino / agencia</th>
+                  <th>Pendiente</th>
+                  <th>Nota</th>
+                </tr>
+              </thead>
+              <tbody id="seguimientoTbody"></tbody>
             </table>
           </div>
         </div>
@@ -1118,6 +1158,7 @@
       <button class="active" data-tab="panel">Panel</button>
       <button data-tab="llamadas">Llamadas</button>
       <button data-tab="confirmados">Confirmados</button>
+      <button data-tab="seguimiento">Seguimiento</button>
       <button data-tab="cola">Cola</button>
       <button data-tab="flujo">Flujo</button>
       <button data-tab="agente">Agente</button>
@@ -1153,6 +1194,8 @@
     const SESSION_KEY = "floower_callcenter_unlocked_v1";
 
     let DATA = null;
+    let ESTADO = { confirmados: [], seguimiento: [] };
+    let confTipoFilter = "all";
     let currentRange = "hoy";
     let currentTab = "panel";
     let expandedGroups = new Set();
@@ -1319,6 +1362,13 @@
     async function loadCalls() {
       const resp = await fetch("calls.json?_=" + Date.now());
       DATA = await resp.json();
+      try {
+        const estadoResp = await fetch("seguimiento.json?_=" + Date.now());
+        if (estadoResp.ok) ESTADO = await estadoResp.json();
+        else ESTADO = { confirmados: [], seguimiento: [] };
+      } catch (err) {
+        ESTADO = { confirmados: [], seguimiento: [] };
+      }
       document.getElementById("syncStamp").textContent = "Actualizado: " + (DATA.generado_lima || "—");
       document.getElementById("statusBannerTxt").textContent = DATA.estado_sistema || "En prueba";
       document.getElementById("navCount").textContent = String((DATA.llamadas || []).length);
@@ -1327,6 +1377,7 @@
       renderRecent();
       renderCallsTable();
       renderConfirmados();
+      renderSeguimiento();
       renderCola();
       renderAgent();
     }
@@ -1949,31 +2000,180 @@
       return parts;
     }
 
+    function formatFechaCorta(iso) {
+      const s = String(iso || "").trim();
+      const m = s.match(/^(\d{4})-(\d{2})-(\d{2})/);
+      if (m) return `${Number(m[3])}/${m[2]}/${m[1]}`;
+      return s || "—";
+    }
+
+    function formatPedidoId(id) {
+      const s = String(id || "").trim();
+      if (!s || s === "—") return "—";
+      return s.startsWith("#") ? s : "#" + s;
+    }
+
+    function recordAsCall(r) {
+      const raw = String(r?.celular || r?.celular_digits || "").replace(/\D/g, "");
+      let shown = String(r?.celular_texto || "").trim();
+      if (!shown && raw) {
+        const d = raw.startsWith("51") && raw.length === 11 ? raw : raw.length === 9 ? "51" + raw : raw;
+        if (d.length === 11 && d.startsWith("51")) {
+          shown = `+51 ${d.slice(2, 5)} ${d.slice(5, 8)} ${d.slice(8)}`;
+        } else {
+          shown = raw.startsWith("51") ? "+" + raw : raw;
+        }
+      }
+      return { celular: shown || "—", celular_digits: raw };
+    }
+
+    function confirmadoBadge(tipo) {
+      if (tipo === "envio") return '<span class="pill pill-ok">CONFIRMADO ENVÍO</span>';
+      return '<span class="pill pill-ok">CONFIRMADO CONTRAENTREGA</span>';
+    }
+
+    function pendientePill(txt) {
+      const t = String(txt || "Pendiente").trim();
+      return `<span class="pill pill-pendiente">${esc(t)}</span>`;
+    }
+
+    function listaConfirmados() {
+      return Array.isArray(ESTADO?.confirmados) ? ESTADO.confirmados.slice() : [];
+    }
+
+    function listaSeguimiento() {
+      const confPhones = new Set(
+        listaConfirmados()
+          .map((r) => String(r.celular || "").replace(/\D/g, "").slice(-9))
+          .filter((x) => x.length === 9)
+      );
+      const confPeds = new Set(listaConfirmados().map((r) => String(r.pedido_id || "").replace(/^#/, "")));
+      return (Array.isArray(ESTADO?.seguimiento) ? ESTADO.seguimiento : []).filter((r) => {
+        const ped = String(r.pedido_id || "").replace(/^#/, "");
+        const phone = String(r.celular || "").replace(/\D/g, "").slice(-9);
+        if (ped && confPeds.has(ped)) return false;
+        if (phone && confPhones.has(phone)) return false;
+        return true;
+      });
+    }
+
+    function findCallIdForRecord(r) {
+      const ped = String(r?.pedido_id || "").replace(/^#/, "");
+      const phone = String(r?.celular || "").replace(/\D/g, "").slice(-9);
+      const list = DATA?.llamadas || [];
+      const hit = list.find((c) => {
+        if (c.es_prueba) return false;
+        const cPed = String(c.pedido_id || "").replace(/^#/, "");
+        if (ped && cPed && cPed === ped) return true;
+        const cPhone = String(c.celular_digits || c.celular || "").replace(/\D/g, "").slice(-9);
+        return phone && cPhone && cPhone === phone;
+      });
+      return hit?.id || "";
+    }
+
+    function estadoRowAttrs(r) {
+      const id = findCallIdForRecord(r);
+      return id ? ` class="click-row" data-id="${esc(id)}"` : "";
+    }
+
     function renderConfirmados() {
-      const groups = confirmedGroups();
+      const all = listaConfirmados();
+      const list =
+        confTipoFilter === "contraentrega" || confTipoFilter === "envio"
+          ? all.filter((r) => r.tipo === confTipoFilter)
+          : all;
+      const nCe = all.filter((r) => r.tipo === "contraentrega").length;
+      const nEn = all.filter((r) => r.tipo === "envio").length;
       const confCount = document.getElementById("confCount");
-      if (confCount) confCount.textContent = String(groups.length);
+      if (confCount) confCount.textContent = String(all.length);
       const sub = document.getElementById("confirmadosSub");
       if (sub) {
-        if (!groups.length) {
-          sub.textContent = "Aún no hay clientes en Confirmados (sin contar llamadas de prueba)";
+        if (!all.length) {
+          sub.textContent = "Aún no hay clientes confirmados en la base de datos";
         } else {
-          const bits = confirmadosBreakdown(groups);
+          const parts = [];
+          if (nCe) parts.push(nCe + (nCe === 1 ? " contraentrega" : " contraentrega"));
+          if (nEn) parts.push(nEn + (nEn === 1 ? " envío con adelanto pagado" : " envíos con adelanto pagado"));
+          else parts.push("ninguno con adelanto de envío pagado");
           sub.textContent =
-            groups.length +
+            all.length +
             " cliente" +
-            (groups.length === 1 ? "" : "s") +
-            (bits.length ? " · " + bits.join(" · ") : "") +
-            " · sin llamadas de prueba · toca una fila para ver intentos, audio y transcripción";
+            (all.length === 1 ? "" : "s") +
+            " confirmado" +
+            (all.length === 1 ? "" : "s") +
+            " en la base de datos · " +
+            parts.join(" · ");
         }
       }
       const tbody = document.getElementById("confirmadosTbody");
-      if (!groups.length) {
-        tbody.innerHTML = `<tr><td colspan="10" style="text-align:center;color:var(--soft);padding:24px">Aún no hay clientes en Confirmados (sin contar llamadas de prueba).</td></tr>`;
+      if (!list.length) {
+        const empty =
+          confTipoFilter === "envio"
+            ? "Hoy no hay clientes en CONFIRMADO ENVÍO. Esta etiqueta solo se usa cuando ya pagaron el adelanto."
+            : confTipoFilter === "contraentrega"
+            ? "No hay clientes en CONFIRMADO CONTRAENTREGA."
+            : "Aún no hay clientes confirmados en la base de datos.";
+        tbody.innerHTML = `<tr><td colspan="10" style="text-align:center;color:var(--soft);padding:24px">${empty}</td></tr>`;
         return;
       }
-      tbody.innerHTML = groups
-        .map((g) => (g.attempts.length === 1 ? confRowHtml(g.resultCall || g.latest) : confGroupHtml(g)))
+      tbody.innerHTML = list
+        .map((r) => {
+          const entrega = [r.fecha_entrega, r.ruta_id ? "Ruta ID " + r.ruta_id : ""]
+            .filter(Boolean)
+            .join(" · ") || "—";
+          return `
+        <tr${estadoRowAttrs(r)}>
+          <td style="white-space:nowrap">${esc(formatFechaCorta(r.fecha))}</td>
+          <td><strong>${esc(r.nombre || "—")}</strong></td>
+          <td>${phoneWithCopy(recordAsCall(r))}</td>
+          <td>${esc(formatPedidoId(r.pedido_id))}</td>
+          <td>${esc(r.producto || "—")}</td>
+          <td class="td-num">${esc(r.total || "—")}</td>
+          <td>${esc(r.destino || "—")}</td>
+          <td>${confirmadoBadge(r.tipo)}</td>
+          <td>${esc(entrega)}</td>
+          <td class="td-nota">${esc(r.nota || "—")}</td>
+        </tr>`;
+        })
+        .join("");
+    }
+
+    function renderSeguimiento() {
+      const list = listaSeguimiento();
+      const segCount = document.getElementById("segCount");
+      if (segCount) segCount.textContent = String(list.length);
+      const sub = document.getElementById("seguimientoSub");
+      if (sub) {
+        if (!list.length) {
+          sub.textContent = "No hay clientes en seguimiento";
+        } else {
+          sub.textContent =
+            list.length +
+            " cliente" +
+            (list.length === 1 ? "" : "s") +
+            " en seguimiento · aceptaron envío sin adelanto, o no contestaron y ya se les escribió por WhatsApp";
+        }
+      }
+      const tbody = document.getElementById("seguimientoTbody");
+      if (!list.length) {
+        tbody.innerHTML = `<tr><td colspan="9" style="text-align:center;color:var(--soft);padding:24px">No hay clientes en seguimiento.</td></tr>`;
+        return;
+      }
+      tbody.innerHTML = list
+        .map((r) => {
+          return `
+        <tr${estadoRowAttrs(r)}>
+          <td style="white-space:nowrap">${esc(formatFechaCorta(r.fecha))}</td>
+          <td><strong>${esc(r.nombre || "—")}</strong></td>
+          <td>${phoneWithCopy(recordAsCall(r))}</td>
+          <td>${esc(formatPedidoId(r.pedido_id))}</td>
+          <td>${esc(r.producto || "—")}</td>
+          <td class="td-num">${esc(r.total || "—")}</td>
+          <td>${esc(r.destino || "—")}</td>
+          <td>${pendientePill(r.pendiente)}</td>
+          <td class="td-nota">${esc(r.nota || "—")}</td>
+        </tr>`;
+        })
         .join("");
     }
 
@@ -2091,7 +2291,7 @@
 
     function switchTab(tab) {
       currentTab = tab;
-      ["panel", "llamadas", "confirmados", "cola", "flujo", "agente"].forEach((t) => {
+      ["panel", "llamadas", "confirmados", "seguimiento", "cola", "flujo", "agente"].forEach((t) => {
         document.getElementById("tab-" + t).hidden = t !== tab;
       });
       document.querySelectorAll("[data-tab]").forEach((btn) => {
@@ -2100,7 +2300,8 @@
       const titles = {
         panel: ["Panel general", "KPIs del día y últimos 7 días · hora Lima (UTC-5)"],
         llamadas: ["Historial de llamadas", "Buscador por nombre, celular o pedido · grabaciones y transcripciones"],
-        confirmados: ["Confirmados", "Clientes para revisar (CONFIRMADO, ADELANTO, REPROGRAMADO y CONSULTA PENDIENTE) · sin llamadas de prueba"],
+        confirmados: ["Confirmados", "Contraentrega confirmada, o envío con adelanto ya pagado · solo lo confirmado en la base de datos"],
+        seguimiento: ["Seguimiento", "Dijeron que sí pero aún no dan el adelanto, o no contestaron y ya se les envió WhatsApp"],
         cola: ["Cola por llamar", "Pedidos pendientes de confirmación"],
         flujo: ["Cómo funciona", "Ejecución paso a paso, decisiones tomadas y propuestas"],
         agente: ["Ficha del agente IA", "Configuración de FLOOWER Confirmaciones Voz y mejoras pendientes"],
@@ -2133,6 +2334,14 @@
         currentRange = btn.getAttribute("data-range");
         document.querySelectorAll("#kpiRangeSeg button").forEach((b) => b.classList.toggle("active", b === btn));
         renderKpis();
+      });
+    });
+
+    document.querySelectorAll("#confTipoSeg button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        confTipoFilter = btn.getAttribute("data-tipo") || "all";
+        document.querySelectorAll("#confTipoSeg button").forEach((b) => b.classList.toggle("active", b === btn));
+        renderConfirmados();
       });
     });
 

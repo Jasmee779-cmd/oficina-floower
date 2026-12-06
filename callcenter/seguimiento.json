@@ -1,0 +1,144 @@
+{
+  "actualizado_lima": "2026-12-05 22:15 Lima (UTC-5)",
+  "notas": "Listas del panel Confirmados y Seguimiento. Actualizar este archivo (no el HTML) cuando un cliente pague el adelanto, se confirme en base de datos o deje de necesitar seguimiento. tipo en confirmados: contraentrega | envio. Un cliente confirmado no debe repetirse en seguimiento. Los cancelados no entran en ninguna lista.",
+  "confirmados": [
+    {
+      "pedido_id": "45124",
+      "nombre": "Humberto Silva Rubio",
+      "celular": "51986628500",
+      "producto": "Collar A mi esposa proyección Te amo premium",
+      "total": "S/109",
+      "destino": "Av. San Felipe 1011 Dpto 202, Jesús María",
+      "tipo": "contraentrega",
+      "ruta_id": "10961",
+      "fecha_entrega": "lunes 7/12, 10:00 a. m. a 6:00 p. m.",
+      "fecha": "2026-12-05",
+      "nota": "Confirmado por llamada. Plantilla general, sin nombre grabado."
+    },
+    {
+      "pedido_id": "45121",
+      "nombre": "Rosario Del Pilar",
+      "celular": "51933543486",
+      "producto": "1 Rosa eterna + collar Trébol de la Suerte",
+      "total": "S/149",
+      "destino": "Los Flamencos 514, Santa Anita",
+      "tipo": "contraentrega",
+      "ruta_id": "10962",
+      "fecha_entrega": "miércoles 9/12, 10:00 a. m. a 6:00 p. m.",
+      "fecha": "2026-12-05",
+      "nota": "Confirmó por WhatsApp y pidió entrega el 9/12 (en lugar del lunes 7)."
+    }
+  ],
+  "seguimiento": [
+    {
+      "pedido_id": "45123",
+      "nombre": "Irma María Rafael Luján",
+      "celular": "51949657577",
+      "producto": "2 rosas eternas con collar «A mi hija»",
+      "total": "S/259",
+      "destino": "Shalom Calle Liverpool 329, Trujillo",
+      "pendiente": "Falta adelanto",
+      "fecha": "2026-12-05",
+      "nota": "Aceptó envío y adelanto S/20. Cuentas aún no enviadas. Saldo S/239."
+    },
+    {
+      "pedido_id": "45119",
+      "nombre": "Sara Gaby Llerena Callata",
+      "celular": "51997426106",
+      "producto": "Collar Libro Eterno",
+      "total": "S/99.90",
+      "destino": "Shalom Plaza La Tomilla, Av. Ramón Castilla 1000-B, Cayma",
+      "pendiente": "Dice que pagó, captura no verificada",
+      "fecha": "2026-12-05",
+      "nota": "Cuentas enviadas el 5/12 a las 9:16 p. m. El duplicado #45120 quedó REPETIDO. Pedido válido sigue en POR LLAMAR hasta validar el adelanto."
+    },
+    {
+      "pedido_id": "45125",
+      "nombre": "Aurora",
+      "celular": "51993484321",
+      "producto": "Brazalete cuero «A mi hijo» + pulsera Corazón Infinito «A mi hija»",
+      "total": "S/158.40",
+      "destino": "Calle Campo Verde 159, Urb. Campo Verde, La Molina",
+      "pendiente": "WhatsApp enviado, sin respuesta",
+      "fecha": "2026-12-05",
+      "nota": "No contestó 6/6. WhatsApp el 5/12 (7:44–7:45 p. m.). Contraentrega."
+    },
+    {
+      "pedido_id": "45126",
+      "nombre": "Armando Quispe Ruiz",
+      "celular": "51934902796",
+      "producto": "Rosa eterna y collar «A mi hija»",
+      "total": "S/149",
+      "destino": "Pasaje El Carmen, Pueblo Libre",
+      "pendiente": "WhatsApp enviado, sin respuesta",
+      "fecha": "2026-12-05",
+      "nota": "Ocupado 6/6. WhatsApp el 5/12 (8:44–8:47 p. m.). Contraentrega."
+    },
+    {
+      "pedido_id": "45116",
+      "nombre": "Salvador Lamas",
+      "celular": "51954031125",
+      "producto": "Anillo Cinco Emperadores + Pulsera Feng Shui Premium",
+      "total": "S/123",
+      "destino": "Shalom Tumán, Av. Chota 288, Sector Acapulco",
+      "pendiente": "WhatsApp enviado, sin respuesta",
+      "fecha": "2026-12-05",
+      "nota": "No contestó 6/6. WhatsApp el 5/12 (8:44–8:47 p. m.)."
+    },
+    {
+      "pedido_id": "45118",
+      "nombre": "Marlene Flores de Lazo de la Vega",
+      "celular": "51958793350",
+      "producto": "Anillo Pixiu x4 + Pulsera Feng Shui Premium",
+      "total": "S/258",
+      "destino": "Arequipa (José Luis Bustamante y Rivero)",
+      "pendiente": "WhatsApp enviado, sin respuesta",
+      "fecha": "2026-12-05",
+      "nota": "No contestó / buzón 6/6. WhatsApp el 5/12 (8:44–8:47 p. m.). Sin sede Shalom en ese distrito."
+    },
+    {
+      "pedido_id": "45122",
+      "nombre": "Carlos Enrique Cullanco Trillo",
+      "celular": "51957129575",
+      "producto": "Anillo Cinco Emperadores",
+      "total": "S/79",
+      "destino": "Shalom Prolongación Luis Massaro 247, Chincha Alta",
+      "pendiente": "WhatsApp enviado, sin respuesta",
+      "fecha": "2026-12-05",
+      "nota": "No contestó / buzón 6/6. WhatsApp el 5/12 (8:44–8:47 p. m.)."
+    },
+    {
+      "pedido_id": "45127",
+      "nombre": "Paquita Segura",
+      "celular": "51993896118",
+      "producto": "Collar Libro Eterno",
+      "total": "S/99.90",
+      "destino": "Shalom Pacasmayo Las Palmeras, Av. Panamericana mz. 023 lt. 003",
+      "pendiente": "WhatsApp enviado, sin respuesta",
+      "fecha": "2026-12-05",
+      "nota": "No contestó 6/6. WhatsApp el 5/12 (8:44–8:47 p. m.)."
+    },
+    {
+      "pedido_id": "39402",
+      "nombre": "Edwin Panocca",
+      "celular": "51974340741",
+      "producto": "Mini GPS",
+      "total": "S/89",
+      "destino": "Shalom Huancaro, Urb. Villa Unión F-1-B, Santiago – Cusco",
+      "pendiente": "Falta adelanto · recordatorio sin respuesta",
+      "fecha": "2026-12-05",
+      "nota": "Recordatorio de adelanto S/20: 4/12 Día 1 y 5/12 Día 2, no contestó. Sin captura."
+    },
+    {
+      "pedido_id": "39442",
+      "nombre": "Abertano Luna Benites",
+      "celular": "51928774181",
+      "producto": "Combo Antena + Codificador",
+      "total": "S/119",
+      "destino": "Shalom Moche",
+      "pendiente": "Falta adelanto · recordatorio sin respuesta",
+      "fecha": "2026-12-05",
+      "nota": "Recordatorio de adelanto S/20, Día 1 el 5/12 a las 5:30 p. m.: no habló (silencio). Sin captura. Hubo un Yape de las 13:56 sin respuesta del cliente."
+    }
+  ]
+}
