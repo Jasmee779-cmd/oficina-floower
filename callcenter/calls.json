@@ -1,5 +1,5 @@
 {
-  "generado_lima": "2026-12-05 20:10:47 Lima (UTC-5)",
+  "generado_lima": "2026-12-05 20:18:44 Lima (UTC-5)",
   "estado_sistema": "En vivo — lote de confirmaciones reales (desde 25/11/2026 17:39 Lima)",
   "agente": {
     "id": "agent_0001m87br4eqf1nvrs7xcr875ys9",
@@ -28,37 +28,37 @@
   "kpis": {
     "fecha_referencia_lima": "2026-12-05",
     "hoy": {
-      "total": 40,
-      "conectables": 40,
-      "confirmadas": 2,
+      "total": 44,
+      "conectables": 44,
+      "confirmadas": 3,
       "reprogramadas": 0,
       "canceladas": 2,
-      "no_contesta": 36,
+      "no_contesta": 39,
       "errores": 0,
-      "tasa_confirmacion_pct": 5,
-      "monto_confirmado": 368.0
+      "tasa_confirmacion_pct": 7,
+      "monto_confirmado": 467.9
     },
     "semana": {
-      "total": 86,
-      "conectables": 85,
-      "confirmadas": 2,
+      "total": 90,
+      "conectables": 89,
+      "confirmadas": 3,
       "reprogramadas": 0,
       "canceladas": 2,
-      "no_contesta": 75,
+      "no_contesta": 78,
       "errores": 1,
-      "tasa_confirmacion_pct": 2,
-      "monto_confirmado": 368.0
+      "tasa_confirmacion_pct": 3,
+      "monto_confirmado": 467.9
     },
     "total_historico": {
-      "total": 207,
-      "conectables": 194,
-      "confirmadas": 14,
+      "total": 211,
+      "conectables": 198,
+      "confirmadas": 15,
       "reprogramadas": 2,
       "canceladas": 7,
-      "no_contesta": 160,
+      "no_contesta": 163,
       "errores": 13,
-      "tasa_confirmacion_pct": 7,
-      "monto_confirmado": 2136.0
+      "tasa_confirmacion_pct": 8,
+      "monto_confirmado": 2235.9
     }
   },
   "confirmados_extra": {
@@ -73,6 +73,326 @@
   },
   "cola": [],
   "llamadas": [
+    {
+      "id": "conv_0701m94eqjv4fbhsdmzhkh5zgtwg",
+      "fecha_unix": 1796519766,
+      "fecha_iso": "2026-12-05",
+      "fecha_corta": "05/12/2026",
+      "hora_lima": "8:16:06 pm",
+      "fecha_hora_lima": "05/12/2026 8:16:06 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Sara",
+      "celular": "+51 997 426 106",
+      "celular_digits": "51997426106",
+      "celular_mask": "+51 997 *** 106",
+      "celular_ult4": "6106",
+      "pedido_id": "45119",
+      "producto": "Collar Libro Eterno",
+      "monto_num": 99.9,
+      "monto_texto": "S/99.90",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Arequipa",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Arequipa",
+      "acepta_adelanto": true,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 55,
+      "duracion_texto": "55 s",
+      "resumen": "La agente de Floower confirmó con el usuario un pedido del collar \"Libro Eterno\" para Arequipa. El usuario confirmó el pedido y la dirección de entrega en Cayma, Arequipa. Se acordó el envío por la agencia Shalom a la sede de Plaza La Tomilla. El usuario indicó que ya había pagado el adelanto de veinte soles, y la agente se comprometió a verificar el pago y confirmar por WhatsApp.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.1244,
+      "audio_url": "audio/conv_0701m94eqjv4fbhsdmzhkh5zgtwg.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "Hola, le saluda Sofía de Floower. Le llamo para confirmar su pedido del collar Libro Eterno para Arequipa, ¿correcto?"
+        },
+        {
+          "segundo": 12,
+          "rol": "cliente",
+          "texto": "Sí, sí, sí, confirmado."
+        },
+        {
+          "segundo": 15,
+          "rol": "agente",
+          "texto": "Perfecto. ¿En qué ciudad y distrito se encuentra?"
+        },
+        {
+          "segundo": 19,
+          "rol": "cliente",
+          "texto": "En la ciudad de Arequipa, el distrito de Cayma."
+        },
+        {
+          "segundo": 23,
+          "rol": "agente",
+          "texto": "Excelente. Como se encuentra en Arequipa, el envío es por agencia. Tenemos la sede de Shalom..."
+        },
+        {
+          "segundo": 29,
+          "rol": "cliente",
+          "texto": "Sí, claro."
+        },
+        {
+          "segundo": 31,
+          "rol": "agente",
+          "texto": "Se lo podemos..."
+        },
+        {
+          "segundo": 31,
+          "rol": "cliente",
+          "texto": "Shalom, la Plaza de la Tomilla."
+        },
+        {
+          "segundo": 34,
+          "rol": "agente",
+          "texto": "Perfecto, entonces se lo enviamos por Shalom a la sede de Plaza La Tomilla, en Cayma, con un adelanto de veinte soles. Al recoger en la agencia..."
+        },
+        {
+          "segundo": 43,
+          "rol": "cliente",
+          "texto": "Sí, ya lo pagué."
+        },
+        {
+          "segundo": 45,
+          "rol": "agente",
+          "texto": "Gracias, lo reviso y le confirmo por WhatsApp. Que tenga un excelente día."
+        },
+        {
+          "segundo": 51,
+          "rol": "cliente",
+          "texto": "Muchas gracias."
+        },
+        {
+          "segundo": 52,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 53,
+          "rol": "sistema",
+          "texto": "[end_call: Llamada finalizada]"
+        },
+        {
+          "segundo": 53,
+          "rol": "cliente",
+          "texto": "Muy amable."
+        },
+        {
+          "segundo": 55,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 55,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente volvió a hablar después de mi despedida, atendí, me volví a despedir y esperé más de cinco segundos en silencio.]"
+        }
+      ]
+    },
+    {
+      "id": "conv_2601m94en9srfj2vw1495sdb8bg4",
+      "fecha_unix": 1796519706,
+      "fecha_iso": "2026-12-05",
+      "fecha_corta": "05/12/2026",
+      "hora_lima": "8:15:06 pm",
+      "fecha_hora_lima": "05/12/2026 8:15:06 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Marlene",
+      "celular": "+51 958 793 350",
+      "celular_digits": "51958793350",
+      "celular_mask": "+51 958 *** 350",
+      "celular_ult4": "3350",
+      "pedido_id": "45118",
+      "producto": "Anillo Pixiu x4 y Pulsera Feng Shui Premium",
+      "monto_num": 258.0,
+      "monto_texto": "S/258",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Arequipa",
+      "agencia": "Olva Courier",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Olva Courier · Arequipa",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 4,
+      "duracion_texto": "4 s",
+      "resumen": "El agente inició la llamada con un saludo. El usuario respondió con un mensaje de contestador automático (\"Grabe su mensaje\"), lo que llevó a la detección exitosa de un saludo automatizado por parte del sistema.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.0068,
+      "audio_url": "audio/conv_2601m94en9srfj2vw1495sdb8bg4.mp3",
+      "transcripcion": [
+        {
+          "segundo": 1,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Grabe su mensaje."
+        },
+        {
+          "segundo": 4,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ]
+    },
+    {
+      "id": "conv_9101m94ejpbteb7r7yd213hzx6mb",
+      "fecha_unix": 1796519620,
+      "fecha_iso": "2026-12-05",
+      "fecha_corta": "05/12/2026",
+      "hora_lima": "8:13:40 pm",
+      "fecha_hora_lima": "05/12/2026 8:13:40 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Marlene",
+      "celular": "+51 958 793 350",
+      "celular_digits": "51958793350",
+      "celular_mask": "+51 958 *** 350",
+      "celular_ult4": "3350",
+      "pedido_id": "45118",
+      "producto": "Anillo Pixiu x4 y Pulsera Feng Shui Premium",
+      "monto_num": 258.0,
+      "monto_texto": "S/258",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Arequipa",
+      "agencia": "Olva Courier",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Olva Courier · Arequipa",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 5,
+      "duracion_texto": "5 s",
+      "resumen": "El agente inició la conversación con un saludo. La respuesta del usuario fue un mensaje de contestador automático, lo que llevó a la detección de un buzón de voz por parte de una herramienta.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.0208,
+      "audio_url": "audio/conv_9101m94ejpbteb7r7yd213hzx6mb.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Después del tono, grabe su mensaje."
+        },
+        {
+          "segundo": 4,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ]
+    },
+    {
+      "id": "conv_2501m94eff9tewtt486pet8b1nxe",
+      "fecha_unix": 1796519516,
+      "fecha_iso": "2026-12-05",
+      "fecha_corta": "05/12/2026",
+      "hora_lima": "8:11:56 pm",
+      "fecha_hora_lima": "05/12/2026 8:11:56 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Marlene",
+      "celular": "+51 958 793 350",
+      "celular_digits": "51958793350",
+      "celular_mask": "+51 958 *** 350",
+      "celular_ult4": "3350",
+      "pedido_id": "45118",
+      "producto": "Anillo Pixiu x4 y Pulsera Feng Shui Premium",
+      "monto_num": 258.0,
+      "monto_texto": "S/258",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Arequipa",
+      "agencia": "Olva Courier",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Olva Courier · Arequipa",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 5,
+      "duracion_texto": "5 s",
+      "resumen": "El agente inició la conversación con un saludo. El usuario respondió con un mensaje automático, indicando que era un buzón de voz. El sistema detectó y confirmó exitosamente la presencia de un saludo automático.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.0199,
+      "audio_url": "audio/conv_2501m94eff9tewtt486pet8b1nxe.mp3",
+      "transcripcion": [
+        {
+          "segundo": 1,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Grabe su mensaje."
+        },
+        {
+          "segundo": 4,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ]
+    },
     {
       "id": "conv_6501m94ec4m3f1pb6w879w93fqzm",
       "fecha_unix": 1796519407,
