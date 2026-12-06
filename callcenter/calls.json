@@ -1,5 +1,5 @@
 {
-  "generado_lima": "2026-12-06 15:43:54 Lima (UTC-5)",
+  "generado_lima": "2026-12-06 16:28:29 Lima (UTC-5)",
   "estado_sistema": "En vivo — lote de confirmaciones reales (desde 25/11/2026 17:39 Lima)",
   "agente": {
     "id": "agent_0001m87br4eqf1nvrs7xcr875ys9",
@@ -22,47 +22,47 @@
   },
   "twilio": {
     "numero_salida": "+1 908 676 6906",
-    "saldo_usd": 17.39,
-    "saldo_nota": "En vivo desde Twilio · saldo al 6/12/2026 3:43 p. m. Lima",
+    "saldo_usd": 17.15,
+    "saldo_nota": "En vivo desde Twilio · saldo al 6/12/2026 4:28 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-06 15:43:51 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-06 16:28:26 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-06",
     "hoy": {
-      "total": 70,
-      "conectables": 61,
-      "confirmadas": 0,
+      "total": 71,
+      "conectables": 62,
+      "confirmadas": 1,
       "reprogramadas": 1,
       "canceladas": 0,
       "no_contesta": 59,
       "errores": 9,
-      "tasa_confirmacion_pct": 0,
-      "monto_confirmado": 0
+      "tasa_confirmacion_pct": 2,
+      "monto_confirmado": 99.9
     },
     "semana": {
-      "total": 165,
-      "conectables": 156,
-      "confirmadas": 3,
+      "total": 166,
+      "conectables": 157,
+      "confirmadas": 4,
       "reprogramadas": 1,
       "canceladas": 2,
       "no_contesta": 144,
       "errores": 9,
-      "tasa_confirmacion_pct": 2,
-      "monto_confirmado": 467.9
+      "tasa_confirmacion_pct": 3,
+      "monto_confirmado": 567.8
     },
     "total_historico": {
-      "total": 293,
-      "conectables": 271,
-      "confirmadas": 15,
+      "total": 294,
+      "conectables": 272,
+      "confirmadas": 16,
       "reprogramadas": 3,
       "canceladas": 7,
       "no_contesta": 234,
       "errores": 22,
       "tasa_confirmacion_pct": 6,
-      "monto_confirmado": 2235.9
+      "monto_confirmado": 2335.8
     }
   },
   "confirmados_extra": {
@@ -77,6 +77,216 @@
   },
   "cola": [],
   "llamadas": [
+    {
+      "id": "conv_8201m96kvcg2e8wa421ghhjkc87e",
+      "fecha_unix": 1796592248,
+      "fecha_iso": "2026-12-06",
+      "fecha_corta": "06/12/2026",
+      "hora_lima": "4:24:08 pm",
+      "fecha_hora_lima": "06/12/2026 4:24:08 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Felipe",
+      "celular": "+51 977 141 549",
+      "celular_digits": "51977141549",
+      "celular_mask": "+51 977 *** 549",
+      "celular_ult4": "1549",
+      "pedido_id": "45146",
+      "producto": "Collar Libro Eterno",
+      "monto_num": 99.9,
+      "monto_texto": "S/99.90",
+      "direccion": "Mz 78 Lt 4, AAHH Enrique Milla Ochoa, Los Olivos",
+      "fecha_entrega": "el lunes 7 de diciembre",
+      "ciudad": "Los Olivos",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Los Olivos",
+      "acepta_adelanto": null,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 132,
+      "duracion_texto": "2 min 12 s",
+      "resumen": "La agente de FLOOWER, Sofía, contactó al Sr. Felipe para confirmar su pedido del \"collar Libro Eterno\" con entrega programada para el día siguiente. El Sr. Felipe confirmó la dirección de entrega en Los Olivos y proporcionó una referencia adicional: Posta Médica Juan Pablo II, entre las avenidas Huandoy y Holanda. La agente confirmó los datos actualizados y le indicó al cliente que el motorizado se comunicaría por WhatsApp para coordinar la entrega.",
+      "titulo": "Confirmar Datos Entrega",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.2578,
+      "audio_url": "audio/conv_8201m96kvcg2e8wa421ghhjkc87e.mp3",
+      "transcripcion": [
+        {
+          "segundo": 1,
+          "rol": "agente",
+          "texto": "¿Qué tal, señor Felipe? Le saluda Sofía de FLOOWER. Le llamo como me pidió. ¿Tiene un momento para..."
+        },
+        {
+          "segundo": 7,
+          "rol": "cliente",
+          "texto": "Ahí va, de nada."
+        },
+        {
+          "segundo": 10,
+          "rol": "agente",
+          "texto": "Excelente,..."
+        },
+        {
+          "segundo": 10,
+          "rol": "cliente",
+          "texto": "Dígame."
+        },
+        {
+          "segundo": 11,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido del collar Libro Eterno para Los Olivos, ¿correcto?"
+        },
+        {
+          "segundo": 17,
+          "rol": "cliente",
+          "texto": "Sí, sí. Sí, sí, sí. Sí, señorita, sí. ¿Cuándo van a traer?"
+        },
+        {
+          "segundo": 22,
+          "rol": "agente",
+          "texto": "Su pedido está siendo alistado hoy para entregarse mañana. ¿Me confirma si los datos..."
+        },
+        {
+          "segundo": 27,
+          "rol": "cliente",
+          "texto": "Mañana."
+        },
+        {
+          "segundo": 29,
+          "rol": "agente",
+          "texto": "¿Me confirma si los datos de entrega son correctos? La dirección es Mz 78 Lt 4, AAHH Enrique Milla Ochoa, en Los..."
+        },
+        {
+          "segundo": 30,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 31,
+          "rol": "agente",
+          "texto": "En el pedido no figura una referencia. ¿Me indica una referencia real, por favor, un parque, un colegio o..."
+        },
+        {
+          "segundo": 37,
+          "rol": "cliente",
+          "texto": "La Posta América, Juan Pablo II. Posta América, Juan Pablo II, entre la avenida Huandoy y Holanda."
+        },
+        {
+          "segundo": 45,
+          "rol": "agente",
+          "texto": "Entonces..."
+        },
+        {
+          "segundo": 45,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 47,
+          "rol": "agente",
+          "texto": "Entonces queda en Mz 78 Lt 4, AAHH..."
+        },
+        {
+          "segundo": 52,
+          "rol": "cliente",
+          "texto": "Manzana-- señorita, manzana 78, lote 4, asentamiento humano Enrique Milla Ochoa, Los Olivos, entre la avenida Huandoy y Holanda. U-- referencia: Posta Médica Juan Pablo II. Ahí está mi número pa que me llame."
+        },
+        {
+          "segundo": 70,
+          "rol": "agente",
+          "texto": "Entonces queda en Mz..."
+        },
+        {
+          "segundo": 71,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 72,
+          "rol": "agente",
+          "texto": "Entonces queda en Mz 78 Lt 4, AAHH..."
+        },
+        {
+          "segundo": 78,
+          "rol": "cliente",
+          "texto": "Sí, el lote cuatro."
+        },
+        {
+          "segundo": 80,
+          "rol": "agente",
+          "texto": "Entonces..."
+        },
+        {
+          "segundo": 81,
+          "rol": "cliente",
+          "texto": "Ajá, Enrique 8."
+        },
+        {
+          "segundo": 83,
+          "rol": "agente",
+          "texto": "Entonces queda en..."
+        },
+        {
+          "segundo": 84,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 85,
+          "rol": "agente",
+          "texto": "Entonces queda en Mz 78 Lt 4, AAHH Enrique Milla Ochoa, en Los Olivos, referencia..."
+        },
+        {
+          "segundo": 94,
+          "rol": "cliente",
+          "texto": "Sí, sí."
+        },
+        {
+          "segundo": 96,
+          "rol": "agente",
+          "texto": "Entonces queda en Mz 78 Lt 4, AAHH Enrique Milla Ochoa, en Los Olivos, referencia Posta médica Juan Pablo II, entre la avenida Huandoy y Holanda. ¿Es correcto?"
+        },
+        {
+          "segundo": 96,
+          "rol": "cliente",
+          "texto": "Ajá."
+        },
+        {
+          "segundo": 96,
+          "rol": "cliente",
+          "texto": "Sí, sí."
+        },
+        {
+          "segundo": 114,
+          "rol": "agente",
+          "texto": "Esté pendiente a su celular, el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias, Felipe. Que tenga un excelente día."
+        },
+        {
+          "segundo": 130,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 131,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 131,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente no respondió tras la despedida y el tiempo de espera reglamentario.]"
+        }
+      ]
+    },
     {
       "id": "conv_8801m96gxq4se2nrrenegx2kbrpt",
       "fecha_unix": 1796589170,
