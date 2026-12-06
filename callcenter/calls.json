@@ -1,5 +1,5 @@
 {
-  "generado_lima": "2026-12-06 15:24:28 Lima (UTC-5)",
+  "generado_lima": "2026-12-06 15:27:19 Lima (UTC-5)",
   "estado_sistema": "En vivo — lote de confirmaciones reales (desde 25/11/2026 17:39 Lima)",
   "agente": {
     "id": "agent_0001m87br4eqf1nvrs7xcr875ys9",
@@ -22,44 +22,44 @@
   },
   "twilio": {
     "numero_salida": "+1 908 676 6906",
-    "saldo_usd": 17.86,
-    "saldo_nota": "En vivo desde Twilio · saldo al 6/12/2026 3:24 p. m. Lima",
+    "saldo_usd": 17.78,
+    "saldo_nota": "En vivo desde Twilio · saldo al 6/12/2026 3:27 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-06 15:24:26 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-06 15:27:14 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-06",
     "hoy": {
-      "total": 64,
-      "conectables": 55,
+      "total": 66,
+      "conectables": 57,
       "confirmadas": 0,
       "reprogramadas": 1,
       "canceladas": 0,
-      "no_contesta": 53,
+      "no_contesta": 55,
       "errores": 9,
       "tasa_confirmacion_pct": 0,
       "monto_confirmado": 0
     },
     "semana": {
-      "total": 159,
-      "conectables": 150,
+      "total": 161,
+      "conectables": 152,
       "confirmadas": 3,
       "reprogramadas": 1,
       "canceladas": 2,
-      "no_contesta": 138,
+      "no_contesta": 140,
       "errores": 9,
       "tasa_confirmacion_pct": 2,
       "monto_confirmado": 467.9
     },
     "total_historico": {
-      "total": 287,
-      "conectables": 265,
+      "total": 289,
+      "conectables": 267,
       "confirmadas": 15,
       "reprogramadas": 3,
       "canceladas": 7,
-      "no_contesta": 228,
+      "no_contesta": 230,
       "errores": 22,
       "tasa_confirmacion_pct": 6,
       "monto_confirmado": 2235.9
@@ -77,6 +77,146 @@
   },
   "cola": [],
   "llamadas": [
+    {
+      "id": "conv_2001m96ghvyce2e9zqt5h5j5h111",
+      "fecha_unix": 1796588781,
+      "fecha_iso": "2026-12-06",
+      "fecha_corta": "06/12/2026",
+      "hora_lima": "3:26:21 pm",
+      "fecha_hora_lima": "06/12/2026 3:26:21 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Javier",
+      "celular": "+51 953 759 050",
+      "celular_digits": "51953759050",
+      "celular_mask": "+51 953 *** 050",
+      "celular_ult4": "9050",
+      "pedido_id": "45132",
+      "producto": "Collar Libro Eterno",
+      "monto_num": 99.9,
+      "monto_texto": "S/99.90",
+      "direccion": "Calle Cayetano Arenas 152, Parque Industrial",
+      "fecha_entrega": "—",
+      "ciudad": "Cercado",
+      "agencia": "",
+      "tipo_envio": "",
+      "envio_texto": "Cercado",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 30,
+      "duracion_texto": "30 s",
+      "resumen": "El agente llamó para confirmar un pedido del collar \"Libro Eterno\" y coordinar la entrega. Preguntó al usuario por su ciudad y distrito para la entrega, mientras que el usuario respondió de forma breve y con preguntas.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0442,
+      "audio_url": "audio/conv_2001m96ghvyce2e9zqt5h5j5h111.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 5,
+          "rol": "cliente",
+          "texto": "Nueva."
+        },
+        {
+          "segundo": 6,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 8,
+          "rol": "cliente",
+          "texto": "Diga."
+        },
+        {
+          "segundo": 9,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido del collar Libro Eterno, ¿correcto?"
+        },
+        {
+          "segundo": 18,
+          "rol": "cliente",
+          "texto": "Para qué."
+        },
+        {
+          "segundo": 20,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido del collar Libro Eterno y coordinar la entrega. ¿En qué ciudad y distrito se encuentra?"
+        }
+      ]
+    },
+    {
+      "id": "conv_7601m96gew9keff9av8a3f2t3z50",
+      "fecha_unix": 1796588702,
+      "fecha_iso": "2026-12-06",
+      "fecha_corta": "06/12/2026",
+      "hora_lima": "3:25:02 pm",
+      "fecha_hora_lima": "06/12/2026 3:25:02 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Isabel",
+      "celular": "+51 956 643 919",
+      "celular_digits": "51956643919",
+      "celular_mask": "+51 956 *** 919",
+      "celular_ult4": "3919",
+      "pedido_id": "45131",
+      "producto": "Brazalete de cuero Nudo Infinito A mi hijo x2",
+      "monto_num": 158.0,
+      "monto_texto": "S/158",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Ica",
+      "agencia": "Olva Courier",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Olva Courier · Ica",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 14,
+      "duracion_texto": "14 s",
+      "resumen": "El agente inició la llamada, pero fue contestado por un buzón de voz. El sistema detectó una salutación automática, confirmando que se trataba de un buzón de voz.",
+      "titulo": "Buzón de voz detectado",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.0336,
+      "audio_url": "audio/conv_7601m96gew9keff9av8a3f2t3z50.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Te has comunicado con el buzón de voz de 51956643919. Por favor, deja tu mensaje después del tono."
+        },
+        {
+          "segundo": 13,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ]
+    },
     {
       "id": "conv_3201m96gcjdzf9z8myzc5d9zkeb1",
       "fecha_unix": 1796588587,
