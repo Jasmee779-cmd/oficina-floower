@@ -1,5 +1,5 @@
 {
-  "generado_lima": "2026-12-06 15:05:45 Lima (UTC-5)",
+  "generado_lima": "2026-12-06 15:07:23 Lima (UTC-5)",
   "estado_sistema": "En vivo — lote de confirmaciones reales (desde 25/11/2026 17:39 Lima)",
   "agente": {
     "id": "agent_0001m87br4eqf1nvrs7xcr875ys9",
@@ -22,8 +22,12 @@
   },
   "twilio": {
     "numero_salida": "+1 908 676 6906",
-    "saldo_usd": 18.72,
-    "saldo_nota": "Recarga 6/12/2026 3:00 p. m. Lima. Saldo USD 18.72 (antes -1.28; la cuenta estuvo suspendida por saldo bajo)."
+    "saldo_usd": 18.49,
+    "saldo_nota": "En vivo desde Twilio · saldo al 6/12/2026 3:07 p. m. Lima",
+    "saldo_fuente": "api",
+    "saldo_actualizado_lima": "2026-12-06 15:07:20 Lima (UTC-5)",
+    "cuenta_estado": "active",
+    "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-06",

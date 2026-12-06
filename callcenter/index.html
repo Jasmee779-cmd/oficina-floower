@@ -294,6 +294,25 @@
     .kpi-val.pink { color: #9eefe9; }
     .kpi-val.blue { color: #8fc7ff; }
     .kpi-val.amber { color: #fde68a; }
+    .kpi-val.red { color: #ff8b8e; }
+    .kpi-card.alert {
+      border-color: rgba(229, 72, 77, 0.55);
+      background: rgba(229, 72, 77, 0.12);
+    }
+    .saldo-alert {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin: 0 0 16px;
+      padding: 12px 16px;
+      background: rgba(229, 72, 77, 0.14);
+      border: 1px solid rgba(229, 72, 77, 0.45);
+      color: #ffc4c6;
+      border-radius: var(--radius);
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.45;
+    }
 
     .card {
       background: var(--card);
@@ -854,6 +873,7 @@
           <span id="statusBannerTxt">En prueba solo con James — no se llama a clientes</span>
         </div>
       </div>
+      <div id="twilioAlert" class="saldo-alert" hidden></div>
 
       <!-- TAB: PANEL -->
       <section id="tab-panel">
@@ -1393,24 +1413,57 @@
           : "Todo el histórico almacenado · solo pruebas";
       document.getElementById("kpiScopeDesc").textContent = desc;
 
+      const tw = DATA.twilio || {};
+      const saldo = Number(tw.saldo_usd ?? 0);
+      const alerta = twilioAlerta(tw);
+      const saldoSub = tw.saldo_nota || (tw.saldo_actualizado_lima ? `Saldo al ${tw.saldo_actualizado_lima}` : "Último dato conocido");
+
       const cards = [
         { label: "Llamadas registradas", val: k.total ?? 0, sub: `${k.conectables ?? 0} intentos reales sin error de arranque`, cls: "" },
         { label: "Confirmadas", val: k.confirmadas ?? 0, sub: `${k.reprogramadas ?? 0} reprogramadas · ${k.canceladas ?? 0} canceladas`, cls: "green" },
         { label: "Tasa confirmación", val: `${k.tasa_confirmacion_pct ?? 0}%`, sub: `Sobre ${k.conectables ?? 0} llamadas conectables`, cls: "blue" },
         { label: "No contesta", val: k.no_contesta ?? 0, sub: `${k.errores ?? 0} errores técnicos de arranque`, cls: "amber" },
         { label: "Monto confirmado (prueba)", val: `S/${k.monto_confirmado ?? 0}`, sub: "No corresponde a pedidos reales", cls: "pink" },
-        { label: "Saldo Twilio", val: `US$${Number(DATA.twilio?.saldo_usd ?? 0).toFixed(2)}`, sub: DATA.twilio?.saldo_nota || "Último dato conocido", cls: "" },
+        { label: "Saldo Twilio", val: `US$${Number(tw.saldo_usd ?? 0).toFixed(2)}`, sub: saldoSub, cls: alerta ? "red" : "", alert: alerta },
       ];
       document.getElementById("kpiGrid").innerHTML = cards
         .map(
           (c) => `
-        <div class="kpi-card">
+        <div class="kpi-card${c.alert ? " alert" : ""}">
           <div class="kpi-label">${esc(c.label)}</div>
           <div class="kpi-val ${c.cls}">${esc(c.val)}</div>
           <div class="kpi-sub">${esc(c.sub)}</div>
         </div>`
         )
         .join("");
+      renderTwilioAlert(tw, alerta, saldo);
+    }
+
+    function twilioAlerta(tw) {
+      const saldo = Number(tw?.saldo_usd ?? 0);
+      const estado = String(tw?.cuenta_estado || "").toLowerCase();
+      return tw?.saldo_alerta === true || estado === "suspended" || estado === "closed" || saldo <= 2;
+    }
+
+    function renderTwilioAlert(tw, alerta, saldo) {
+      const box = document.getElementById("twilioAlert");
+      if (!box) return;
+      const estado = String(tw?.cuenta_estado || "").toLowerCase();
+      if (!alerta) {
+        box.hidden = true;
+        box.textContent = "";
+        return;
+      }
+      let msg;
+      if (estado === "suspended") {
+        msg = "⚠️ Cuenta Twilio suspendida. Recarga saldo para volver a llamar.";
+      } else if (estado === "closed") {
+        msg = "⚠️ La cuenta Twilio está cerrada. Revisa Billing en Twilio antes de llamar.";
+      } else {
+        msg = `⚠️ Saldo Twilio bajo (US$${Number(saldo).toFixed(2)}). Recarga antes de que se suspenda la cuenta.`;
+      }
+      box.textContent = msg;
+      box.hidden = false;
     }
 
     const DECISIVE_RESULTS = new Set([
