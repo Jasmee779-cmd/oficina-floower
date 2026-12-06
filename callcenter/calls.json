@@ -1,5 +1,5 @@
 {
-  "generado_lima": "2026-12-06 16:28:29 Lima (UTC-5)",
+  "generado_lima": "2026-12-06 17:01:12 Lima (UTC-5)",
   "estado_sistema": "En vivo — lote de confirmaciones reales (desde 25/11/2026 17:39 Lima)",
   "agente": {
     "id": "agent_0001m87br4eqf1nvrs7xcr875ys9",
@@ -22,44 +22,44 @@
   },
   "twilio": {
     "numero_salida": "+1 908 676 6906",
-    "saldo_usd": 17.15,
-    "saldo_nota": "En vivo desde Twilio · saldo al 6/12/2026 4:28 p. m. Lima",
+    "saldo_usd": 17.07,
+    "saldo_nota": "En vivo desde Twilio · saldo al 6/12/2026 5:01 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-06 16:28:26 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-06 17:01:08 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-06",
     "hoy": {
-      "total": 71,
-      "conectables": 62,
+      "total": 72,
+      "conectables": 63,
       "confirmadas": 1,
       "reprogramadas": 1,
       "canceladas": 0,
-      "no_contesta": 59,
+      "no_contesta": 60,
       "errores": 9,
       "tasa_confirmacion_pct": 2,
       "monto_confirmado": 99.9
     },
     "semana": {
-      "total": 166,
-      "conectables": 157,
+      "total": 167,
+      "conectables": 158,
       "confirmadas": 4,
       "reprogramadas": 1,
       "canceladas": 2,
-      "no_contesta": 144,
+      "no_contesta": 145,
       "errores": 9,
       "tasa_confirmacion_pct": 3,
       "monto_confirmado": 567.8
     },
     "total_historico": {
-      "total": 294,
-      "conectables": 272,
+      "total": 295,
+      "conectables": 273,
       "confirmadas": 16,
       "reprogramadas": 3,
       "canceladas": 7,
-      "no_contesta": 234,
+      "no_contesta": 235,
       "errores": 22,
       "tasa_confirmacion_pct": 6,
       "monto_confirmado": 2335.8
@@ -77,6 +77,66 @@
   },
   "cola": [],
   "llamadas": [
+    {
+      "id": "conv_7501m96nxkcpf8brtwmm5y9xp6rq",
+      "fecha_unix": 1796594422,
+      "fecha_iso": "2026-12-06",
+      "fecha_corta": "06/12/2026",
+      "hora_lima": "5:00:22 pm",
+      "fecha_hora_lima": "06/12/2026 5:00:22 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Alberto",
+      "celular": "+51 973 053 210",
+      "celular_digits": "51973053210",
+      "celular_mask": "+51 973 *** 210",
+      "celular_ult4": "3210",
+      "pedido_id": "45136",
+      "producto": "Collar proyección Te Amo A mi esposa",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Trujillo",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Trujillo",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 5,
+      "duracion_texto": "5 s",
+      "resumen": "La conversación comienza con un saludo del agente. El usuario responde con una frase que indica la activación de un buzón de voz. El agente detecta y confirma, mediante una herramienta, que se trata de un saludo automático de buzón de voz.",
+      "titulo": "Buzón de voz detectado",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.0193,
+      "audio_url": "audio/conv_7501m96nxkcpf8brtwmm5y9xp6rq.mp3",
+      "transcripcion": [
+        {
+          "segundo": 1,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Grabe su mensaje."
+        },
+        {
+          "segundo": 4,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ]
+    },
     {
       "id": "conv_8201m96kvcg2e8wa421ghhjkc87e",
       "fecha_unix": 1796592248,
