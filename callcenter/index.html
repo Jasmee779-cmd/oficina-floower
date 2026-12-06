@@ -1394,7 +1394,7 @@
       const shown = displayPhone(c);
       const digits = digitsToCopy(c);
       if (!digits || shown === "—") return esc(shown);
-      return `<span class="phone-copy-wrap">${esc(shown)}<button type="button" class="copy-phone" data-phone="${esc(digits)}" title="Copiar ${esc(digits)}" aria-label="Copiar celular ${esc(digits)}">📋</button></span>`;
+      return `<span class="phone-copy-wrap">${esc(shown)}<button type="button" class="copy-phone" data-phone="${esc(digits)}" title="Copiar ${esc(digits)}" aria-label="Copiar celular ${esc(digits)}">📱</button></span>`;
     }
 
     async function copyTextToClipboard(text) {
@@ -1436,7 +1436,7 @@
       clearTimeout(btn._copyTimer);
       btn._copyTimer = setTimeout(() => {
         btn.classList.remove("copied");
-        btn.textContent = "📋";
+        btn.textContent = "📱";
         btn.setAttribute("aria-label", "Copiar celular " + digits);
       }, 1200);
     }
