@@ -1,5 +1,5 @@
 {
-  "generado_lima": "2026-12-05 19:20:35 Lima (UTC-5)",
+  "generado_lima": "2026-12-05 19:33:24 Lima (UTC-5)",
   "estado_sistema": "En vivo — lote de confirmaciones reales (desde 25/11/2026 17:39 Lima)",
   "agente": {
     "id": "agent_0001m87br4eqf1nvrs7xcr875ys9",
@@ -28,34 +28,34 @@
   "kpis": {
     "fecha_referencia_lima": "2026-12-05",
     "hoy": {
-      "total": 18,
-      "conectables": 18,
+      "total": 19,
+      "conectables": 19,
       "confirmadas": 1,
       "reprogramadas": 0,
       "canceladas": 1,
-      "no_contesta": 16,
+      "no_contesta": 17,
       "errores": 0,
-      "tasa_confirmacion_pct": 6,
+      "tasa_confirmacion_pct": 5,
       "monto_confirmado": 109.0
     },
     "semana": {
-      "total": 64,
-      "conectables": 63,
+      "total": 65,
+      "conectables": 64,
       "confirmadas": 1,
       "reprogramadas": 0,
       "canceladas": 1,
-      "no_contesta": 55,
+      "no_contesta": 56,
       "errores": 1,
       "tasa_confirmacion_pct": 2,
       "monto_confirmado": 109.0
     },
     "total_historico": {
-      "total": 185,
-      "conectables": 172,
+      "total": 186,
+      "conectables": 173,
       "confirmadas": 13,
       "reprogramadas": 2,
       "canceladas": 6,
-      "no_contesta": 140,
+      "no_contesta": 141,
       "errores": 13,
       "tasa_confirmacion_pct": 8,
       "monto_confirmado": 1877.0
@@ -73,6 +73,61 @@
   },
   "cola": [],
   "llamadas": [
+    {
+      "id": "conv_0501m94c0kdefd7s9k2vqpze8jbz",
+      "fecha_unix": 1796516924,
+      "fecha_iso": "2026-12-05",
+      "fecha_corta": "05/12/2026",
+      "hora_lima": "7:28:44 pm",
+      "fecha_hora_lima": "05/12/2026 7:28:44 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Rosario",
+      "celular": "+51 933 543 486",
+      "celular_digits": "51933543486",
+      "celular_mask": "+51 933 *** 486",
+      "celular_ult4": "3486",
+      "pedido_id": "45121",
+      "producto": "Rosa eterna y collar A mi hija",
+      "monto_num": 149.0,
+      "monto_texto": "S/149",
+      "direccion": "Los Flamencos 514",
+      "fecha_entrega": "el lunes 7 de diciembre",
+      "ciudad": "Santa Anita",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Santa Anita",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 52,
+      "duracion_texto": "52 s",
+      "resumen": "El agente se disculpó por una confusión previa y describió un pedido de una rosa eterna y un collar \"Trébol de la Suerte\" por S/149, confirmando los detalles del producto. La respuesta del usuario fue un mensaje automático indicando que se había alcanzado el límite de tiempo del buzón de voz.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0699,
+      "audio_url": "audio/conv_0501m94c0kdefd7s9k2vqpze8jbz.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "Hola, ¿hablo con la señora Rosario? Le saluda Sofía de Floower. La llamo para pedirle disculpas por la confusión de la llamada anterior. Su pedido de la rosa eterna y el collar A mi hija, por un total de S/149, no es de cuero: es una rosa eterna natural, tratada para que no se seque, que viene en una caja de acrílico dentro de un estuche rojo, con el collar Trébol de la Suerte bañado en oro de 18k y una tarjeta con un mensaje dedicado a su hija. ¿Es correcto?"
+        },
+        {
+          "segundo": 44,
+          "rol": "cliente",
+          "texto": "Lo sentimos, ha llegado al tiempo límite de mensaje de voz. Su mensaje fue grabado exitosamente. Gracias."
+        }
+      ]
+    },
     {
       "id": "conv_1601m94bgffne9ktqg0d1nthta2f",
       "fecha_unix": 1796516364,
