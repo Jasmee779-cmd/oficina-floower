@@ -1,5 +1,5 @@
 {
-  "generado_lima": "2026-12-05 19:43:10 Lima (UTC-5)",
+  "generado_lima": "2026-12-05 19:53:09 Lima (UTC-5)",
   "estado_sistema": "En vivo — lote de confirmaciones reales (desde 25/11/2026 17:39 Lima)",
   "agente": {
     "id": "agent_0001m87br4eqf1nvrs7xcr875ys9",
@@ -28,37 +28,37 @@
   "kpis": {
     "fecha_referencia_lima": "2026-12-05",
     "hoy": {
-      "total": 26,
-      "conectables": 26,
-      "confirmadas": 1,
+      "total": 30,
+      "conectables": 30,
+      "confirmadas": 2,
       "reprogramadas": 0,
       "canceladas": 1,
-      "no_contesta": 24,
+      "no_contesta": 27,
       "errores": 0,
-      "tasa_confirmacion_pct": 4,
-      "monto_confirmado": 109.0
+      "tasa_confirmacion_pct": 7,
+      "monto_confirmado": 368.0
     },
     "semana": {
-      "total": 72,
-      "conectables": 71,
-      "confirmadas": 1,
+      "total": 76,
+      "conectables": 75,
+      "confirmadas": 2,
       "reprogramadas": 0,
       "canceladas": 1,
-      "no_contesta": 63,
+      "no_contesta": 66,
       "errores": 1,
-      "tasa_confirmacion_pct": 1,
-      "monto_confirmado": 109.0
+      "tasa_confirmacion_pct": 3,
+      "monto_confirmado": 368.0
     },
     "total_historico": {
-      "total": 193,
-      "conectables": 180,
-      "confirmadas": 13,
+      "total": 197,
+      "conectables": 184,
+      "confirmadas": 14,
       "reprogramadas": 2,
       "canceladas": 6,
-      "no_contesta": 148,
+      "no_contesta": 151,
       "errores": 13,
-      "tasa_confirmacion_pct": 7,
-      "monto_confirmado": 1877.0
+      "tasa_confirmacion_pct": 8,
+      "monto_confirmado": 2136.0
     }
   },
   "confirmados_extra": {
@@ -73,6 +73,339 @@
   },
   "cola": [],
   "llamadas": [
+    {
+      "id": "conv_1001m94d49zpfcxb5kx3539nmtxz",
+      "fecha_unix": 1796518074,
+      "fecha_iso": "2026-12-05",
+      "fecha_corta": "05/12/2026",
+      "hora_lima": "7:47:54 pm",
+      "fecha_hora_lima": "05/12/2026 7:47:54 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Irma",
+      "celular": "+51 949 657 577",
+      "celular_digits": "51949657577",
+      "celular_mask": "+51 949 *** 577",
+      "celular_ult4": "7577",
+      "pedido_id": "45123",
+      "producto": "2 rosas eternas y collares A mi hija",
+      "monto_num": 259.0,
+      "monto_texto": "S/259",
+      "direccion": "Ub las capullanas MZ L 14",
+      "fecha_entrega": "—",
+      "ciudad": "",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom",
+      "acepta_adelanto": true,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 171,
+      "duracion_texto": "2 min 51 s",
+      "resumen": "La agente de Floower contactó a la Sra. Irma para confirmar un pedido de dos rosas eternas y collares \"A mi hija\" por S/259. La Sra. Irma inicialmente dudó sobre el pedido y el precio, pero luego confirmó el artículo. Corrigió la dirección de entrega a Trujillo, no Lima. La agente explicó el envío a Trujillo a través de Shalom, con un adelanto de S/20. La Sra. Irma aceptó y proporcionó su nombre completo (Irma María Rafael Luján) y DNI (17803227). La agente informó que los números de cuenta para el adelanto se enviarían por WhatsApp, concluyendo la llamada.",
+      "titulo": "Confirmación Pedido Rosas",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.3346,
+      "audio_url": "audio/conv_1001m94d49zpfcxb5kx3539nmtxz.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "Hola, ¿hablo con la señora Irma? Le saluda Sofía de Floower. La llamo por su pedido de las dos rosas eternas y collares A mi hija, por un total de S/259. ¿Es correcto?"
+        },
+        {
+          "segundo": 17,
+          "rol": "cliente",
+          "texto": "¿Cuánto dice? ¿Cuánto?"
+        },
+        {
+          "segundo": 20,
+          "rol": "agente",
+          "texto": "El total de su pedido es de doscientos cincuenta y nueve soles. ¿Es correcto?"
+        },
+        {
+          "segundo": 27,
+          "rol": "cliente",
+          "texto": "Doscientos cincuenta y nueve, pero he hecho dos-- varios pedidos. ¿Qué-- de qué pedido se trata, señorita?"
+        },
+        {
+          "segundo": 32,
+          "rol": "agente",
+          "texto": "Se trata de su pedido de las dos rosas eternas y collares A mi hija. ¿Es correcto?"
+        },
+        {
+          "segundo": 40,
+          "rol": "cliente",
+          "texto": "Eh, es que no lo entiendo, señorito. ¿Collares, dice usted?"
+        },
+        {
+          "segundo": 45,
+          "rol": "agente",
+          "texto": "Sí, es el regalo que incluye dos rosas eternas y los collares A mi hija. ¿Desea que le confirme los datos de entrega para verificarlo?"
+        },
+        {
+          "segundo": 56,
+          "rol": "cliente",
+          "texto": "A ver, señorita, a ver si es hermoso ese, pues."
+        },
+        {
+          "segundo": 60,
+          "rol": "agente",
+          "texto": "Es un detalle muy especial, las rosas son eternas y vienen con los collares dedicados a su hija. Para poder programar el envío, ¿me confirma si los datos de entrega son correctos? La dirección es Ub las capullanas MZ L 14, en el distrito de Lima. ¿Es correcto?"
+        },
+        {
+          "segundo": 82,
+          "rol": "cliente",
+          "texto": "Urbanización Las Capullanas, manzana L, elote, lote 14, Trujillo. La ciudad de Trujillo."
+        },
+        {
+          "segundo": 91,
+          "rol": "agente",
+          "texto": "Entiendo, señora Irma. Entonces el pedido es para Trujillo. Como es para provincia, lo enviamos por..."
+        },
+        {
+          "segundo": 96,
+          "rol": "cliente",
+          "texto": "Así es."
+        },
+        {
+          "segundo": 98,
+          "rol": "agente",
+          "texto": "Perfecto, señora Irma. Entonces, para Trujillo, se lo..."
+        },
+        {
+          "segundo": 101,
+          "rol": "cliente",
+          "texto": "No le escu-no le escuché. ¿Por dónde lo envían? ¿Por dónde lo envían?"
+        },
+        {
+          "segundo": 107,
+          "rol": "agente",
+          "texto": "Se lo podemos enviar por Shalom, a la sede más cercana en Trujillo, con un adelanto de veinte soles. Al llegar a la agencia cancela el restante descontando el adelanto. El pedido llega aproximadamente en veinticuatro a cuarenta y ocho horas después del envío. ¿Estaría bien?"
+        },
+        {
+          "segundo": 127,
+          "rol": "cliente",
+          "texto": "Ya, está bien, señorita, no hay problema."
+        },
+        {
+          "segundo": 130,
+          "rol": "agente",
+          "texto": "Excelente, señora Irma. Para..."
+        },
+        {
+          "segundo": 131,
+          "rol": "cliente",
+          "texto": "Reyta."
+        },
+        {
+          "segundo": 133,
+          "rol": "agente",
+          "texto": "Para continuar con el..."
+        },
+        {
+          "segundo": 133,
+          "rol": "cliente",
+          "texto": "Bien."
+        },
+        {
+          "segundo": 135,
+          "rol": "agente",
+          "texto": "Para continuar con el registro, ¿me indica su nombre, por favor?"
+        },
+        {
+          "segundo": 141,
+          "rol": "cliente",
+          "texto": "I-- eh, Irma Rafael Luján. Irma María Rafael Luján."
+        },
+        {
+          "segundo": 147,
+          "rol": "agente",
+          "texto": "Muchas gracias, Irma. ¿Me podría indicar su número de DNI para el envío, por favor?"
+        },
+        {
+          "segundo": 154,
+          "rol": "cliente",
+          "texto": "17803227."
+        },
+        {
+          "segundo": 158,
+          "rol": "agente",
+          "texto": "Gracias, Irma. Queda registrado. Le escribiré a su WhatsApp para enviarle los números de cuenta, para que pueda realizar su adelanto. Que tenga un excelente día."
+        },
+        {
+          "segundo": 166,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 166,
+          "rol": "cliente",
+          "texto": "Okey."
+        },
+        {
+          "segundo": 170,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 170,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente aceptó el pedido, se confirmó la ciudad (Trujillo), la agencia (Shalom), el nombre, el DNI y se le indicó que se le enviarán las cuentas por WhatsApp. Se cumplió el objetivo de la llamada y se esperó el tiempo reglamentario tras la despedida.]"
+        }
+      ]
+    },
+    {
+      "id": "conv_9701m94d28dmfrtbr460ehm5vmz0",
+      "fecha_unix": 1796517995,
+      "fecha_iso": "2026-12-05",
+      "fecha_corta": "05/12/2026",
+      "hora_lima": "7:46:35 pm",
+      "fecha_hora_lima": "05/12/2026 7:46:35 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Armando",
+      "celular": "+51 934 902 796",
+      "celular_digits": "51934902796",
+      "celular_mask": "+51 934 *** 796",
+      "celular_ult4": "2796",
+      "pedido_id": "45126",
+      "producto": "Rosa eterna y collar A mi hija",
+      "monto_num": 149.0,
+      "monto_texto": "S/149",
+      "direccion": "Pasaje El Carmen",
+      "fecha_entrega": "el lunes 7 de diciembre",
+      "ciudad": "Pueblo Libre",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Pueblo Libre",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": []
+    },
+    {
+      "id": "conv_9301m94d08yaemt9qbyszrs4pdm4",
+      "fecha_unix": 1796517930,
+      "fecha_iso": "2026-12-05",
+      "fecha_corta": "05/12/2026",
+      "hora_lima": "7:45:30 pm",
+      "fecha_hora_lima": "05/12/2026 7:45:30 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Armando",
+      "celular": "+51 934 902 796",
+      "celular_digits": "51934902796",
+      "celular_mask": "+51 934 *** 796",
+      "celular_ult4": "2796",
+      "pedido_id": "45126",
+      "producto": "Rosa eterna y collar A mi hija",
+      "monto_num": 149.0,
+      "monto_texto": "S/149",
+      "direccion": "Pasaje El Carmen",
+      "fecha_entrega": "el lunes 7 de diciembre",
+      "ciudad": "Pueblo Libre",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Pueblo Libre",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": []
+    },
+    {
+      "id": "conv_6501m94cwgbgf0wbkf7s489cegh9",
+      "fecha_unix": 1796517839,
+      "fecha_iso": "2026-12-05",
+      "fecha_corta": "05/12/2026",
+      "hora_lima": "7:43:59 pm",
+      "fecha_hora_lima": "05/12/2026 7:43:59 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Rosario",
+      "celular": "+51 933 543 486",
+      "celular_digits": "51933543486",
+      "celular_mask": "+51 933 *** 486",
+      "celular_ult4": "3486",
+      "pedido_id": "45121",
+      "producto": "Rosa eterna y collar A mi hija",
+      "monto_num": 149.0,
+      "monto_texto": "S/149",
+      "direccion": "Los Flamencos 514",
+      "fecha_entrega": "el lunes 7 de diciembre",
+      "ciudad": "Santa Anita",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Santa Anita",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 53,
+      "duracion_texto": "53 s",
+      "resumen": "La agente de Floower se disculpa por una confusión previa y aclara los detalles de un pedido para la Sra. Rosario: una rosa eterna y un collar Trébol de la Suerte por S/149, describiendo sus características. La agente busca confirmación, pero la llamada del usuario llega al límite de tiempo del buzón de voz.",
+      "titulo": "Aclaración pedido rosa",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.07,
+      "audio_url": "audio/conv_6501m94cwgbgf0wbkf7s489cegh9.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "Hola, ¿hablo con la señora Rosario? Le saluda Sofía de Floower. La llamo para pedirle disculpas por la confusión de la llamada anterior. Su pedido de la rosa eterna y el collar A mi hija, por un total de S/149, no es de cuero: es una rosa eterna natural, tratada para que no se seque, que viene en una caja de acrílico dentro de un estuche rojo, con el collar Trébol de la Suerte bañado en oro de 18k y una tarjeta con un mensaje dedicado a su hija. ¿Es correcto?"
+        },
+        {
+          "segundo": 44,
+          "rol": "cliente",
+          "texto": "Lo sentimos, ha llegado al tiempo límite de mensaje de voz. Su mensaje fue grabado exitosamente. Gracias."
+        }
+      ]
+    },
     {
       "id": "conv_7501m94cs899ey6ba8t5t1qgb8nx",
       "fecha_unix": 1796517732,
@@ -102,8 +435,8 @@
       "es_prueba": false,
       "duracion_secs": 53,
       "duracion_texto": "53 s",
-      "resumen": "Call ended by remote party",
-      "titulo": "Llamada de confirmación",
+      "resumen": "La agente Sofía de Floower se disculpó con la Sra. Rosario por una confusión previa y aclaró los detalles de su pedido. El pedido incluye una rosa eterna natural tratada, presentada en una caja de acrílico dentro de un estuche rojo, y un collar \"Trébol de la Suerte\" bañado en oro de 18k, con una tarjeta dedicada a su hija, por un total de S/149. La llamada de la agente terminó en el buzón de voz de la usuaria.",
+      "titulo": "Aclaración de pedido",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -114,8 +447,19 @@
       "motivo_cancelacion": null,
       "terminacion": "Call ended by remote party",
       "costo_usd": 0.07,
-      "audio_url": null,
-      "transcripcion": []
+      "audio_url": "audio/conv_7501m94cs899ey6ba8t5t1qgb8nx.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "Hola, ¿hablo con la señora Rosario? Le saluda Sofía de Floower. La llamo para pedirle disculpas por la confusión de la llamada anterior. Su pedido de la rosa eterna y el collar A mi hija, por un total de S/149, no es de cuero: es una rosa eterna natural, tratada para que no se seque, que viene en una caja de acrílico dentro de un estuche rojo, con el collar Trébol de la Suerte bañado en oro de 18k y una tarjeta con un mensaje dedicado a su hija. ¿Es correcto?"
+        },
+        {
+          "segundo": 44,
+          "rol": "cliente",
+          "texto": "Lo sentimos, ha llegado al tiempo límite de mensaje de voz. Su mensaje fue grabado exitosamente. Gracias."
+        }
+      ]
     },
     {
       "id": "conv_1501m94cmm3gfkcrr070htvn7m8j",
