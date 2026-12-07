@@ -1,5 +1,5 @@
 {
-  "generado_lima": "2026-12-07 17:58:07 Lima (UTC-5)",
+  "generado_lima": "2026-12-07 18:07:32 Lima (UTC-5)",
   "estado_sistema": "En vivo — lote de confirmaciones reales (desde 25/11/2026 17:39 Lima)",
   "agente": {
     "id": "agent_0001m87br4eqf1nvrs7xcr875ys9",
@@ -22,44 +22,44 @@
   },
   "twilio": {
     "numero_salida": "+1 908 676 6906",
-    "saldo_usd": 11.43,
-    "saldo_nota": "En vivo desde Twilio · saldo al 7/12/2026 5:58 p. m. Lima",
+    "saldo_usd": 11.35,
+    "saldo_nota": "En vivo desde Twilio · saldo al 7/12/2026 6:07 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-07 17:58:03 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-07 18:07:29 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-07",
     "hoy": {
-      "total": 60,
-      "conectables": 57,
+      "total": 61,
+      "conectables": 58,
       "confirmadas": 2,
       "reprogramadas": 1,
       "canceladas": 1,
-      "no_contesta": 51,
+      "no_contesta": 52,
       "errores": 3,
-      "tasa_confirmacion_pct": 4,
+      "tasa_confirmacion_pct": 3,
       "monto_confirmado": 338.0
     },
     "semana": {
-      "total": 256,
-      "conectables": 244,
+      "total": 257,
+      "conectables": 245,
       "confirmadas": 7,
       "reprogramadas": 2,
       "canceladas": 3,
-      "no_contesta": 224,
+      "no_contesta": 225,
       "errores": 12,
       "tasa_confirmacion_pct": 3,
       "monto_confirmado": 1054.8
     },
     "total_historico": {
-      "total": 404,
-      "conectables": 379,
+      "total": 405,
+      "conectables": 380,
       "confirmadas": 19,
       "reprogramadas": 4,
       "canceladas": 8,
-      "no_contesta": 334,
+      "no_contesta": 335,
       "errores": 25,
       "tasa_confirmacion_pct": 5,
       "monto_confirmado": 2822.8
@@ -77,6 +77,66 @@
   },
   "cola": [],
   "llamadas": [
+    {
+      "id": "conv_3601m99bmwbnfa9vgw52dtf9f3ff",
+      "fecha_unix": 1796684288,
+      "fecha_iso": "2026-12-07",
+      "fecha_corta": "07/12/2026",
+      "hora_lima": "5:58:08 pm",
+      "fecha_hora_lima": "07/12/2026 5:58:08 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Miguel",
+      "celular": "+51 966 194 894",
+      "celular_digits": "51966194894",
+      "celular_mask": "+51 966 *** 894",
+      "celular_ult4": "4894",
+      "pedido_id": "39466",
+      "producto": "Cortina LED Inteligente NovaLux 3x3 m",
+      "monto_num": 249.0,
+      "monto_texto": "S/249",
+      "direccion": "—",
+      "fecha_entrega": "en 24 a 48 horas",
+      "ciudad": "Chincha Alta",
+      "agencia": "Shalom",
+      "tipo_envio": "RECORDATORIO_ADELANTO",
+      "envio_texto": "Shalom · Chincha Alta",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 13,
+      "duracion_texto": "13 s",
+      "resumen": "El agente inició la conversación con un saludo, pero la llamada fue respondida por un buzón de voz. La herramienta de detección de buzón de voz confirmó la presencia de un saludo automático.",
+      "titulo": "Buzón de voz detectado",
+      "es_recordatorio": true,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.0204,
+      "audio_url": "audio/conv_3601m99bmwbnfa9vgw52dtf9f3ff.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 0,
+          "rol": "cliente",
+          "texto": "Te has comunicado con el buzón de voz de 51966194894. Por favor, deja tu mensaje después del tono."
+        },
+        {
+          "segundo": 13,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ]
+    },
     {
       "id": "conv_1801m99bhvk2edstnnt25p3xkxgv",
       "fecha_unix": 1796684188,
