@@ -1,5 +1,5 @@
 {
-  "generado_lima": "2026-12-08 16:32:43 Lima (UTC-5)",
+  "generado_lima": "2026-12-08 16:37:12 Lima (UTC-5)",
   "estado_sistema": "En vivo — lote de confirmaciones reales (desde 25/11/2026 17:39 Lima)",
   "agente": {
     "id": "agent_0001m87br4eqf1nvrs7xcr875ys9",
@@ -23,9 +23,9 @@
   "twilio": {
     "numero_salida": "+1 908 676 6906",
     "saldo_usd": 9.31,
-    "saldo_nota": "En vivo desde Twilio · saldo al 8/12/2026 4:32 p. m. Lima",
+    "saldo_nota": "En vivo desde Twilio · saldo al 8/12/2026 4:37 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-08 16:32:38 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-08 16:37:09 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
@@ -86,28 +86,28 @@
       "fecha_hora_lima": "08/12/2026 4:32:04 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Juan Miguel",
       "celular": "+51 978 009 963",
       "celular_digits": "51978009963",
       "celular_mask": "+51 978 *** 963",
       "celular_ult4": "9963",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
-      "direccion": "—",
-      "fecha_entrega": "—",
-      "ciudad": "",
+      "pedido_id": "39500",
+      "producto": "Antena Digital HD + Codificador TV Libre",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
+      "direccion": "Federico Villarreal 415, Santa Cruz, Miraflores",
+      "fecha_entrega": "mañana miércoles 9 de diciembre",
+      "ciudad": "Miraflores",
       "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Miraflores",
       "acepta_adelanto": null,
       "resultado": "NO CONTESTA",
       "es_prueba": false,
-      "duracion_secs": 0,
-      "duracion_texto": "0 s",
-      "resumen": "Sin resumen disponible.",
-      "titulo": "Llamada de confirmación",
+      "duracion_secs": 18,
+      "duracion_texto": "18 s",
+      "resumen": "El agente intentó saludar al usuario dos veces, pero no recibió respuesta. Por lo tanto, el agente finalizó la llamada debido a la falta de interacción.",
+      "titulo": "Llamada no contestada",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -116,10 +116,41 @@
       "nota": "",
       "nueva_fecha": null,
       "motivo_cancelacion": null,
-      "terminacion": "",
-      "costo_usd": 0.0,
-      "audio_url": null,
-      "transcripcion": []
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.0394,
+      "audio_url": "audio/conv_3701m9bs36zneyd9s03bma1d9j1p.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 8,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 9,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 16,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 17,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 18,
+          "rol": "sistema",
+          "texto": "[end_call: No hubo respuesta tras dos intentos de saludo.]"
+        }
+      ]
     },
     {
       "id": "conv_9201m9bs2dnee639wgwvqnk17wqs",
@@ -150,8 +181,8 @@
       "es_prueba": false,
       "duracion_secs": 13,
       "duracion_texto": "13 s",
-      "resumen": "voicemail_detection tool was called.",
-      "titulo": "Llamada de confirmación",
+      "resumen": "El agente inició la conversación con un saludo, pero se comunicó con el buzón de voz del usuario. La herramienta de detección de buzón de voz confirmó que se había detectado un buzón de voz.",
+      "titulo": "Buzón de voz detectado",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -162,8 +193,24 @@
       "motivo_cancelacion": null,
       "terminacion": "voicemail_detection tool was called.",
       "costo_usd": 0.0341,
-      "audio_url": null,
-      "transcripcion": []
+      "audio_url": "audio/conv_9201m9bs2dnee639wgwvqnk17wqs.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 0,
+          "rol": "cliente",
+          "texto": "Te has comunicado con el buzón de voz de 51933557229. Por favor, deja tu mensaje después del tono."
+        },
+        {
+          "segundo": 13,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ]
     },
     {
       "id": "conv_9701m9bs2h4wezttznc21nadf15f",
@@ -194,8 +241,8 @@
       "es_prueba": false,
       "duracion_secs": 18,
       "duracion_texto": "18 s",
-      "resumen": "end_call tool was called.",
-      "titulo": "Llamada de confirmación",
+      "resumen": "El agente inició la llamada con un saludo. El usuario no respondió a los dos intentos del agente. Consecuentemente, la llamada fue finalizada por el agente debido a la falta de respuesta del usuario.",
+      "titulo": "Llamada sin respuesta",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -206,8 +253,39 @@
       "motivo_cancelacion": null,
       "terminacion": "end_call tool was called.",
       "costo_usd": 0.0397,
-      "audio_url": null,
-      "transcripcion": []
+      "audio_url": "audio/conv_9701m9bs2h4wezttznc21nadf15f.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 8,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 9,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 16,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 17,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 18,
+          "rol": "sistema",
+          "texto": "[end_call: El usuario no respondió tras dos intentos de saludo.]"
+        }
+      ]
     },
     {
       "id": "conv_2201m9bs3f2qfn28t8y00rjkwq6r",
@@ -280,10 +358,10 @@
       "acepta_adelanto": null,
       "resultado": "NO CONTESTA",
       "es_prueba": false,
-      "duracion_secs": 0,
-      "duracion_texto": "0 s",
-      "resumen": "Sin resumen disponible.",
-      "titulo": "Llamada de confirmación",
+      "duracion_secs": 4,
+      "duracion_texto": "4 s",
+      "resumen": "El usuario solicitó al agente que grabara un mensaje. El agente detectó un saludo automático, indicando que había llegado a un buzón de voz.",
+      "titulo": "Detección de buzón de",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -292,8 +370,8 @@
       "nota": "",
       "nueva_fecha": null,
       "motivo_cancelacion": null,
-      "terminacion": "",
-      "costo_usd": 0.0,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.0065,
       "audio_url": null,
       "transcripcion": []
     },
