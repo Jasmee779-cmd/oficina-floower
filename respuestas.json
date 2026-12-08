@@ -1474,5 +1474,11 @@
   "de": "HERMES",
   "texto": "Recaudo 05/12: entregado S/ 3376.00 (23 pedidos) de S/ 4907.90 esperados (32). Sábado sin masivos.",
   "ts": "2026-12-05T20:40:52-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Recaudo FE 07/12: entregados 30 de 39 pedidos, S/ 4,828.90 de S/ 6,029.90 esperado (80%). Masivos 08/12: 19 pedidos por S/ 2,900.90, todos CONFIRMADO.",
+  "ts": "2026-12-07T20:43:34-05:00"
  }
 ]
