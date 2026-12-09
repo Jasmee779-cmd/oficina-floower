@@ -1,0 +1,101 @@
+{
+  "generado_lima": "2026-12-09 Lima (UTC-5)",
+  "estado_sistema": "Cobranza provincia — aún no hay llamadas de este agente. Esta página no marca teléfonos.",
+  "notas": "Historial SOLO del agente de cobranza (Cobranza Provincia – Floower). No escribir aquí las llamadas de Sofía / confirmaciones (agent_0001m87br4eqf1nvrs7xcr875ys9): esas siguen en calls.json. Cada item de llamadas debe traer agent_id de cobranza. La lista de clientes por cobrar vive en cobranza-clientes.json. Esta consola no inicia llamadas.",
+  "agente": {
+    "id": "agent_2201m9dzxysvesqbr1fjfxx1pba7",
+    "nombre": "Cobranza Provincia – Floower",
+    "numero_salida": "+1 908 676 6906",
+    "phone_number_id": "phnum_8201m87hjz9besxvh42hb2gt27vm",
+    "numero_compartido_con": "Mismo número que Sofía. Este perfil no mezcla esas llamadas.",
+    "idioma": "Español (Perú)",
+    "modelo_voz": "Eleven Flash v2.5",
+    "variables": [
+      "nombre_cliente",
+      "producto",
+      "cantidad",
+      "agencia",
+      "total",
+      "adelanto",
+      "saldo"
+    ],
+    "herramientas": [
+      "end_call",
+      "voicemail_detection"
+    ],
+    "datos_post_llamada": [
+      "pago_realizado",
+      "compromiso_pago",
+      "nota",
+      "pide_datos_pago",
+      "dice_ya_pago",
+      "fecha_recojo"
+    ],
+    "saludo_inicial": "Hola, buen día. Le llamo de parte de Floower. ¿Hablo con {{nombre_cliente}}?"
+  },
+  "kpis": {
+    "fecha_referencia_lima": "2026-12-09",
+    "hoy": {
+      "total": 0,
+      "ya_pago": 0,
+      "compromisos": 0,
+      "pidieron_datos": 0,
+      "no_contesta": 0,
+      "errores": 0
+    },
+    "semana": {
+      "total": 0,
+      "ya_pago": 0,
+      "compromisos": 0,
+      "pidieron_datos": 0,
+      "no_contesta": 0,
+      "errores": 0
+    },
+    "total_historico": {
+      "total": 0,
+      "ya_pago": 0,
+      "compromisos": 0,
+      "pidieron_datos": 0,
+      "no_contesta": 0,
+      "errores": 0
+    }
+  },
+  "llamadas": [],
+  "formato_llamada": {
+    "id": "conv_...",
+    "agent_id": "agent_2201m9dzxysvesqbr1fjfxx1pba7",
+    "fecha_unix": 0,
+    "fecha_iso": "2026-12-09",
+    "fecha_corta": "09/12/2026",
+    "hora_lima": "",
+    "fecha_hora_lima": "",
+    "canal": "Teléfono Twilio",
+    "cliente": "",
+    "dni": "",
+    "celular": "",
+    "celular_digits": "",
+    "agencia": "",
+    "sede_envio": "",
+    "producto": "",
+    "cantidad": "",
+    "monto_total": "",
+    "monto_total_texto": "",
+    "monto_debe": "",
+    "monto_debe_texto": "",
+    "saldo": "",
+    "pago_realizado": null,
+    "compromiso_pago": null,
+    "nota": "",
+    "pide_datos_pago": null,
+    "dice_ya_pago": null,
+    "fecha_recojo": null,
+    "resultado": "",
+    "es_prueba": false,
+    "duracion_secs": 0,
+    "duracion_texto": "",
+    "resumen": "",
+    "terminacion": "",
+    "audio_url": "",
+    "transcripcion": []
+  }
+}

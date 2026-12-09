@@ -1,0 +1,17 @@
+{
+  "actualizado_lima": "2026-12-09 Lima (UTC-5)",
+  "notas": "Clientes de cobranza provincia: el pedido ya llegó a una agencia Shalom u Olva y queda saldo. No mezclar con seguimiento.json (ese archivo es solo de confirmaciones / Sofía). Esta página no llama a estos números.",
+  "campos": [
+    "id",
+    "cliente",
+    "dni",
+    "celular",
+    "agencia",
+    "producto",
+    "sede_envio",
+    "cantidad",
+    "monto_total",
+    "monto_debe"
+  ],
+  "clientes": []
+}
