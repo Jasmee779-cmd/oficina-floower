@@ -258,6 +258,57 @@
       gap: 12px;
       margin-bottom: 18px;
     }
+    .topbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .switch-user {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1px;
+      background: var(--card);
+      border: 1px solid var(--turquesa);
+      color: var(--ink);
+      border-radius: 12px;
+      padding: 8px 12px 7px;
+      cursor: pointer;
+      text-align: left;
+      min-width: 196px;
+    }
+    .switch-user:hover { filter: brightness(1.08); }
+    .switch-user-kicker {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--turquesa);
+    }
+    .switch-user-name { font-size: 14px; font-weight: 800; line-height: 1.25; }
+    .switch-user-action { font-size: 12px; font-weight: 700; color: var(--soft); }
+    .perfil-choices {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin: 0 0 14px;
+    }
+    .perfil-choice {
+      background: var(--bg-deep);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px 8px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      color: var(--soft);
+    }
+    .perfil-choice.active {
+      border-color: var(--turquesa);
+      color: var(--ink);
+      background: rgba(46, 200, 192, 0.14);
+    }
     .page-title { margin: 0; font-size: 22px; font-weight: 800; }
     .page-sub { font-size: 13px; color: var(--soft); margin-top: 3px; }
     .status-banner {
@@ -826,7 +877,11 @@
         <div class="login-tag">Call Center</div>
       </div>
       <h1>Ingresar al panel</h1>
-      <p class="login-desc">Introduce el PIN de tu perfil para ver el historial, las transcripciones y las grabaciones. Llamadas (Sofía) y Cobranza no comparten datos.</p>
+      <p class="login-desc">Elige el perfil e introduce su PIN. Llamadas (Sofía) y Cobranza no comparten datos.</p>
+      <div class="perfil-choices" id="perfilChoices">
+        <button type="button" class="perfil-choice" data-perfil="llamadas">Llamadas · Sofía</button>
+        <button type="button" class="perfil-choice" data-perfil="cobranza">Cobranza</button>
+      </div>
       <input id="pinInput" class="pin-input" type="password" inputmode="numeric" maxlength="12" placeholder="••••••" autocomplete="current-password" />
       <button id="pinBtn" class="btn-primary" type="button">Entrar</button>
       <label class="login-remember">
@@ -880,9 +935,16 @@
           <h1 class="page-title" id="viewHeading">Panel general</h1>
           <div class="page-sub" id="viewSub">Zona horaria: Lima (UTC-5)</div>
         </div>
-        <div class="status-banner">
-          <span class="pulse"></span>
-          <span id="statusBannerTxt">En prueba solo con James — no se llama a clientes</span>
+        <div class="topbar-actions">
+          <button id="switchUserBtn" class="switch-user" type="button" aria-label="Cambiar de usuario. Perfil actual: Llamadas · Sofía">
+            <span class="switch-user-kicker">Usuario actual</span>
+            <span class="switch-user-name" id="switchUserName">Llamadas · Sofía</span>
+            <span class="switch-user-action">Cambiar de usuario</span>
+          </button>
+          <div class="status-banner">
+            <span class="pulse"></span>
+            <span id="statusBannerTxt">En prueba solo con James — no se llama a clientes</span>
+          </div>
         </div>
       </div>
       <div id="twilioAlert" class="saldo-alert" hidden></div>
@@ -1568,6 +1630,11 @@
       const perfil = perfilPorHash(hash);
       if (!perfil) {
         err.textContent = "PIN incorrecto.";
+        return;
+      }
+      const elegido = document.querySelector(".perfil-choice.active")?.getAttribute("data-perfil") || "";
+      if (elegido && perfil.id !== elegido) {
+        err.textContent = "Ese PIN no es de este perfil.";
         return;
       }
       err.textContent = "";
@@ -2608,10 +2675,15 @@
       const sub = document.getElementById("brandSub");
       if (sub) sub.textContent = cob ? "Cobranza" : "Call Center";
       const stamp = document.getElementById("perfilStamp");
+      const nombrePerfil = cob ? "Cobranza" : "Llamadas · Sofía";
       if (stamp) {
         stamp.hidden = false;
-        stamp.textContent = cob ? "Perfil: Cobranza" : "Perfil: Llamadas · Sofía";
+        stamp.textContent = "Perfil: " + nombrePerfil;
       }
+      const switchName = document.getElementById("switchUserName");
+      if (switchName) switchName.textContent = nombrePerfil;
+      const switchBtn = document.getElementById("switchUserBtn");
+      if (switchBtn) switchBtn.setAttribute("aria-label", "Cambiar de usuario. Perfil actual: " + nombrePerfil);
       document.title = cob ? "FLW AI · Cobranza" : "FLW AI · Call Center";
       switchTab(cob ? "cob-panel" : "panel");
     }
@@ -3220,15 +3292,29 @@
     document.getElementById("pinInput").addEventListener("keydown", (e) => {
       if (e.key === "Enter") unlockIfValid();
     });
-    document.getElementById("logoutBtn").addEventListener("click", () => {
+    function salirAlLogin() {
       perfilActual = null;
       sessionStorage.removeItem(SESSION_KEY);
       localStorage.removeItem(SESSION_KEY);
+      document.querySelectorAll(".perfil-choice").forEach((b) => b.classList.remove("active"));
       document.getElementById("pinInput").value = "";
       document.getElementById("pinErr").textContent = "";
+      const modal = document.getElementById("detailModal");
+      if (modal) modal.hidden = true;
       document.title = "FLW AI · Call Center";
       document.getElementById("appView").hidden = true;
       document.getElementById("loginView").hidden = false;
+      document.getElementById("pinInput").focus();
+    }
+
+    document.getElementById("logoutBtn").addEventListener("click", salirAlLogin);
+    document.getElementById("switchUserBtn").addEventListener("click", salirAlLogin);
+    document.querySelectorAll(".perfil-choice").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".perfil-choice").forEach((b) => b.classList.toggle("active", b === btn));
+        document.getElementById("pinErr").textContent = "";
+        document.getElementById("pinInput").focus();
+      });
     });
 
     document.querySelectorAll("[data-tab]").forEach((btn) => {
