@@ -877,7 +877,7 @@
         <div class="login-tag">Call Center</div>
       </div>
       <h1>Ingresar al panel</h1>
-      <p class="login-desc">Elige el perfil e introduce su PIN. Llamadas (Sofía) y Cobranza no comparten datos.</p>
+      <p class="login-desc">El PIN de Llamadas o el de Cobranza abre la sesión. Después puedes cambiar de usuario sin volver a escribirlo. Los datos de cada perfil siguen separados.</p>
       <div class="perfil-choices" id="perfilChoices">
         <button type="button" class="perfil-choice" data-perfil="llamadas">Llamadas · Sofía</button>
         <button type="button" class="perfil-choice" data-perfil="cobranza">Cobranza</button>
@@ -925,7 +925,7 @@
         <div id="perfilStamp" class="perfil-stamp" hidden>Perfil: Llamadas · Sofía</div>
         <div id="syncStamp">Sincronizado: —</div>
         <a class="btn-ghost" href="../">Volver a Oficina 3D</a>
-        <button id="logoutBtn" class="btn-ghost" type="button">Bloquear con PIN</button>
+        <button id="logoutBtn" class="btn-ghost" type="button">Cerrar sesión</button>
       </div>
     </aside>
 
@@ -941,6 +941,7 @@
             <span class="switch-user-name" id="switchUserName">Llamadas · Sofía</span>
             <span class="switch-user-action">Cambiar de usuario</span>
           </button>
+          <button id="logoutHeaderBtn" class="btn-ghost" type="button">Cerrar sesión</button>
           <div class="status-banner">
             <span class="pulse"></span>
             <span id="statusBannerTxt">En prueba solo con James — no se llama a clientes</span>
@@ -1456,6 +1457,7 @@
   <script>
     const PIN_SHA256 = "47acfcaeb80bbdfe6fc481e55cdd35c9aa345a6d58fe359a90d1f16933f270eb";
     const SESSION_KEY = "floower_callcenter_unlocked_v1";
+    const PERFIL_KEY = "floower_callcenter_perfil_v1";
     const AGENTE_SOFIA_ID = "agent_0001m87br4eqf1nvrs7xcr875ys9";
     const AGENTE_COBRANZA_ID = "agent_2201m9dzxysvesqbr1fjfxx1pba7";
     // PIN de cada perfil solo como SHA-256, igual que el acceso original. No guardar el PIN en claro.
@@ -1478,6 +1480,7 @@
 
     let DATA = null;
     let perfilActual = null;
+    let recordarSesion = false;
     let CLIENTES_COB = { clientes: [] };
     let cobRange = "hoy";
     let ESTADO = { confirmados: [], seguimiento: [] };
@@ -1627,23 +1630,34 @@
         return;
       }
       const hash = await sha256Hex(pin);
-      const perfil = perfilPorHash(hash);
-      if (!perfil) {
+      const perfilPin = perfilPorHash(hash);
+      if (!perfilPin) {
         err.textContent = "PIN incorrecto.";
         return;
       }
       const elegido = document.querySelector(".perfil-choice.active")?.getAttribute("data-perfil") || "";
-      if (elegido && perfil.id !== elegido) {
-        err.textContent = "Ese PIN no es de este perfil.";
-        return;
-      }
+      const perfil = (elegido === "llamadas" || elegido === "cobranza") ? PERFILES[elegido] : perfilPin;
       err.textContent = "";
-      perfilActual = perfil;
-      sessionStorage.setItem(SESSION_KEY, perfil.id === "llamadas" ? "1" : "cobranza");
-      if (document.getElementById("rememberChk").checked) {
-        localStorage.setItem(SESSION_KEY, hash);
-      }
+      recordarSesion = document.getElementById("rememberChk").checked;
+      activarPerfil(perfil, { recordar: recordarSesion, hash: recordarSesion ? hash : "" });
       await enterApp();
+    }
+
+    function marcaSesion(perfil) {
+      return perfil.id === "llamadas" ? "1" : "cobranza";
+    }
+
+    function hashRecordado(saved) {
+      return saved === PIN_SHA256 || saved === PERFILES.cobranza.pinSha256;
+    }
+
+    function activarPerfil(perfil, opts) {
+      perfilActual = perfil;
+      sessionStorage.setItem(SESSION_KEY, marcaSesion(perfil));
+      if (opts && opts.recordar) {
+        if (opts.hash) localStorage.setItem(SESSION_KEY, opts.hash);
+        localStorage.setItem(PERFIL_KEY, perfil.id);
+      }
     }
 
     function perfilPorHash(hash) {
@@ -3292,10 +3306,23 @@
     document.getElementById("pinInput").addEventListener("keydown", (e) => {
       if (e.key === "Enter") unlockIfValid();
     });
+    async function cambiarDeUsuario() {
+      if (!perfilActual) return;
+      const next = esCobranza() ? PERFILES.llamadas : PERFILES.cobranza;
+      expandedGroups = new Set();
+      activarPerfil(next, { recordar: recordarSesion });
+      const modal = document.getElementById("detailModal");
+      if (modal) modal.hidden = true;
+      applyPerfilChrome();
+      await loadCalls();
+    }
+
     function salirAlLogin() {
       perfilActual = null;
+      recordarSesion = false;
       sessionStorage.removeItem(SESSION_KEY);
       localStorage.removeItem(SESSION_KEY);
+      localStorage.removeItem(PERFIL_KEY);
       document.querySelectorAll(".perfil-choice").forEach((b) => b.classList.remove("active"));
       document.getElementById("pinInput").value = "";
       document.getElementById("pinErr").textContent = "";
@@ -3308,7 +3335,8 @@
     }
 
     document.getElementById("logoutBtn").addEventListener("click", salirAlLogin);
-    document.getElementById("switchUserBtn").addEventListener("click", salirAlLogin);
+    document.getElementById("logoutHeaderBtn").addEventListener("click", salirAlLogin);
+    document.getElementById("switchUserBtn").addEventListener("click", cambiarDeUsuario);
     document.querySelectorAll(".perfil-choice").forEach((btn) => {
       btn.addEventListener("click", () => {
         document.querySelectorAll(".perfil-choice").forEach((b) => b.classList.toggle("active", b === btn));
@@ -3401,9 +3429,18 @@
     (async function boot() {
       const sess = sessionStorage.getItem(SESSION_KEY);
       const saved = localStorage.getItem(SESSION_KEY);
-      if (sess === "1" || (sess !== "cobranza" && saved === PIN_SHA256)) perfilActual = PERFILES.llamadas;
-      else if (sess === "cobranza" || saved === PERFILES.cobranza.pinSha256) perfilActual = PERFILES.cobranza;
-      else perfilActual = null;
+      const perfilSesion = sess === "1" ? PERFILES.llamadas : sess === "cobranza" ? PERFILES.cobranza : null;
+      if (perfilSesion) {
+        perfilActual = perfilSesion;
+        recordarSesion = hashRecordado(saved);
+      } else if (hashRecordado(saved)) {
+        const guardado = localStorage.getItem(PERFIL_KEY);
+        perfilActual = guardado === "cobranza" ? PERFILES.cobranza : guardado === "llamadas" ? PERFILES.llamadas : saved === PERFILES.cobranza.pinSha256 ? PERFILES.cobranza : PERFILES.llamadas;
+        recordarSesion = true;
+        sessionStorage.setItem(SESSION_KEY, marcaSesion(perfilActual));
+      } else {
+        perfilActual = null;
+      }
       if (perfilActual) await enterApp();
     })();
   </script>
