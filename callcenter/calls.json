@@ -1,5 +1,5 @@
 {
-  "generado_lima": "2026-12-09 15:33:22 Lima (UTC-5)",
+  "generado_lima": "2026-12-09 15:43:03 Lima (UTC-5)",
   "estado_sistema": "En vivo — lote de confirmaciones reales (desde 25/11/2026 17:39 Lima)",
   "agente": {
     "id": "agent_0001m87br4eqf1nvrs7xcr875ys9",
@@ -22,47 +22,47 @@
   },
   "twilio": {
     "numero_salida": "+1 908 676 6906",
-    "saldo_usd": 3.43,
-    "saldo_nota": "En vivo desde Twilio · saldo al 9/12/2026 3:33 p. m. Lima",
+    "saldo_usd": 0.62,
+    "saldo_nota": "En vivo desde Twilio · saldo al 9/12/2026 3:43 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-09 15:33:19 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-09 15:43:00 Lima (UTC-5)",
     "cuenta_estado": "active",
-    "saldo_alerta": false
+    "saldo_alerta": true
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-09",
     "hoy": {
       "total": 78,
       "conectables": 78,
-      "confirmadas": 6,
+      "confirmadas": 7,
       "reprogramadas": 0,
       "canceladas": 0,
-      "no_contesta": 67,
+      "no_contesta": 65,
       "errores": 0,
-      "tasa_confirmacion_pct": 8,
-      "monto_confirmado": 884.9
+      "tasa_confirmacion_pct": 9,
+      "monto_confirmado": 1133.9
     },
     "semana": {
       "total": 377,
       "conectables": 361,
-      "confirmadas": 16,
+      "confirmadas": 17,
       "reprogramadas": 2,
       "canceladas": 3,
-      "no_contesta": 330,
+      "no_contesta": 328,
       "errores": 16,
-      "tasa_confirmacion_pct": 4,
-      "monto_confirmado": 2996.7
+      "tasa_confirmacion_pct": 5,
+      "monto_confirmado": 3245.7
     },
     "total_historico": {
       "total": 536,
       "conectables": 507,
-      "confirmadas": 28,
+      "confirmadas": 29,
       "reprogramadas": 4,
       "canceladas": 8,
-      "no_contesta": 448,
+      "no_contesta": 446,
       "errores": 29,
       "tasa_confirmacion_pct": 6,
-      "monto_confirmado": 4764.7
+      "monto_confirmado": 5013.7
     }
   },
   "confirmados_extra": {
@@ -86,28 +86,28 @@
       "fecha_hora_lima": "09/12/2026 3:32:11 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Santiago",
       "celular": "+51 968 427 602",
       "celular_digits": "51968427602",
       "celular_mask": "+51 968 *** 602",
       "celular_ult4": "7602",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
+      "pedido_id": "39517",
+      "producto": "Regalo Inolvidable Rosa Eterna y Collar A mi hija x2",
+      "monto_num": 199.0,
+      "monto_texto": "S/199",
       "direccion": "—",
       "fecha_entrega": "—",
-      "ciudad": "",
-      "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "ciudad": "Luya",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Luya",
       "acepta_adelanto": null,
-      "resultado": "NO CONTESTA",
+      "resultado": "CONSULTA PENDIENTE",
       "es_prueba": false,
-      "duracion_secs": 0,
-      "duracion_texto": "0 s",
-      "resumen": "Sin resumen disponible.",
-      "titulo": "Llamada de confirmación",
+      "duracion_secs": 127,
+      "duracion_texto": "2 min 7 s",
+      "resumen": "El agente contactó al usuario para confirmar un pedido de dos rosas eternas y collares \"A mi hija\". El usuario expresó confusión por una discrepancia de precios entre Facebook y el pedido, además de mencionar otro pedido de \"trébol\" de otra empresa. El agente aclaró que el precio actual es 199 soles, se comprometió a consultar con la tienda por un precio más bajo y a dar seguimiento por WhatsApp.",
+      "titulo": "Discrepancia precio pedido",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -116,10 +116,121 @@
       "nota": "",
       "nueva_fecha": null,
       "motivo_cancelacion": null,
-      "terminacion": "",
-      "costo_usd": 0.0,
-      "audio_url": null,
-      "transcripcion": []
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.223,
+      "audio_url": "audio/conv_1701m9e821vse068c48krshm8cyb.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Buenas tardes."
+        },
+        {
+          "segundo": 3,
+          "rol": "agente",
+          "texto": "Buenas tardes. Le llamo para confirmar su pedido de las dos rosas eternas y collares A mi hija para Luya, ¿correcto?"
+        },
+        {
+          "segundo": 13,
+          "rol": "cliente",
+          "texto": "Ya. ¿Cuál-- de cuál collares?"
+        },
+        {
+          "segundo": 17,
+          "rol": "agente",
+          "texto": "Se trata del regalo que incluye las dos rosas eternas y los collares con el diseño A mi hija. Es un detalle..."
+        },
+        {
+          "segundo": 24,
+          "rol": "cliente",
+          "texto": "Ya, pero ahí, ahí en el Facebook indica-- sí, ahí en el Facebook indica un precio y cuando ya me-- eh, ingreso para soltar el pedido, indica otro precio. ¿Cuál es el no-normal?"
+        },
+        {
+          "segundo": 36,
+          "rol": "agente",
+          "texto": "Entiendo su duda. El precio vigente para su pedido es de ciento noventa y nueve soles. Déjeme consultar con la tienda si le podemos dejar un precio aún más bajo y le escribiré por WhatsApp para darle seguimiento a su caso. ¿Estaría bien?"
+        },
+        {
+          "segundo": 54,
+          "rol": "cliente",
+          "texto": "Ya, ya. Esa es de las, de las, de las rosas, ¿no es cierto?"
+        },
+        {
+          "segundo": 61,
+          "rol": "agente",
+          "texto": "Sí, es correcto,..."
+        },
+        {
+          "segundo": 62,
+          "rol": "cliente",
+          "texto": "Aló. Sí, sí. Sí, ¿por qué he hecho \"expedit\" también? Ahí me confunde."
+        },
+        {
+          "segundo": 69,
+          "rol": "agente",
+          "texto": "Disculpe la confusión, me..."
+        },
+        {
+          "segundo": 70,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 70,
+          "rol": "cliente",
+          "texto": "A ver, indica ahí, a ver. No, no, no, el pedido de collar, este, de, de trébol también. Pero eso, eso es en otra empresa."
+        },
+        {
+          "segundo": 82,
+          "rol": "agente",
+          "texto": "Entiendo, entonces nos enfocamos únicamente en su pedido de las dos rosas eternas y collares A mi..."
+        },
+        {
+          "segundo": 85,
+          "rol": "cliente",
+          "texto": "Ajá."
+        },
+        {
+          "segundo": 85,
+          "rol": "cliente",
+          "texto": "Eso."
+        },
+        {
+          "segundo": 90,
+          "rol": "agente",
+          "texto": "..."
+        },
+        {
+          "segundo": 90,
+          "rol": "cliente",
+          "texto": "Eso, ¿dón-dónde he quedado sin comunicarme? Por lo que-- a lo que después que he hecho el pedido, ahí indicaba un precio más distinto a lo que yo he visto en el Facebook."
+        },
+        {
+          "segundo": 101,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente. Como le..."
+        },
+        {
+          "segundo": 104,
+          "rol": "cliente",
+          "texto": "Bien."
+        },
+        {
+          "segundo": 105,
+          "rol": "agente",
+          "texto": "Como le comentaba, el precio de su pedido es de ciento noventa y nueve soles. Voy a consultar con la tienda si podemos aplicarle un precio menor y le escribiré por WhatsApp para darle seguimiento a su caso. ¿Estaría bien?"
+        },
+        {
+          "segundo": 121,
+          "rol": "cliente",
+          "texto": "Ya, ya."
+        }
+      ]
     },
     {
       "id": "conv_4601m9e81sd6eeh8ky8qycf1wcvq",
@@ -270,7 +381,7 @@
       "duracion_secs": 44,
       "duracion_texto": "44 s",
       "resumen": "El agente inició la llamada para confirmar un pedido de un dron avión acrobático de combate para Cercado de Lima. El usuario respondió inicialmente, pero luego dejó de contestar. El agente finalizó la llamada debido a la falta de respuesta del usuario tras varios intentos.",
-      "titulo": "Llamada de confirmación",
+      "titulo": "Confirmación pedido dron",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -334,28 +445,28 @@
       "fecha_hora_lima": "09/12/2026 3:31:40 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Santos",
       "celular": "+51 958 235 624",
       "celular_digits": "51958235624",
       "celular_mask": "+51 958 *** 624",
       "celular_ult4": "5624",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
+      "pedido_id": "39509",
+      "producto": "Cortina LED Inteligente NovaLux 3x3 metros",
+      "monto_num": 249.0,
+      "monto_texto": "S/249",
       "direccion": "—",
       "fecha_entrega": "—",
-      "ciudad": "",
-      "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
-      "acepta_adelanto": null,
-      "resultado": "NO CONTESTA",
+      "ciudad": "Macusani",
+      "agencia": "Olva Courier",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Olva Courier · Macusani",
+      "acepta_adelanto": true,
+      "resultado": "CONFIRMADO",
       "es_prueba": false,
-      "duracion_secs": 0,
-      "duracion_texto": "0 s",
-      "resumen": "Sin resumen disponible.",
-      "titulo": "Llamada de confirmación",
+      "duracion_secs": 71,
+      "duracion_texto": "1 min 11 s",
+      "resumen": "El agente confirmó un pedido de una cortina de luces para Macusani. Explicó que el producto incluye control y aplicación con 100 figuras, y que el envío se realizará por Olva Courier con un adelanto de 20 soles, pagando el resto al recoger. El agente confirmó que enviará los detalles de la agencia por WhatsApp. El usuario aceptó y mencionó que ya había proporcionado sus datos por WhatsApp. El agente finalizará la gestión enviando los números de cuenta para el adelanto por WhatsApp.",
+      "titulo": "Confirmación pedido luces",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -364,10 +475,66 @@
       "nota": "",
       "nueva_fecha": null,
       "motivo_cancelacion": null,
-      "terminacion": "",
-      "costo_usd": 0.0,
-      "audio_url": null,
-      "transcripcion": []
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.1142,
+      "audio_url": "audio/conv_6301m9e81hbefmfsggtahxdr0yf2.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 3,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "Hola, le saluda Sofía de la tienda. Le llamo para confirmar su pedido de la cortina de luces para Macusani, ¿correcto?"
+        },
+        {
+          "segundo": 13,
+          "rol": "cliente",
+          "texto": "Ah, así es."
+        },
+        {
+          "segundo": 15,
+          "rol": "agente",
+          "texto": "Perfecto. Le comento que la cortina de luces trae un control y una aplicación con la que se configuran hasta cien figuras distintas. Como no hay sede Shalom en Macusani, se lo podemos enviar por Olva Courier con un adelanto de veinte soles, y al recoger cancela el restante. Le confirmo por WhatsApp la agencia o la entrega de Olva, ¿estaría bien?"
+        },
+        {
+          "segundo": 43,
+          "rol": "cliente",
+          "texto": "Está bien, está bien."
+        },
+        {
+          "segundo": 44,
+          "rol": "agente",
+          "texto": "Excelente. ¿Me indica su nombre y su número de DNI para el envío, por favor?"
+        },
+        {
+          "segundo": 52,
+          "rol": "cliente",
+          "texto": "No lo tiene, sí los he puesto en el WhatsApp."
+        },
+        {
+          "segundo": 54,
+          "rol": "agente",
+          "texto": "Entiendo, no se preocupe. Le escribiré a su WhatsApp para enviarle los números de cuenta, para que pueda realizar su..."
+        },
+        {
+          "segundo": 62,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 63,
+          "rol": "agente",
+          "texto": "...adelanto. Que tenga un excelente día."
+        }
+      ]
     },
     {
       "id": "conv_5901m9e81dxpfprbw57jgzkhdjq9",
