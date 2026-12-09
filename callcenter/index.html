@@ -222,6 +222,12 @@
       font-size: 12px;
       color: var(--soft);
     }
+    .perfil-stamp {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--turquesa);
+      letter-spacing: 0.02em;
+    }
     .btn-ghost {
       background: var(--card);
       border: 1px solid var(--line);
@@ -251,6 +257,57 @@
       justify-content: space-between;
       gap: 12px;
       margin-bottom: 18px;
+    }
+    .topbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .switch-user {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1px;
+      background: var(--card);
+      border: 1px solid var(--turquesa);
+      color: var(--ink);
+      border-radius: 12px;
+      padding: 8px 12px 7px;
+      cursor: pointer;
+      text-align: left;
+      min-width: 196px;
+    }
+    .switch-user:hover { filter: brightness(1.08); }
+    .switch-user-kicker {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--turquesa);
+    }
+    .switch-user-name { font-size: 14px; font-weight: 800; line-height: 1.25; }
+    .switch-user-action { font-size: 12px; font-weight: 700; color: var(--soft); }
+    .perfil-choices {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin: 0 0 14px;
+    }
+    .perfil-choice {
+      background: var(--bg-deep);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px 8px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      color: var(--soft);
+    }
+    .perfil-choice.active {
+      border-color: var(--turquesa);
+      color: var(--ink);
+      background: rgba(46, 200, 192, 0.14);
     }
     .page-title { margin: 0; font-size: 22px; font-weight: 800; }
     .page-sub { font-size: 13px; color: var(--soft); margin-top: 3px; }
@@ -820,7 +877,11 @@
         <div class="login-tag">Call Center</div>
       </div>
       <h1>Ingresar al panel</h1>
-      <p class="login-desc">Introduce tu PIN de acceso para ver el historial de llamadas, transcripciones y grabaciones.</p>
+      <p class="login-desc">Elige el perfil e introduce su PIN. Llamadas (Sofía) y Cobranza no comparten datos.</p>
+      <div class="perfil-choices" id="perfilChoices">
+        <button type="button" class="perfil-choice" data-perfil="llamadas">Llamadas · Sofía</button>
+        <button type="button" class="perfil-choice" data-perfil="cobranza">Cobranza</button>
+      </div>
       <input id="pinInput" class="pin-input" type="password" inputmode="numeric" maxlength="12" placeholder="••••••" autocomplete="current-password" />
       <button id="pinBtn" class="btn-primary" type="button">Entrar</button>
       <label class="login-remember">
@@ -841,21 +902,27 @@
         <img src="branding/flw-ai-logo.png" alt="FLW AI" class="brand-logo" />
         <div>
           <div class="brand-title">FLW AI</div>
-          <div class="brand-sub">Call Center</div>
+          <div class="brand-sub" id="brandSub">Call Center</div>
         </div>
       </div>
 
       <nav class="nav-list" id="desktopNav">
-        <button class="nav-btn active" data-tab="panel"><span>Panel</span><span class="dot"></span></button>
-        <button class="nav-btn" data-tab="llamadas"><span>Llamadas</span><span id="navCount" class="nav-badge">0</span></button>
-        <button class="nav-btn" data-tab="confirmados"><span>Confirmados</span><span id="confCount" class="nav-badge">0</span></button>
-        <button class="nav-btn" data-tab="seguimiento"><span>Seguimiento</span><span id="segCount" class="nav-badge">0</span></button>
-        <button class="nav-btn" data-tab="cola"><span>Cola por llamar</span><span id="colaCount" class="nav-badge">0</span></button>
-        <button class="nav-btn" data-tab="flujo"><span>Cómo funciona</span><span class="dot"></span></button>
-        <button class="nav-btn" data-tab="agente"><span>Agente IA</span><span class="dot"></span></button>
+        <button class="nav-btn solo-llamadas active" data-tab="panel"><span>Panel</span><span class="dot"></span></button>
+        <button class="nav-btn solo-llamadas" data-tab="llamadas"><span>Llamadas</span><span id="navCount" class="nav-badge">0</span></button>
+        <button class="nav-btn solo-llamadas" data-tab="confirmados"><span>Confirmados</span><span id="confCount" class="nav-badge">0</span></button>
+        <button class="nav-btn solo-llamadas" data-tab="seguimiento"><span>Seguimiento</span><span id="segCount" class="nav-badge">0</span></button>
+        <button class="nav-btn solo-llamadas" data-tab="cola"><span>Cola por llamar</span><span id="colaCount" class="nav-badge">0</span></button>
+        <button class="nav-btn solo-llamadas" data-tab="flujo"><span>Cómo funciona</span><span class="dot"></span></button>
+        <button class="nav-btn solo-llamadas" data-tab="agente"><span>Agente IA</span><span class="dot"></span></button>
+        <button class="nav-btn solo-cobranza" data-tab="cob-panel" hidden><span>Panel</span><span class="dot"></span></button>
+        <button class="nav-btn solo-cobranza" data-tab="cob-llamadas" hidden><span>Llamadas</span><span id="cobNavCount" class="nav-badge">0</span></button>
+        <button class="nav-btn solo-cobranza" data-tab="cob-clientes" hidden><span>Clientes</span><span id="cobCliCount" class="nav-badge">0</span></button>
+        <button class="nav-btn solo-cobranza" data-tab="cob-compromisos" hidden><span>Compromisos</span><span id="cobCompCount" class="nav-badge">0</span></button>
+        <button class="nav-btn solo-cobranza" data-tab="cob-agente" hidden><span>Agente IA</span><span class="dot"></span></button>
       </nav>
 
       <div class="sidebar-foot">
+        <div id="perfilStamp" class="perfil-stamp" hidden>Perfil: Llamadas · Sofía</div>
         <div id="syncStamp">Sincronizado: —</div>
         <a class="btn-ghost" href="../">Volver a Oficina 3D</a>
         <button id="logoutBtn" class="btn-ghost" type="button">Bloquear con PIN</button>
@@ -868,15 +935,22 @@
           <h1 class="page-title" id="viewHeading">Panel general</h1>
           <div class="page-sub" id="viewSub">Zona horaria: Lima (UTC-5)</div>
         </div>
-        <div class="status-banner">
-          <span class="pulse"></span>
-          <span id="statusBannerTxt">En prueba solo con James — no se llama a clientes</span>
+        <div class="topbar-actions">
+          <button id="switchUserBtn" class="switch-user" type="button" aria-label="Cambiar de usuario. Perfil actual: Llamadas · Sofía">
+            <span class="switch-user-kicker">Usuario actual</span>
+            <span class="switch-user-name" id="switchUserName">Llamadas · Sofía</span>
+            <span class="switch-user-action">Cambiar de usuario</span>
+          </button>
+          <div class="status-banner">
+            <span class="pulse"></span>
+            <span id="statusBannerTxt">En prueba solo con James — no se llama a clientes</span>
+          </div>
         </div>
       </div>
       <div id="twilioAlert" class="saldo-alert" hidden></div>
 
       <!-- TAB: PANEL -->
-      <section id="tab-panel">
+      <section id="tab-panel" class="solo-llamadas">
         <div class="card" style="padding:12px 16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px">
           <div>
             <strong>Resumen de métricas</strong>
@@ -920,7 +994,7 @@
       </section>
 
       <!-- TAB: LLAMADAS -->
-      <section id="tab-llamadas" hidden>
+      <section id="tab-llamadas" class="solo-llamadas" hidden>
         <div class="card">
           <div class="filters">
             <input id="qInput" class="search-box" type="search" placeholder="Buscar por nombre, celular, pedido o producto..." />
@@ -969,7 +1043,7 @@
       </section>
 
       <!-- TAB: CONFIRMADOS -->
-      <section id="tab-confirmados" hidden>
+      <section id="tab-confirmados" class="solo-llamadas" hidden>
         <div class="card">
           <div class="card-head">
             <div>
@@ -1005,7 +1079,7 @@
       </section>
 
       <!-- TAB: SEGUIMIENTO -->
-      <section id="tab-seguimiento" hidden>
+      <section id="tab-seguimiento" class="solo-llamadas" hidden>
         <div class="card">
           <div class="card-head">
             <div>
@@ -1035,7 +1109,7 @@
       </section>
 
       <!-- TAB: COLA -->
-      <section id="tab-cola" hidden>
+      <section id="tab-cola" class="solo-llamadas" hidden>
         <div class="card">
           <div class="card-head">
             <div>
@@ -1068,7 +1142,7 @@
       </section>
 
       <!-- TAB: FLUJO -->
-      <section id="tab-flujo" hidden>
+      <section id="tab-flujo" class="solo-llamadas" hidden>
         <div class="card">
           <div class="card-head">
             <div>
@@ -1139,7 +1213,7 @@
       </section>
 
       <!-- TAB: AGENTE -->
-      <section id="tab-agente" hidden>
+      <section id="tab-agente" class="solo-llamadas" hidden>
         <div class="two-col">
           <div class="card">
             <h2 class="card-title" style="margin-bottom:12px">Ficha técnica del agente</h2>
@@ -1171,17 +1245,187 @@
           </ul>
         </div>
       </section>
+
+      <!-- PERFIL COBRANZA (oculto para Llamadas / Sofía) -->
+      <section id="tab-cob-panel" class="solo-cobranza" hidden>
+        <div class="card" style="padding:12px 16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px">
+          <div>
+            <strong>Resumen de cobranza</strong>
+            <span class="card-sub" id="cobKpiScope" style="margin-left:8px">Solo el agente de cobranza</span>
+          </div>
+          <div class="seg" id="cobRangeSeg">
+            <button type="button" data-range="hoy" class="active">Hoy</button>
+            <button type="button" data-range="semana">Últimos 7 días</button>
+            <button type="button" data-range="total_historico">Todo</button>
+          </div>
+        </div>
+        <div class="kpi-grid" id="cobKpiGrid"></div>
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2 class="card-title">Llamadas de cobranza</h2>
+              <div class="card-sub" id="cobRecentSub">Toca una fila para escuchar el audio y ver saldo, compromiso y fecha de recojo</div>
+            </div>
+            <button class="btn-ghost" type="button" id="verTodasCobBtn">Ver historial completo</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Fecha (Lima)</th>
+                  <th>Cliente</th>
+                  <th>Agencia</th>
+                  <th class="td-num">Monto debe</th>
+                  <th>Resultado</th>
+                  <th>Compromiso</th>
+                  <th>Fecha de recojo</th>
+                  <th>Audio</th>
+                </tr>
+              </thead>
+              <tbody id="cobRecentTbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="tab-cob-llamadas" class="solo-cobranza" hidden>
+        <div class="card">
+          <div class="filters">
+            <input id="cobQ" class="search-box" type="search" placeholder="Buscar por cliente, DNI, celular, agencia, producto o nota..." />
+            <select id="cobDate" class="select-box">
+              <option value="all">Todas las fechas</option>
+            </select>
+            <select id="cobRes" class="select-box">
+              <option value="ALL">Todos los resultados</option>
+              <option value="DICE QUE YA PAGÓ">Dijo que ya pagó</option>
+              <option value="COMPROMISO">Compromiso de pago</option>
+              <option value="PIDIÓ DATOS DE PAGO">Pidió datos de pago</option>
+              <option value="RECOJO">Fecha de recojo</option>
+              <option value="NO CONTESTA">No contesta</option>
+              <option value="SIN ACUERDO">Sin acuerdo</option>
+              <option value="ERROR">Error técnico</option>
+            </select>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Fecha (Lima)</th>
+                  <th>Cliente</th>
+                  <th>Celular</th>
+                  <th>Agencia</th>
+                  <th>Producto</th>
+                  <th class="td-num">Monto debe</th>
+                  <th>Resultado</th>
+                  <th>Compromiso</th>
+                  <th>Fecha de recojo</th>
+                  <th>Audio</th>
+                  <th>Nota</th>
+                </tr>
+              </thead>
+              <tbody id="cobCallsTbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="tab-cob-clientes" class="solo-cobranza" hidden>
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2 class="card-title">Clientes con saldo</h2>
+              <div class="card-sub" id="cobClientesSub">Pedidos que ya llegaron a la agencia Shalom u Olva y todavía tienen monto por cobrar</div>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Cliente</th>
+                  <th>DNI</th>
+                  <th>Celular</th>
+                  <th>Agencia</th>
+                  <th>Producto</th>
+                  <th>Sede de envío</th>
+                  <th class="td-num">Cant.</th>
+                  <th class="td-num">Monto total</th>
+                  <th class="td-num">Monto debe</th>
+                  <th>Última llamada</th>
+                </tr>
+              </thead>
+              <tbody id="cobClientesTbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="tab-cob-compromisos" class="solo-cobranza" hidden>
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2 class="card-title">Compromisos y recojo</h2>
+              <div class="card-sub" id="cobCompSub">Prometieron pagar, dieron fecha de recojo, pidieron las cuentas o dijeron que ya pagaron</div>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Fecha (Lima)</th>
+                  <th>Cliente</th>
+                  <th>Celular</th>
+                  <th>Agencia</th>
+                  <th class="td-num">Monto debe</th>
+                  <th>Compromiso</th>
+                  <th>Fecha de recojo</th>
+                  <th>Pidió datos</th>
+                  <th>Dice que ya pagó</th>
+                  <th>Nota</th>
+                </tr>
+              </thead>
+              <tbody id="cobCompTbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="tab-cob-agente" class="solo-cobranza" hidden>
+        <div class="two-col">
+          <div class="card">
+            <h2 class="card-title" style="margin-bottom:12px">Ficha del agente de cobranza</h2>
+            <div class="kv-list" id="cobAgentProps"></div>
+          </div>
+          <div class="card">
+            <h2 class="card-title" style="margin-bottom:12px">Qué hace esta llamada</h2>
+            <p class="card-sub" style="margin-top:0;line-height:1.5">
+              Llama a clientes de provincia cuyo pedido ya llegó a una agencia Shalom u Olva, para recordar el saldo pendiente. No se mezcla con las confirmaciones de Sofía.
+            </p>
+            <h3 class="card-title" style="margin:16px 0 8px;font-size:14px">Saludo inicial</h3>
+            <div class="script-box" id="cobAgentGreeting">—</div>
+          </div>
+        </div>
+        <div class="card">
+          <h3 class="card-title" style="margin-bottom:10px">Reglas del guion</h3>
+          <ul id="cobAgentRules" style="margin:0;padding-left:18px;color:var(--soft);font-size:13.5px;line-height:1.6"></ul>
+        </div>
+      </section>
     </main>
 
     <!-- MOBILE NAV -->
     <nav class="mobile-nav" id="mobileNav">
-      <button class="active" data-tab="panel">Panel</button>
-      <button data-tab="llamadas">Llamadas</button>
-      <button data-tab="confirmados">Confirmados</button>
-      <button data-tab="seguimiento">Seguimiento</button>
-      <button data-tab="cola">Cola</button>
-      <button data-tab="flujo">Flujo</button>
-      <button data-tab="agente">Agente</button>
+      <button class="solo-llamadas active" data-tab="panel">Panel</button>
+      <button class="solo-llamadas" data-tab="llamadas">Llamadas</button>
+      <button class="solo-llamadas" data-tab="confirmados">Confirmados</button>
+      <button class="solo-llamadas" data-tab="seguimiento">Seguimiento</button>
+      <button class="solo-llamadas" data-tab="cola">Cola</button>
+      <button class="solo-llamadas" data-tab="flujo">Flujo</button>
+      <button class="solo-llamadas" data-tab="agente">Agente</button>
+      <button class="solo-cobranza" data-tab="cob-panel" hidden>Panel</button>
+      <button class="solo-cobranza" data-tab="cob-llamadas" hidden>Llamadas</button>
+      <button class="solo-cobranza" data-tab="cob-clientes" hidden>Clientes</button>
+      <button class="solo-cobranza" data-tab="cob-compromisos" hidden>Compromisos</button>
+      <button class="solo-cobranza" data-tab="cob-agente" hidden>Agente</button>
     </nav>
   </div>
 
@@ -1212,8 +1456,30 @@
   <script>
     const PIN_SHA256 = "47acfcaeb80bbdfe6fc481e55cdd35c9aa345a6d58fe359a90d1f16933f270eb";
     const SESSION_KEY = "floower_callcenter_unlocked_v1";
+    const AGENTE_SOFIA_ID = "agent_0001m87br4eqf1nvrs7xcr875ys9";
+    const AGENTE_COBRANZA_ID = "agent_2201m9dzxysvesqbr1fjfxx1pba7";
+    // PIN de cada perfil solo como SHA-256, igual que el acceso original. No guardar el PIN en claro.
+    const PERFILES = {
+      llamadas: {
+        id: "llamadas",
+        pinSha256: PIN_SHA256,
+        datos: "calls.json",
+        estado: "seguimiento.json",
+        agentId: AGENTE_SOFIA_ID,
+      },
+      cobranza: {
+        id: "cobranza",
+        pinSha256: "cf41468f738252176f4cf360922e8e321db51ccd2fef4cdecff239abdb9ee262",
+        datos: "cobranza.json",
+        estado: "cobranza-clientes.json",
+        agentId: AGENTE_COBRANZA_ID,
+      },
+    };
 
     let DATA = null;
+    let perfilActual = null;
+    let CLIENTES_COB = { clientes: [] };
+    let cobRange = "hoy";
     let ESTADO = { confirmados: [], seguimiento: [] };
     let confTipoFilter = "all";
     let currentRange = "hoy";
@@ -1361,27 +1627,53 @@
         return;
       }
       const hash = await sha256Hex(pin);
-      if (hash !== PIN_SHA256) {
+      const perfil = perfilPorHash(hash);
+      if (!perfil) {
         err.textContent = "PIN incorrecto.";
         return;
       }
+      const elegido = document.querySelector(".perfil-choice.active")?.getAttribute("data-perfil") || "";
+      if (elegido && perfil.id !== elegido) {
+        err.textContent = "Ese PIN no es de este perfil.";
+        return;
+      }
       err.textContent = "";
-      sessionStorage.setItem(SESSION_KEY, "1");
+      perfilActual = perfil;
+      sessionStorage.setItem(SESSION_KEY, perfil.id === "llamadas" ? "1" : "cobranza");
       if (document.getElementById("rememberChk").checked) {
         localStorage.setItem(SESSION_KEY, hash);
       }
       await enterApp();
     }
 
+    function perfilPorHash(hash) {
+      if (hash === PIN_SHA256) return PERFILES.llamadas;
+      if (hash === PERFILES.cobranza.pinSha256) return PERFILES.cobranza;
+      return null;
+    }
+
+    function esCobranza() {
+      return perfilActual && perfilActual.id === "cobranza";
+    }
+
     async function enterApp() {
+      expandedGroups = new Set();
+      applyPerfilChrome();
       document.getElementById("loginView").hidden = true;
       document.getElementById("appView").hidden = false;
       await loadCalls();
     }
 
     async function loadCalls() {
+      if (esCobranza()) {
+        await loadCobranza();
+        return;
+      }
       const resp = await fetch("calls.json?_=" + Date.now());
       DATA = await resp.json();
+      if (DATA && Array.isArray(DATA.llamadas)) {
+        DATA.llamadas = DATA.llamadas.filter((c) => String(c?.agent_id || c?.agente_id || "").trim() !== AGENTE_COBRANZA_ID);
+      }
       try {
         const estadoResp = await fetch("seguimiento.json?_=" + Date.now());
         if (estadoResp.ok) ESTADO = await estadoResp.json();
@@ -2282,6 +2574,10 @@
     }
 
     function openDetail(id) {
+      if (esCobranza()) {
+        openDetailCobranza(id);
+        return;
+      }
       const c = (DATA?.llamadas || []).find((x) => x.id === id);
       if (!c) return;
       document.getElementById("dTitle").textContent = `${c.cliente} · ${c.producto}`;
@@ -2343,9 +2639,17 @@
     }
 
     function switchTab(tab) {
+      if (esCobranza()) {
+        switchTabCobranza(tab);
+        return;
+      }
       currentTab = tab;
       ["panel", "llamadas", "confirmados", "seguimiento", "cola", "flujo", "agente"].forEach((t) => {
         document.getElementById("tab-" + t).hidden = t !== tab;
+      });
+      ["cob-panel", "cob-llamadas", "cob-clientes", "cob-compromisos", "cob-agente"].forEach((t) => {
+        const el = document.getElementById("tab-" + t);
+        if (el) el.hidden = true;
       });
       document.querySelectorAll("[data-tab]").forEach((btn) => {
         btn.classList.toggle("active", btn.getAttribute("data-tab") === tab);
@@ -2364,23 +2668,674 @@
       document.getElementById("viewSub").textContent = s;
     }
 
+    function applyPerfilChrome() {
+      const cob = esCobranza();
+      document.querySelectorAll(".solo-llamadas").forEach((el) => { el.hidden = cob; });
+      document.querySelectorAll(".solo-cobranza").forEach((el) => { el.hidden = !cob; });
+      const sub = document.getElementById("brandSub");
+      if (sub) sub.textContent = cob ? "Cobranza" : "Call Center";
+      const stamp = document.getElementById("perfilStamp");
+      const nombrePerfil = cob ? "Cobranza" : "Llamadas · Sofía";
+      if (stamp) {
+        stamp.hidden = false;
+        stamp.textContent = "Perfil: " + nombrePerfil;
+      }
+      const switchName = document.getElementById("switchUserName");
+      if (switchName) switchName.textContent = nombrePerfil;
+      const switchBtn = document.getElementById("switchUserBtn");
+      if (switchBtn) switchBtn.setAttribute("aria-label", "Cambiar de usuario. Perfil actual: " + nombrePerfil);
+      document.title = cob ? "FLW AI · Cobranza" : "FLW AI · Call Center";
+      switchTab(cob ? "cob-panel" : "panel");
+    }
+
+    function switchTabCobranza(tab) {
+      const tabs = ["cob-panel", "cob-llamadas", "cob-clientes", "cob-compromisos", "cob-agente"];
+      if (!tabs.includes(tab)) tab = "cob-panel";
+      currentTab = tab;
+      tabs.forEach((t) => {
+        const el = document.getElementById("tab-" + t);
+        if (el) el.hidden = t !== tab;
+      });
+      ["panel", "llamadas", "confirmados", "seguimiento", "cola", "flujo", "agente"].forEach((t) => {
+        const el = document.getElementById("tab-" + t);
+        if (el) el.hidden = true;
+      });
+      document.querySelectorAll("[data-tab]").forEach((btn) => {
+        btn.classList.toggle("active", btn.getAttribute("data-tab") === tab);
+      });
+      const titles = {
+        "cob-panel": ["Panel de cobranza", "Saldo en agencia Shalom u Olva · hora Lima (UTC-5)"],
+        "cob-llamadas": ["Llamadas de cobranza", "Historial del agente de cobranza · no incluye las confirmaciones de Sofía"],
+        "cob-clientes": ["Clientes por cobrar", "Pedidos en agencia con saldo pendiente"],
+        "cob-compromisos": ["Compromisos y recojo", "Prometieron pagar, dieron fecha de recojo, pidieron cuentas o dijeron que ya pagaron"],
+        "cob-agente": ["Agente de cobranza", "Cobranza Provincia – Floower · separado de Sofía"],
+      };
+      const pair = titles[tab] || titles["cob-panel"];
+      document.getElementById("viewHeading").textContent = pair[0];
+      document.getElementById("viewSub").textContent = pair[1];
+    }
+
+    function cobCampo(c, ...keys) {
+      for (const k of keys) {
+        const v = c?.[k];
+        if (v == null) continue;
+        const s = String(v).trim();
+        if (s && s !== "—" && s.toLowerCase() !== "null") return s;
+      }
+      return "";
+    }
+
+    function cobNombre(c) {
+      return cobCampo(c, "cliente", "nombre", "nombre_cliente") || "—";
+    }
+
+    function parseMonto(v) {
+      if (typeof v === "number" && Number.isFinite(v)) return v;
+      let s = String(v ?? "").trim();
+      if (!s || s === "—") return 0;
+      s = s.replace(/s\//gi, "").replace(/soles/gi, "").trim();
+      if (s.includes(",") && s.includes(".")) {
+        if (s.lastIndexOf(",") > s.lastIndexOf(".")) s = s.replace(/\./g, "").replace(",", ".");
+        else s = s.replace(/,/g, "");
+      } else if (s.includes(",")) {
+        s = s.replace(",", ".");
+      }
+      const n = Number(s.replace(/[^\d.-]/g, ""));
+      return Number.isFinite(n) ? n : 0;
+    }
+
+    function fmtSoles(n) {
+      const v = Math.round(Number(n) * 100) / 100;
+      const hasDec = Math.abs(v - Math.trunc(v)) > 0.001;
+      return "S/" + v.toLocaleString("es-PE", { minimumFractionDigits: hasDec ? 2 : 0, maximumFractionDigits: 2 });
+    }
+
+    function montoTextoCob(v) {
+      if (v == null || String(v).trim() === "" || String(v).trim() === "—") return "—";
+      const s = String(v).trim();
+      if (/s\//i.test(s)) return s;
+      return fmtSoles(parseMonto(s));
+    }
+
+    function montoDebeDe(c) {
+      return montoTextoCob(cobCampo(c, "monto_debe_texto", "monto_debe", "saldo", "saldo_texto"));
+    }
+
+    function hoyLimaISO() {
+      try {
+        return new Intl.DateTimeFormat("en-CA", { timeZone: "America/Lima", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+      } catch (err) {
+        return new Date().toISOString().slice(0, 10);
+      }
+    }
+
+    function isoAddDays(iso, days) {
+      const m = String(iso || "").match(/^(\d{4})-(\d{2})-(\d{2})/);
+      if (!m) return "";
+      const dt = new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3])));
+      dt.setUTCDate(dt.getUTCDate() + days);
+      return dt.toISOString().slice(0, 10);
+    }
+
+    function fechaRefCob() {
+      return String(DATA?.kpis?.fecha_referencia_lima || "").trim() || hoyLimaISO();
+    }
+
+    function llamadasCobranzaVisibles() {
+      const agenteArchivo = String(DATA?.agente?.id || "").trim();
+      if (agenteArchivo && agenteArchivo !== AGENTE_COBRANZA_ID) return [];
+      return (DATA?.llamadas || []).filter((c) => {
+        const aid = String(c?.agent_id || c?.agente_id || "").trim();
+        return !aid || aid === AGENTE_COBRANZA_ID;
+      });
+    }
+
+    function esNoContestaCob(c) {
+      const r = String(c?.resultado || "").toUpperCase();
+      const term = String(c?.terminacion || "").toLowerCase();
+      if (r.includes("NO CONTESTA") || r.includes("BUZON") || r.includes("BUZÓN") || r.includes("VOICEMAIL")) return true;
+      if (term.includes("voicemail") || term.includes("buzón") || term.includes("buzon")) return true;
+      return false;
+    }
+
+    function resultadoCobranza(c) {
+      const r = String(c?.resultado || "").toUpperCase().trim();
+      if (r === "ERROR" || c?.es_error === true) return "ERROR";
+      if (truthyAcepta(c?.dice_ya_pago) || truthyAcepta(c?.pago_realizado)) return "DICE QUE YA PAGÓ";
+      if (truthyAcepta(c?.pide_datos_pago)) return "PIDIÓ DATOS DE PAGO";
+      if (cobCampo(c, "compromiso_pago", "compromiso")) return "COMPROMISO";
+      if (cobCampo(c, "fecha_recojo")) return "RECOJO";
+      if (esNoContestaCob(c)) return "NO CONTESTA";
+      if (r && r !== "—") return r;
+      return "SIN ACUERDO";
+    }
+
+    function esSeguimientoCob(c) {
+      const res = resultadoCobranza(c);
+      return res !== "ERROR" && res !== "NO CONTESTA" && res !== "SIN ACUERDO";
+    }
+
+    function pillCobranza(res) {
+      const map = {
+        "DICE QUE YA PAGÓ": ["pill-ok", "DICE QUE YA PAGÓ"],
+        COMPROMISO: ["pill-reprog", "COMPROMISO"],
+        "PIDIÓ DATOS DE PAGO": ["pill-pendiente", "PIDIÓ DATOS"],
+        RECOJO: ["pill-info", "RECOJO"],
+        "NO CONTESTA": ["pill-nc", "NO CONTESTA"],
+        "SIN ACUERDO": ["pill-info", "SIN ACUERDO"],
+        ERROR: ["pill-err", "ERROR"],
+      };
+      const pair = map[res] || ["pill-info", res || "—"];
+      return `<span class="pill ${pair[0]}">${esc(pair[1])}</span>`;
+    }
+
+    function siNoCob(v) {
+      if (v == null || String(v).trim() === "") return "—";
+      if (v === false) return "No";
+      if (truthyAcepta(v)) return "Sí";
+      const u = String(v).trim().toLowerCase();
+      if (u === "false" || u === "no" || u === "0") return "No";
+      return String(v);
+    }
+
+    function sortLlamadasCob(list) {
+      return list.slice().sort((a, b) => (Number(b.fecha_unix) || 0) - (Number(a.fecha_unix) || 0));
+    }
+
+    function llamadasEnRangoCob(range) {
+      const all = llamadasCobranzaVisibles();
+      const hoy = fechaRefCob();
+      if (range === "total_historico") return all;
+      if (range === "hoy") return all.filter((c) => callIsoDate(c) === hoy);
+      const desde = isoAddDays(hoy, -6);
+      return all.filter((c) => {
+        const iso = callIsoDate(c);
+        return iso && iso >= desde && iso <= hoy;
+      });
+    }
+
+    async function loadCobranza() {
+      const alerta = document.getElementById("twilioAlert");
+      if (alerta) {
+        alerta.hidden = true;
+        alerta.textContent = "";
+      }
+      try {
+        const resp = await fetch(PERFILES.cobranza.datos + "?_=" + Date.now());
+        if (!resp.ok) throw new Error("sin archivo");
+        DATA = await resp.json();
+      } catch (err) {
+        DATA = {
+          generado_lima: "—",
+          estado_sistema: "No se pudo leer el historial de cobranza",
+          agente: { id: AGENTE_COBRANZA_ID, nombre: "Cobranza Provincia – Floower" },
+          llamadas: [],
+        };
+      }
+      try {
+        const resp = await fetch(PERFILES.cobranza.estado + "?_=" + Date.now());
+        CLIENTES_COB = resp.ok ? await resp.json() : { clientes: [] };
+      } catch (err) {
+        CLIENTES_COB = { clientes: [] };
+      }
+      if (!CLIENTES_COB || !Array.isArray(CLIENTES_COB.clientes)) CLIENTES_COB = { clientes: [] };
+      const agenteArchivo = String(DATA?.agente?.id || "").trim();
+      if (agenteArchivo && agenteArchivo !== AGENTE_COBRANZA_ID) {
+        DATA.llamadas = [];
+        DATA.estado_sistema = "El archivo de cobranza no corresponde a este agente. No se muestran llamadas de otro perfil.";
+      } else if (!Array.isArray(DATA.llamadas)) {
+        DATA.llamadas = [];
+      }
+      document.getElementById("syncStamp").textContent = "Actualizado: " + (DATA.generado_lima || "—");
+      document.getElementById("statusBannerTxt").textContent = DATA.estado_sistema || "Cobranza";
+      document.getElementById("cobNavCount").textContent = String(llamadasCobranzaVisibles().length);
+      document.getElementById("cobCliCount").textContent = String(CLIENTES_COB.clientes.length);
+      document.getElementById("cobCompCount").textContent = String(llamadasCobranzaVisibles().filter(esSeguimientoCob).length);
+      fillCobDates();
+      renderCobKpis();
+      renderCobRecent();
+      renderCobLlamadas();
+      renderCobClientes();
+      renderCobCompromisos();
+      renderCobAgente();
+    }
+
+    function fillCobDates() {
+      const sel = document.getElementById("cobDate");
+      if (!sel) return;
+      const prev = sel.value || "all";
+      const dates = [...new Set(llamadasCobranzaVisibles().map(callIsoDate).filter(Boolean))].sort().reverse();
+      sel.innerHTML = '<option value="all">Todas las fechas</option>' + dates.map((iso) => {
+        const [y, m, d] = iso.split("-");
+        return `<option value="${esc(iso)}">${esc(d + "/" + m + "/" + y)}</option>`;
+      }).join("");
+      if ([...sel.options].some((o) => o.value === prev)) sel.value = prev;
+    }
+
+    function renderCobKpis() {
+      const list = llamadasEnRangoCob(cobRange);
+      const ref = fechaRefCob();
+      const parts = ref.split("-");
+      const corta = parts.length === 3 ? `${parts[2]}/${parts[1]}/${parts[0]}` : ref;
+      const desc = cobRange === "hoy"
+        ? `Hoy ${corta} (hora Lima) · solo cobranza`
+        : cobRange === "semana"
+        ? `Últimos 7 días hasta ${corta} · solo cobranza`
+        : "Todo el historial de cobranza";
+      const scope = document.getElementById("cobKpiScope");
+      if (scope) scope.textContent = desc;
+      const hoyBtn = document.querySelector('#cobRangeSeg button[data-range="hoy"]');
+      if (hoyBtn && parts.length === 3) hoyBtn.textContent = "Hoy (" + Number(parts[2]) + "/" + parts[1] + ")";
+      const ya = list.filter((c) => resultadoCobranza(c) === "DICE QUE YA PAGÓ").length;
+      const comp = list.filter((c) => cobCampo(c, "compromiso_pago", "compromiso")).length;
+      const datos = list.filter((c) => truthyAcepta(c.pide_datos_pago)).length;
+      const nc = list.filter((c) => resultadoCobranza(c) === "NO CONTESTA").length;
+      const errores = list.filter((c) => resultadoCobranza(c) === "ERROR").length;
+      const saldo = (CLIENTES_COB.clientes || []).reduce((acc, cli) => acc + parseMonto(cli.monto_debe ?? cli.saldo ?? cli.monto_debe_texto), 0);
+      const cards = [
+        { label: "Llamadas", val: String(list.length), sub: "Solo el agente de cobranza", cls: "" },
+        { label: "Dijeron que ya pagaron", val: String(ya), sub: "Dijeron que el saldo ya estaba pagado", cls: "green" },
+        { label: "Con compromiso", val: String(comp), sub: "Fecha o frase en que prometieron pagar", cls: "blue" },
+        { label: "Pidieron datos de pago", val: String(datos), sub: "Hay que enviarles las cuentas por WhatsApp", cls: "amber" },
+        { label: "No contesta", val: String(nc), sub: `${errores} errores técnicos`, cls: "" },
+        { label: "Saldo por cobrar", val: fmtSoles(saldo), sub: "Suma de Monto debe en la lista de clientes", cls: "pink" },
+      ];
+      document.getElementById("cobKpiGrid").innerHTML = cards.map((c) => `
+        <div class="kpi-card">
+          <div class="kpi-label">${esc(c.label)}</div>
+          <div class="kpi-val ${c.cls}">${esc(c.val)}</div>
+          <div class="kpi-sub">${esc(c.sub)}</div>
+        </div>`).join("");
+    }
+
+    function cobRecentRow(c) {
+      return `
+        <tr class="click-row" data-id="${esc(c.id)}">
+          <td>${esc(c.fecha_hora_lima || "—")}</td>
+          <td><strong>${esc(cobNombre(c))}</strong><span class="subtxt">${phoneWithCopy(c)}</span></td>
+          <td>${esc(cobCampo(c, "agencia") || "—")}</td>
+          <td class="td-num">${esc(montoDebeDe(c))}</td>
+          <td>${pillCobranza(resultadoCobranza(c))}</td>
+          <td>${esc(cobCampo(c, "compromiso_pago", "compromiso") || "—")}</td>
+          <td>${esc(cobCampo(c, "fecha_recojo") || "—")}</td>
+          <td>${audioPill(c, "MP3")}</td>
+        </tr>`;
+    }
+
+    function cobRecentGroup(g) {
+      const open = expandedGroups.has(g.key);
+      const c = g.latest;
+      let html = `
+        <tr class="group-row${open ? " open" : ""}" data-group="${esc(g.key)}" aria-expanded="${open ? "true" : "false"}">
+          ${groupFechaCell(c.fecha_hora_lima || "—")}
+          <td><strong>${esc(cobNombre(c))}</strong>${intentosBadge(g.attempts.length)}<span class="subtxt">${phoneWithCopy(c)}</span></td>
+          <td>${esc(cobCampo(c, "agencia") || "—")}</td>
+          <td class="td-num">${esc(montoDebeDe(c))}</td>
+          <td>${pillCobranza(resultadoCobranza(c))}</td>
+          <td>${esc(cobCampo(c, "compromiso_pago", "compromiso") || "—")}</td>
+          <td>${esc(cobCampo(c, "fecha_recojo") || "—")}</td>
+          <td>${audioPill(c, "MP3")}</td>
+        </tr>`;
+      if (open) {
+        attemptsChrono(g).forEach((a, i) => {
+          html += `
+        <tr class="click-row sub-row" data-id="${esc(a.id)}">
+          ${intentoFechaCell(a.fecha_hora_lima || "—", i + 1)}
+          <td><strong>${esc(cobNombre(a))}</strong><span class="subtxt">${phoneWithCopy(a)}</span></td>
+          <td>${esc(cobCampo(a, "agencia") || "—")}</td>
+          <td class="td-num">${esc(montoDebeDe(a))}</td>
+          <td>${pillCobranza(resultadoCobranza(a))}</td>
+          <td>${esc(cobCampo(a, "compromiso_pago", "compromiso") || "—")}</td>
+          <td>${esc(cobCampo(a, "fecha_recojo") || "—")}</td>
+          <td>${audioPill(a, "MP3")}</td>
+        </tr>`;
+        });
+      }
+      return html;
+    }
+
+    function renderCobRecent() {
+      const list = sortLlamadasCob(llamadasCobranzaVisibles());
+      const tbody = document.getElementById("cobRecentTbody");
+      const sub = document.getElementById("cobRecentSub");
+      const groups = groupCalls(list);
+      if (sub) {
+        sub.textContent = list.length
+          ? groups.length + " cliente" + (groups.length === 1 ? "" : "s") + " · " + list.length + " llamada" + (list.length === 1 ? "" : "s") + " · toca una fila para ver el saldo, el compromiso y la fecha de recojo"
+          : "Aún no hay llamadas de cobranza";
+      }
+      if (!list.length) {
+        tbody.innerHTML = `<tr><td colspan="8" style="text-align:center;color:var(--soft);padding:24px">Aún no hay llamadas del agente de cobranza. Las confirmaciones de Sofía no aparecen en este perfil.</td></tr>`;
+        return;
+      }
+      tbody.innerHTML = renderGroupedRows(list, cobRecentRow, cobRecentGroup);
+    }
+
+    function filtrarCobLlamadas() {
+      const q = document.getElementById("cobQ").value.trim().toLowerCase();
+      const df = document.getElementById("cobDate").value;
+      const rf = document.getElementById("cobRes").value;
+      return sortLlamadasCob(llamadasCobranzaVisibles()).filter((c) => {
+        if (df !== "all" && callIsoDate(c) !== df) return false;
+        if (rf !== "ALL" && resultadoCobranza(c) !== rf) return false;
+        if (!q) return true;
+        const hay = [c.cliente, c.nombre, c.nombre_cliente, c.dni, c.celular, c.celular_digits, c.agencia, c.sede_envio, c.producto, c.nota, c.compromiso_pago, c.fecha_recojo, c.id, c.resumen, c.monto_debe, c.saldo].join(" ").toLowerCase();
+        return hay.includes(q);
+      });
+    }
+
+    function cobHistRow(c) {
+      return `
+        <tr class="click-row" data-id="${esc(c.id)}">
+          <td style="white-space:nowrap">${esc(c.fecha_hora_lima || "—")}</td>
+          <td><strong>${esc(cobNombre(c))}</strong><span class="subtxt">${esc(cobCampo(c, "dni") ? "DNI " + cobCampo(c, "dni") : (c.titulo || ""))}</span></td>
+          <td>${phoneWithCopy(c)}</td>
+          <td>${esc(cobCampo(c, "agencia") || "—")}<span class="subtxt">${esc(cobCampo(c, "sede_envio", "sede") || "")}</span></td>
+          <td>${esc(cobCampo(c, "producto") || "—")}</td>
+          <td class="td-num">${esc(montoDebeDe(c))}</td>
+          <td>${pillCobranza(resultadoCobranza(c))}</td>
+          <td>${esc(cobCampo(c, "compromiso_pago", "compromiso") || "—")}</td>
+          <td>${esc(cobCampo(c, "fecha_recojo") || "—")}</td>
+          <td>${audioPill(c, "Escuchar")}</td>
+          ${notaCell(c)}
+        </tr>`;
+    }
+
+    function cobHistGroup(g) {
+      const open = expandedGroups.has(g.key);
+      const c = g.latest;
+      let html = `
+        <tr class="group-row${open ? " open" : ""}" data-group="${esc(g.key)}" aria-expanded="${open ? "true" : "false"}">
+          ${groupFechaCell(c.fecha_hora_lima || "—")}
+          <td><strong>${esc(cobNombre(c))}</strong>${intentosBadge(g.attempts.length)}<span class="subtxt">${esc(cobCampo(c, "dni") ? "DNI " + cobCampo(c, "dni") : "")}</span></td>
+          <td>${phoneWithCopy(c)}</td>
+          <td>${esc(cobCampo(c, "agencia") || "—")}<span class="subtxt">${esc(cobCampo(c, "sede_envio", "sede") || "")}</span></td>
+          <td>${esc(cobCampo(c, "producto") || "—")}</td>
+          <td class="td-num">${esc(montoDebeDe(c))}</td>
+          <td>${pillCobranza(resultadoCobranza(c))}</td>
+          <td>${esc(cobCampo(c, "compromiso_pago", "compromiso") || "—")}</td>
+          <td>${esc(cobCampo(c, "fecha_recojo") || "—")}</td>
+          <td>${audioPill(c, "Escuchar")}</td>
+          ${notaCell(c)}
+        </tr>`;
+      if (open) {
+        attemptsChrono(g).forEach((a, i) => {
+          html += `
+        <tr class="click-row sub-row" data-id="${esc(a.id)}">
+          ${intentoFechaCell(a.fecha_hora_lima || "—", i + 1)}
+          <td><strong>${esc(cobNombre(a))}</strong></td>
+          <td>${phoneWithCopy(a)}</td>
+          <td>${esc(cobCampo(a, "agencia") || "—")}</td>
+          <td>${esc(cobCampo(a, "producto") || "—")}</td>
+          <td class="td-num">${esc(montoDebeDe(a))}</td>
+          <td>${pillCobranza(resultadoCobranza(a))}</td>
+          <td>${esc(cobCampo(a, "compromiso_pago", "compromiso") || "—")}</td>
+          <td>${esc(cobCampo(a, "fecha_recojo") || "—")}</td>
+          <td>${audioPill(a, "Escuchar")}</td>
+          ${notaCell(a)}
+        </tr>`;
+        });
+      }
+      return html;
+    }
+
+    function renderCobLlamadas() {
+      const filtered = filtrarCobLlamadas();
+      const tbody = document.getElementById("cobCallsTbody");
+      if (!filtered.length) {
+        tbody.innerHTML = `<tr><td colspan="11" style="text-align:center;color:var(--soft);padding:24px">No hay llamadas de cobranza con ese filtro. Este perfil no muestra las llamadas de Sofía.</td></tr>`;
+        return;
+      }
+      tbody.innerHTML = renderGroupedRows(filtered, cobHistRow, cobHistGroup);
+    }
+
+    function ultimaLlamadaCliente(cli) {
+      const phone = String(cli?.celular || "").replace(/\D/g, "").slice(-9);
+      const id = String(cli?.id || cli?.pedido_id || "").replace(/^#/, "");
+      const hits = llamadasCobranzaVisibles().filter((c) => {
+        const cPhone = String(c.celular_digits || c.celular || "").replace(/\D/g, "").slice(-9);
+        const cId = String(c.pedido_id || c.cliente_id || c.id_cliente || "").replace(/^#/, "");
+        if (id && cId && id === cId) return true;
+        return Boolean(phone && cPhone && phone === cPhone);
+      });
+      hits.sort((a, b) => (Number(b.fecha_unix) || 0) - (Number(a.fecha_unix) || 0));
+      return hits[0] || null;
+    }
+
+    function renderCobClientes() {
+      const list = CLIENTES_COB.clientes || [];
+      const sub = document.getElementById("cobClientesSub");
+      if (sub) {
+        sub.textContent = list.length
+          ? list.length + " cliente" + (list.length === 1 ? "" : "s") + " con saldo · la lista no se mezcla con el seguimiento de confirmaciones"
+          : "Aún no hay clientes cargados en cobranza-clientes.json";
+      }
+      const tbody = document.getElementById("cobClientesTbody");
+      if (!list.length) {
+        tbody.innerHTML = `<tr><td colspan="11" style="text-align:center;color:var(--soft);padding:24px">Aún no hay clientes de cobranza. Cuando se cargue la lista (ID, cliente, DNI, celular, agencia, producto, sede de envío, cantidad, monto total y monto que debe) aparecerá aquí, separada de Sofía.</td></tr>`;
+        return;
+      }
+      tbody.innerHTML = list.map((r) => {
+        const call = ultimaLlamadaCliente(r);
+        const attrs = call?.id ? ` class="click-row" data-id="${esc(call.id)}"` : "";
+        const tel = recordAsCall(r);
+        return `
+        <tr${attrs}>
+          <td>${esc(r.id || r.pedido_id || "—")}</td>
+          <td><strong>${esc(r.cliente || r.nombre || "—")}</strong></td>
+          <td>${esc(r.dni || "—")}</td>
+          <td>${phoneWithCopy(tel)}</td>
+          <td>${esc(r.agencia || "—")}</td>
+          <td>${esc(r.producto || "—")}</td>
+          <td>${esc(r.sede_envio || r.sede || "—")}</td>
+          <td class="td-num">${esc(r.cantidad ?? "—")}</td>
+          <td class="td-num">${esc(montoTextoCob(r.monto_total ?? r.total))}</td>
+          <td class="td-num">${esc(montoTextoCob(r.monto_debe ?? r.saldo))}</td>
+          <td>${call ? esc(call.fecha_hora_lima || "—") + "<span class=\"subtxt\">" + esc(resultadoCobranza(call)) + "</span>" : "Sin llamada"}</td>
+        </tr>`;
+      }).join("");
+    }
+
+    function cobCompRow(c) {
+      return `
+        <tr class="click-row" data-id="${esc(c.id)}">
+          <td style="white-space:nowrap">${esc(c.fecha_hora_lima || "—")}</td>
+          <td><strong>${esc(cobNombre(c))}</strong></td>
+          <td>${phoneWithCopy(c)}</td>
+          <td>${esc(cobCampo(c, "agencia") || "—")}</td>
+          <td class="td-num">${esc(montoDebeDe(c))}</td>
+          <td>${esc(cobCampo(c, "compromiso_pago", "compromiso") || "—")}</td>
+          <td>${esc(cobCampo(c, "fecha_recojo") || "—")}</td>
+          <td>${esc(siNoCob(c.pide_datos_pago))}</td>
+          <td>${esc(siNoCob(c.dice_ya_pago ?? c.pago_realizado))}</td>
+          ${notaCell(c)}
+        </tr>`;
+    }
+
+    function cobCompGroup(g) {
+      const open = expandedGroups.has(g.key);
+      const c = g.latest;
+      let html = `
+        <tr class="group-row${open ? " open" : ""}" data-group="${esc(g.key)}" aria-expanded="${open ? "true" : "false"}">
+          ${groupFechaCell(c.fecha_hora_lima || "—")}
+          <td><strong>${esc(cobNombre(c))}</strong>${intentosBadge(g.attempts.length)}</td>
+          <td>${phoneWithCopy(c)}</td>
+          <td>${esc(cobCampo(c, "agencia") || "—")}</td>
+          <td class="td-num">${esc(montoDebeDe(c))}</td>
+          <td>${esc(cobCampo(c, "compromiso_pago", "compromiso") || "—")}</td>
+          <td>${esc(cobCampo(c, "fecha_recojo") || "—")}</td>
+          <td>${esc(siNoCob(c.pide_datos_pago))}</td>
+          <td>${esc(siNoCob(c.dice_ya_pago ?? c.pago_realizado))}</td>
+          ${notaCell(c)}
+        </tr>`;
+      if (open) {
+        attemptsChrono(g).forEach((a, i) => {
+          html += `
+        <tr class="click-row sub-row" data-id="${esc(a.id)}">
+          ${intentoFechaCell(a.fecha_hora_lima || "—", i + 1)}
+          <td><strong>${esc(cobNombre(a))}</strong></td>
+          <td>${phoneWithCopy(a)}</td>
+          <td>${esc(cobCampo(a, "agencia") || "—")}</td>
+          <td class="td-num">${esc(montoDebeDe(a))}</td>
+          <td>${esc(cobCampo(a, "compromiso_pago", "compromiso") || "—")}</td>
+          <td>${esc(cobCampo(a, "fecha_recojo") || "—")}</td>
+          <td>${esc(siNoCob(a.pide_datos_pago))}</td>
+          <td>${esc(siNoCob(a.dice_ya_pago ?? a.pago_realizado))}</td>
+          ${notaCell(a)}
+        </tr>`;
+        });
+      }
+      return html;
+    }
+
+    function renderCobCompromisos() {
+      const list = sortLlamadasCob(llamadasCobranzaVisibles().filter(esSeguimientoCob));
+      const sub = document.getElementById("cobCompSub");
+      if (sub) {
+        sub.textContent = list.length
+          ? list.length + " llamada" + (list.length === 1 ? "" : "s") + " con compromiso, recojo, pedido de cuentas o pago declarado"
+          : "Todavía no hay compromisos de pago ni fechas de recojo";
+      }
+      const tbody = document.getElementById("cobCompTbody");
+      if (!list.length) {
+        tbody.innerHTML = `<tr><td colspan="10" style="text-align:center;color:var(--soft);padding:24px">Cuando una llamada de cobranza deje compromiso de pago, fecha de recojo, pedido de cuentas o un «ya pagué», se listará aquí.</td></tr>`;
+        return;
+      }
+      tbody.innerHTML = renderGroupedRows(list, cobCompRow, cobCompGroup);
+    }
+
+    function renderCobAgente() {
+      const a = DATA?.agente || {};
+      const props = [
+        ["Nombre", a.nombre || "Cobranza Provincia – Floower"],
+        ["ID del agente", a.id || AGENTE_COBRANZA_ID],
+        ["Número Twilio", a.numero_salida || "+1 908 676 6906"],
+        ["ID del número", a.phone_number_id || "phnum_8201m87hjz9besxvh42hb2gt27vm"],
+        ["Número compartido", a.numero_compartido_con || "Mismo número que Sofía. Este perfil no mezcla esas llamadas."],
+        ["Idioma", a.idioma || "Español (Perú)"],
+        ["Variables", (a.variables || []).join(", ")],
+        ["Datos después de la llamada", (a.datos_post_llamada || ["pago_realizado", "compromiso_pago", "nota", "pide_datos_pago", "dice_ya_pago", "fecha_recojo"]).join(", ")],
+        ["Herramientas", (a.herramientas || []).join(", ")],
+      ];
+      document.getElementById("cobAgentProps").innerHTML = props
+        .map(([k, v]) => `<div class="kv-item"><span>${esc(k)}</span><strong>${esc(v)}</strong></div>`)
+        .join("");
+      document.getElementById("cobAgentGreeting").textContent = a.saludo_inicial || "—";
+      const reglas = [
+        "Recuerda el saldo de pedidos que ya llegaron a una agencia Shalom u Olva. No confirma pedidos nuevos: eso sigue en el perfil de Llamadas (Sofía).",
+        "No pide tarjetas, claves ni números de cuenta por teléfono. Si la persona quiere pagar, las cuentas se envían por WhatsApp.",
+        "Si no contesta o es buzón, no deja mensaje.",
+        "Esta pantalla no inicia llamadas.",
+      ];
+      document.getElementById("cobAgentRules").innerHTML = reglas.map((t) => `<li>${esc(t)}</li>`).join("");
+    }
+
+    function openDetailCobranza(id) {
+      const c = llamadasCobranzaVisibles().find((x) => x.id === id);
+      if (!c) return;
+      document.getElementById("dTitle").textContent = `${cobNombre(c)} · ${cobCampo(c, "producto") || "Cobranza"}`;
+      document.getElementById("dSub").textContent = `${c.fecha_hora_lima || "—"} · ${c.canal || "Teléfono"} · ${c.id}`;
+      document.getElementById("dBadges").innerHTML =
+        pillCobranza(resultadoCobranza(c)) +
+        ` <span class="pill pill-info">${esc(c.duracion_texto || "—")}</span>`;
+      const audioBox = document.getElementById("dAudioBox");
+      if (c.audio_url) {
+        audioBox.innerHTML = `
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px">
+            <span style="font-size:12px;color:var(--soft);font-weight:700">GRABACIÓN MP3</span>
+            <a href="${esc(c.audio_url)}" download style="font-size:12px;color:var(--turquesa);font-weight:700;text-decoration:none">Descargar MP3</a>
+          </div>
+          <audio controls preload="none" src="${esc(c.audio_url)}"></audio>`;
+      } else {
+        audioBox.innerHTML = `<div style="font-size:12.5px;color:var(--soft)">Esta llamada no tiene grabación de audio utilizable.</div>`;
+      }
+      document.getElementById("dSummary").textContent = c.resumen || "Sin resumen.";
+      const metaRows = [
+        ["DNI", cobCampo(c, "dni") || "—"],
+        ["Celular", displayPhone(c)],
+        ["Agencia", cobCampo(c, "agencia") || "—"],
+        ["Sede de envío", cobCampo(c, "sede_envio", "sede") || "—"],
+        ["Producto", cobCampo(c, "producto") || "—"],
+        ["Cantidad", cobCampo(c, "cantidad") || "—"],
+        ["Monto total", montoTextoCob(cobCampo(c, "monto_total_texto", "monto_total", "total"))],
+        ["Monto debe", montoDebeDe(c)],
+        ["Pago realizado", siNoCob(c.pago_realizado)],
+        ["Dice que ya pagó", siNoCob(c.dice_ya_pago)],
+        ["Compromiso de pago", cobCampo(c, "compromiso_pago", "compromiso") || "—"],
+        ["Pidió datos de pago", siNoCob(c.pide_datos_pago)],
+        ["Fecha de recojo", cobCampo(c, "fecha_recojo") || "—"],
+        ["Nota", cobCampo(c, "nota") || "—"],
+        ["Cierre técnico", c.terminacion || "—"],
+      ];
+      document.getElementById("dMeta").innerHTML = metaRows
+        .map(([k, v]) => `<div class="kv-item"><span>${esc(k)}</span><strong>${esc(v)}</strong></div>`)
+        .join("");
+      const tr = document.getElementById("dTranscript");
+      if (!c.transcripcion || !c.transcripcion.length) {
+        tr.innerHTML = `<div style="font-size:13px;color:var(--soft)">No hubo transcripción registrada.</div>`;
+      } else {
+        tr.innerHTML = c.transcripcion.map((t) => {
+          const cls = t.rol === "cliente" ? "cliente" : t.rol === "sistema" ? "sistema" : "agente";
+          const label = t.rol === "cliente" ? "Cliente" : t.rol === "sistema" ? "Sistema" : "Agente IA";
+          return `
+              <div class="bubble ${cls}">
+                <div class="bubble-meta">${label} · ${fmtSec(t.segundo)}</div>
+                <div>${esc(t.texto)}</div>
+              </div>`;
+        }).join("");
+      }
+      document.getElementById("detailModal").hidden = false;
+    }
+
     // Events
     document.getElementById("pinBtn").addEventListener("click", unlockIfValid);
     document.getElementById("pinInput").addEventListener("keydown", (e) => {
       if (e.key === "Enter") unlockIfValid();
     });
-    document.getElementById("logoutBtn").addEventListener("click", () => {
+    function salirAlLogin() {
+      perfilActual = null;
       sessionStorage.removeItem(SESSION_KEY);
       localStorage.removeItem(SESSION_KEY);
+      document.querySelectorAll(".perfil-choice").forEach((b) => b.classList.remove("active"));
       document.getElementById("pinInput").value = "";
+      document.getElementById("pinErr").textContent = "";
+      const modal = document.getElementById("detailModal");
+      if (modal) modal.hidden = true;
+      document.title = "FLW AI · Call Center";
       document.getElementById("appView").hidden = true;
       document.getElementById("loginView").hidden = false;
+      document.getElementById("pinInput").focus();
+    }
+
+    document.getElementById("logoutBtn").addEventListener("click", salirAlLogin);
+    document.getElementById("switchUserBtn").addEventListener("click", salirAlLogin);
+    document.querySelectorAll(".perfil-choice").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".perfil-choice").forEach((b) => b.classList.toggle("active", b === btn));
+        document.getElementById("pinErr").textContent = "";
+        document.getElementById("pinInput").focus();
+      });
     });
 
     document.querySelectorAll("[data-tab]").forEach((btn) => {
       btn.addEventListener("click", () => switchTab(btn.getAttribute("data-tab")));
     });
     document.getElementById("verTodasBtn").addEventListener("click", () => switchTab("llamadas"));
+    document.getElementById("verTodasCobBtn").addEventListener("click", () => switchTab("cob-llamadas"));
+
+    document.querySelectorAll("#cobRangeSeg button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        cobRange = btn.getAttribute("data-range");
+        document.querySelectorAll("#cobRangeSeg button").forEach((b) => b.classList.toggle("active", b === btn));
+        if (esCobranza()) renderCobKpis();
+      });
+    });
+
+    ["cobQ", "cobDate", "cobRes"].forEach((id) => {
+      const el = document.getElementById(id);
+      el.addEventListener("input", () => { if (esCobranza()) renderCobLlamadas(); });
+      el.addEventListener("change", () => { if (esCobranza()) renderCobLlamadas(); });
+    });
 
     document.querySelectorAll("#kpiRangeSeg button").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -2426,6 +3381,9 @@
         else expandedGroups.add(key);
         if (group.closest("#recentTbody")) renderRecent();
         else if (group.closest("#confirmadosTbody")) renderConfirmados();
+        else if (group.closest("#cobRecentTbody")) renderCobRecent();
+        else if (group.closest("#cobCallsTbody")) renderCobLlamadas();
+        else if (group.closest("#cobCompTbody")) renderCobCompromisos();
         else renderCallsTable();
         return;
       }
@@ -2441,10 +3399,12 @@
 
     // Auto-unlock if remembered
     (async function boot() {
-      const saved = sessionStorage.getItem(SESSION_KEY) === "1" || localStorage.getItem(SESSION_KEY) === PIN_SHA256;
-      if (saved) {
-        await enterApp();
-      }
+      const sess = sessionStorage.getItem(SESSION_KEY);
+      const saved = localStorage.getItem(SESSION_KEY);
+      if (sess === "1" || (sess !== "cobranza" && saved === PIN_SHA256)) perfilActual = PERFILES.llamadas;
+      else if (sess === "cobranza" || saved === PERFILES.cobranza.pinSha256) perfilActual = PERFILES.cobranza;
+      else perfilActual = null;
+      if (perfilActual) await enterApp();
     })();
   </script>
 </body>
