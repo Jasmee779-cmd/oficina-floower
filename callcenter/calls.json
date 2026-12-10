@@ -1,5 +1,5 @@
 {
-  "generado_lima": "2026-12-09 20:36:25 Lima (UTC-5)",
+  "generado_lima": "2026-12-09 20:45:54 Lima (UTC-5)",
   "estado_sistema": "En vivo — lote de confirmaciones reales (desde 25/11/2026 17:39 Lima)",
   "agente": {
     "id": "agent_0001m87br4eqf1nvrs7xcr875ys9",
@@ -22,47 +22,47 @@
   },
   "twilio": {
     "numero_salida": "+1 908 676 6906",
-    "saldo_usd": 18.49,
-    "saldo_nota": "En vivo desde Twilio · saldo al 9/12/2026 8:36 p. m. Lima",
+    "saldo_usd": 18.18,
+    "saldo_nota": "En vivo desde Twilio · saldo al 9/12/2026 8:45 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-09 20:36:21 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-09 20:45:50 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-09",
     "hoy": {
-      "total": 109,
-      "conectables": 93,
-      "confirmadas": 8,
+      "total": 111,
+      "conectables": 95,
+      "confirmadas": 10,
       "reprogramadas": 0,
       "canceladas": 1,
       "no_contesta": 77,
       "errores": 16,
-      "tasa_confirmacion_pct": 9,
-      "monto_confirmado": 1602.9
+      "tasa_confirmacion_pct": 11,
+      "monto_confirmado": 2100.9
     },
     "semana": {
-      "total": 408,
-      "conectables": 376,
-      "confirmadas": 18,
+      "total": 410,
+      "conectables": 378,
+      "confirmadas": 20,
       "reprogramadas": 2,
       "canceladas": 4,
       "no_contesta": 340,
       "errores": 32,
       "tasa_confirmacion_pct": 5,
-      "monto_confirmado": 3714.7
+      "monto_confirmado": 4212.7
     },
     "total_historico": {
-      "total": 567,
-      "conectables": 522,
-      "confirmadas": 30,
+      "total": 569,
+      "conectables": 524,
+      "confirmadas": 32,
       "reprogramadas": 4,
       "canceladas": 9,
       "no_contesta": 458,
       "errores": 45,
       "tasa_confirmacion_pct": 6,
-      "monto_confirmado": 5482.7
+      "monto_confirmado": 5980.7
     }
   },
   "confirmados_extra": {
@@ -77,6 +77,236 @@
   },
   "cola": [],
   "llamadas": [
+    {
+      "id": "conv_0301m9espw86fkesx8r65zqdd5s2",
+      "fecha_unix": 1796866809,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "8:40:09 pm",
+      "fecha_hora_lima": "09/12/2026 8:40:09 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "James",
+      "celular": "+51 925 296 971",
+      "celular_digits": "51925296971",
+      "celular_mask": "+51 925 *** 971",
+      "celular_ult4": "6971",
+      "pedido_id": "PRUEBA",
+      "producto": "Cortina LED Inteligente NovaLux 3 x 3 metros",
+      "monto_num": 249.0,
+      "monto_texto": "S/249",
+      "direccion": "prueba",
+      "fecha_entrega": "jueves 10/12",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 82,
+      "duracion_texto": "1 min 22 s",
+      "resumen": "El agente contactó al usuario para confirmar un pedido de cortina LED NovaLux en Lima. El usuario verificó el pedido y proporcionó detalles de entrega faltantes, incluyendo la referencia \"al costado de Plaza Vea\" y el número de casa \"2005\" para la dirección \"avenida prueba\". Se informó al usuario que el motorizado coordinaría el horario de entrega por WhatsApp. La conversación finalizó con la confirmación de los datos y la instrucción de esperar el contacto del repartidor.",
+      "titulo": "Confirmación pedido LED",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.1447,
+      "audio_url": "audio/conv_0301m9espw86fkesx8r65zqdd5s2.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 2,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido de la cortina LED NovaLux para Lima, ¿correcto?"
+        },
+        {
+          "segundo": 9,
+          "rol": "cliente",
+          "texto": "Eh, sí."
+        },
+        {
+          "segundo": 11,
+          "rol": "agente",
+          "texto": "Perfecto, James. ¿Me confirma si los datos de entrega son correctos? La dirección es prueba, en el distrito de Lima. En el pedido no figura una referencia, ¿me indica una referencia real, por favor, un parque, un colegio o una tienda cerca?"
+        },
+        {
+          "segundo": 27,
+          "rol": "cliente",
+          "texto": "Eh, al costado de Plaza Vega."
+        },
+        {
+          "segundo": 30,
+          "rol": "agente",
+          "texto": "Entendido. ¿Me indica el número de casa, el lote o el departamento, por favor?"
+        },
+        {
+          "segundo": 36,
+          "rol": "cliente",
+          "texto": "Y, el 2005, al costado de, de Plaza Vea. El rango de entrega, ¿a qué hora es?"
+        },
+        {
+          "segundo": 44,
+          "rol": "agente",
+          "texto": "El horario de entrega lo coordina el motorizado directamente con usted cuando esté en ruta. Entonces queda en avenida prueba, número dos mil cinco, referencia al costado de Plaza Vea, en el distrito de Lima. ¿Es correcto?"
+        },
+        {
+          "segundo": 65,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 67,
+          "rol": "agente",
+          "texto": "Excelente. Esté pendiente a su celular, el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias, James. Que tenga un excelente día."
+        },
+        {
+          "segundo": 79,
+          "rol": "cliente",
+          "texto": "Bueno, señorita."
+        },
+        {
+          "segundo": 81,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 81,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió, esperé cinco segundos y no hubo más interacción.]"
+        }
+      ]
+    },
+    {
+      "id": "conv_0301m9esjf71fcvse06c8kb9zens",
+      "fecha_unix": 1796866678,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "8:37:58 pm",
+      "fecha_hora_lima": "09/12/2026 8:37:58 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "James",
+      "celular": "+51 925 296 971",
+      "celular_digits": "51925296971",
+      "celular_mask": "+51 925 *** 971",
+      "celular_ult4": "6971",
+      "pedido_id": "PRUEBA",
+      "producto": "Cortina LED Inteligente NovaLux 3 x 3 metros",
+      "monto_num": 249.0,
+      "monto_texto": "S/249",
+      "direccion": "prueba",
+      "fecha_entrega": "jueves 10/12",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 65,
+      "duracion_texto": "1 min 5 s",
+      "resumen": "El agente contactó al usuario para confirmar un pedido de una cortina LED NovaLux para Lima. El usuario confirmó el pedido y proporcionó \"Plaza San Miguel\" como referencia para la dirección de entrega \"prueba\" en Lima. El agente confirmó los detalles actualizados y le indicó al usuario que el motorizado se comunicaría por WhatsApp para coordinar la entrega.",
+      "titulo": "Confirmación Dirección Entrega",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.1223,
+      "audio_url": "audio/conv_0301m9esjf71fcvse06c8kb9zens.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "¿Y cuál es?"
+        },
+        {
+          "segundo": 3,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido de la cortina LED NovaLux para Lima, ¿correcto?"
+        },
+        {
+          "segundo": 11,
+          "rol": "cliente",
+          "texto": "Eh, sí."
+        },
+        {
+          "segundo": 13,
+          "rol": "agente",
+          "texto": "¿Me confirma si los datos de entrega son correctos? La dirección es prueba, en el distrito de Lima. En el pedido no figura una referencia, ¿me indica una referencia real, por favor, un parque, un colegio o una tienda cerca?"
+        },
+        {
+          "segundo": 29,
+          "rol": "cliente",
+          "texto": "En la Plaza San Miguel."
+        },
+        {
+          "segundo": 31,
+          "rol": "agente",
+          "texto": "Entendido. Entonces queda en prueba, referencia Plaza San Miguel, en el distrito de Lima. ¿Es correcto?"
+        },
+        {
+          "segundo": 44,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 45,
+          "rol": "agente",
+          "texto": "¿Me confirma si es correcto, por favor?"
+        },
+        {
+          "segundo": 49,
+          "rol": "cliente",
+          "texto": "Ah, sí, sí, es correcto."
+        },
+        {
+          "segundo": 51,
+          "rol": "agente",
+          "texto": "Excelente. Esté pendiente a su celular, el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias, James. Que tenga un excelente día."
+        },
+        {
+          "segundo": 63,
+          "rol": "cliente",
+          "texto": "Okey."
+        },
+        {
+          "segundo": 64,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 65,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió y esperé más de cinco segundos en silencio.]"
+        }
+      ]
+    },
     {
       "id": "conv_8101m9esbbh4ewd93p7bzzf3y2gm",
       "fecha_unix": 1796866477,
