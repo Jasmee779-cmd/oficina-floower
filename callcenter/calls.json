@@ -1,5 +1,5 @@
 {
-  "generado_lima": "2026-12-09 21:14:40 Lima (UTC-5)",
+  "generado_lima": "2026-12-09 21:20:18 Lima (UTC-5)",
   "estado_sistema": "En vivo — lote de confirmaciones reales (desde 25/11/2026 17:39 Lima)",
   "agente": {
     "id": "agent_0001m87br4eqf1nvrs7xcr875ys9",
@@ -23,9 +23,9 @@
   "twilio": {
     "numero_salida": "+1 908 676 6906",
     "saldo_usd": 12.14,
-    "saldo_nota": "En vivo desde Twilio · saldo al 9/12/2026 9:14 p. m. Lima",
+    "saldo_nota": "En vivo desde Twilio · saldo al 9/12/2026 9:20 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-09 21:14:36 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-09 21:20:14 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
@@ -36,8 +36,8 @@
       "conectables": 157,
       "confirmadas": 16,
       "reprogramadas": 0,
-      "canceladas": 1,
-      "no_contesta": 131,
+      "canceladas": 2,
+      "no_contesta": 130,
       "errores": 17,
       "tasa_confirmacion_pct": 10,
       "monto_confirmado": 3048.5
@@ -47,8 +47,8 @@
       "conectables": 440,
       "confirmadas": 26,
       "reprogramadas": 2,
-      "canceladas": 4,
-      "no_contesta": 394,
+      "canceladas": 5,
+      "no_contesta": 393,
       "errores": 33,
       "tasa_confirmacion_pct": 6,
       "monto_confirmado": 5160.3
@@ -58,8 +58,8 @@
       "conectables": 586,
       "confirmadas": 38,
       "reprogramadas": 4,
-      "canceladas": 9,
-      "no_contesta": 512,
+      "canceladas": 10,
+      "no_contesta": 511,
       "errores": 46,
       "tasa_confirmacion_pct": 6,
       "monto_confirmado": 6928.3
@@ -107,7 +107,7 @@
       "duracion_secs": 17,
       "duracion_texto": "17 s",
       "resumen": "El agente inició la llamada con dos saludos (\"¿Aló?\", \"¿Hola?\"). El usuario no respondió a ninguno de los intentos. Consecuentemente, el agente finalizó la llamada debido a la falta de respuesta del usuario.",
-      "titulo": "Llamada de confirmación",
+      "titulo": "Llamada sin respuesta",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -161,28 +161,28 @@
       "fecha_hora_lima": "09/12/2026 9:12:58 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Cristina",
       "celular": "+51 969 758 390",
       "celular_digits": "51969758390",
       "celular_mask": "+51 969 *** 390",
       "celular_ult4": "8390",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
-      "direccion": "—",
-      "fecha_entrega": "—",
-      "ciudad": "",
+      "pedido_id": "45336",
+      "producto": "Brazalete de cuero Nudo Infinito A mi hijo x2",
+      "monto_num": 158.0,
+      "monto_texto": "S/158",
+      "direccion": "Manco Cápac 440 A, Magdalena",
+      "fecha_entrega": "mañana jueves 10 de diciembre",
+      "ciudad": "Magdalena",
       "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Magdalena",
       "acepta_adelanto": null,
-      "resultado": "NO CONTESTA",
+      "resultado": "CANCELADO",
       "es_prueba": false,
-      "duracion_secs": 0,
-      "duracion_texto": "0 s",
-      "resumen": "Sin resumen disponible.",
-      "titulo": "Llamada de confirmación",
+      "duracion_secs": 68,
+      "duracion_texto": "1 min 8 s",
+      "resumen": "El agente llamó para confirmar un pedido de dos brazaletes de cuero. La usuaria, Cristina, indicó que no podía pagar en ese momento y solicitó posponer el pedido por dos días hasta tener el efectivo. El agente aceptó y se ofreció a enviar los números de cuenta por WhatsApp para que la usuaria los tuviera a mano. La conversación concluyó amistosamente.",
+      "titulo": "Aplazar pago pedido",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -190,11 +190,107 @@
       "fecha_adelanto_prometida": null,
       "nota": "",
       "nueva_fecha": null,
-      "motivo_cancelacion": null,
-      "terminacion": "",
-      "costo_usd": 0.0,
-      "audio_url": null,
-      "transcripcion": []
+      "motivo_cancelacion": "no lo puedo pagar, necesito 2 días para tener el efectivo",
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.1308,
+      "audio_url": "audio/conv_9001m9evjg00e9a8p6frd7gadvgd.mp3",
+      "transcripcion": [
+        {
+          "segundo": 1,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "Hola, le llamo para confirmar su pedido de los dos brazaletes de cuero Nudo Infinito A mi..."
+        },
+        {
+          "segundo": 9,
+          "rol": "cliente",
+          "texto": "¿Eh? ¿Aló?"
+        },
+        {
+          "segundo": 14,
+          "rol": "agente",
+          "texto": "Hola, le llamo para confirmar su pedido de los dos brazaletes de cuero Nudo Infinito A mi..."
+        },
+        {
+          "segundo": 20,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 21,
+          "rol": "agente",
+          "texto": "Hola, le llamo para confirmar su pedido de los dos brazaletes de cuero Nudo..."
+        },
+        {
+          "segundo": 26,
+          "rol": "cliente",
+          "texto": "Negativo, negativo. Negativo, negativo. No."
+        },
+        {
+          "segundo": 34,
+          "rol": "agente",
+          "texto": "Entiendo, Cristina. ¿Me comenta el motivo, para tenerlo presente?"
+        },
+        {
+          "segundo": 39,
+          "rol": "cliente",
+          "texto": "Sí, yo vuelvo a llamar, yo les vuelvo a hacer el pedido. Lo que pasa es que ahorita no lo puedo pagar, entonces va a tener que pasar 2 días por lo menos para que yo tenga el efectivo."
+        },
+        {
+          "segundo": 49,
+          "rol": "agente",
+          "texto": "Está bien, le enviaré los números de cuenta a su WhatsApp para que los tenga a la mano, y el jueves once de..."
+        },
+        {
+          "segundo": 51,
+          "rol": "cliente",
+          "texto": "Okey."
+        },
+        {
+          "segundo": 51,
+          "rol": "cliente",
+          "texto": "Okey. Ah, muy amable. Muchas gracias."
+        },
+        {
+          "segundo": 57,
+          "rol": "agente",
+          "texto": "Muchas gracias, Cristina. Que tenga un..."
+        },
+        {
+          "segundo": 60,
+          "rol": "cliente",
+          "texto": "Ya, gracias."
+        },
+        {
+          "segundo": 62,
+          "rol": "agente",
+          "texto": "Que tenga un excelente día."
+        },
+        {
+          "segundo": 65,
+          "rol": "cliente",
+          "texto": "Gracias."
+        },
+        {
+          "segundo": 66,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 67,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió y han pasado más de cinco segundos de silencio.]"
+        }
+      ]
     },
     {
       "id": "conv_0901m9evjf8sfz89wf1shwnp83nq",
