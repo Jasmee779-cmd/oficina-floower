@@ -1,5 +1,5 @@
 {
-  "generado_lima": "2026-12-09 20:54:38 Lima (UTC-5)",
+  "generado_lima": "2026-12-09 21:06:48 Lima (UTC-5)",
   "estado_sistema": "En vivo — lote de confirmaciones reales (desde 25/11/2026 17:39 Lima)",
   "agente": {
     "id": "agent_0001m87br4eqf1nvrs7xcr875ys9",
@@ -22,47 +22,47 @@
   },
   "twilio": {
     "numero_salida": "+1 908 676 6906",
-    "saldo_usd": 16.92,
-    "saldo_nota": "En vivo desde Twilio · saldo al 9/12/2026 8:54 p. m. Lima",
+    "saldo_usd": 13.39,
+    "saldo_nota": "En vivo desde Twilio · saldo al 9/12/2026 9:06 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-09 20:54:34 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-09 21:06:44 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-09",
     "hoy": {
-      "total": 124,
-      "conectables": 108,
-      "confirmadas": 11,
+      "total": 157,
+      "conectables": 140,
+      "confirmadas": 15,
       "reprogramadas": 0,
       "canceladas": 1,
-      "no_contesta": 89,
-      "errores": 16,
-      "tasa_confirmacion_pct": 10,
-      "monto_confirmado": 2219.9
+      "no_contesta": 115,
+      "errores": 17,
+      "tasa_confirmacion_pct": 11,
+      "monto_confirmado": 2878.6
     },
     "semana": {
-      "total": 423,
-      "conectables": 391,
-      "confirmadas": 21,
+      "total": 456,
+      "conectables": 423,
+      "confirmadas": 25,
       "reprogramadas": 2,
       "canceladas": 4,
-      "no_contesta": 352,
-      "errores": 32,
-      "tasa_confirmacion_pct": 5,
-      "monto_confirmado": 4331.7
+      "no_contesta": 378,
+      "errores": 33,
+      "tasa_confirmacion_pct": 6,
+      "monto_confirmado": 4990.4
     },
     "total_historico": {
-      "total": 582,
-      "conectables": 537,
-      "confirmadas": 33,
+      "total": 615,
+      "conectables": 569,
+      "confirmadas": 37,
       "reprogramadas": 4,
       "canceladas": 9,
-      "no_contesta": 470,
-      "errores": 45,
-      "tasa_confirmacion_pct": 6,
-      "monto_confirmado": 6099.7
+      "no_contesta": 496,
+      "errores": 46,
+      "tasa_confirmacion_pct": 7,
+      "monto_confirmado": 6758.4
     }
   },
   "confirmados_extra": {
@@ -77,6 +77,2581 @@
   },
   "cola": [],
   "llamadas": [
+    {
+      "id": "conv_6301m9etwbptfa8batq2ccmaxwf6",
+      "fecha_unix": 1796868072,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:01:12 pm",
+      "fecha_hora_lima": "09/12/2026 9:01:12 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Cristina",
+      "celular": "+51 969 758 390",
+      "celular_digits": "51969758390",
+      "celular_mask": "+51 969 *** 390",
+      "celular_ult4": "8390",
+      "pedido_id": "45336",
+      "producto": "Brazalete de cuero Nudo Infinito A mi hijo x2",
+      "monto_num": 158.0,
+      "monto_texto": "S/158",
+      "direccion": "Manco Cápac 440 A, Magdalena",
+      "fecha_entrega": "mañana jueves 10 de diciembre",
+      "ciudad": "Magdalena",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Magdalena",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 13,
+      "duracion_texto": "13 s",
+      "resumen": "El agente inició la llamada y, tras una breve respuesta del usuario y dos intentos fallidos de obtener una interacción real, finalizó la comunicación por falta de respuesta.",
+      "titulo": "Sin respuesta humana",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.0328,
+      "audio_url": "audio/conv_6301m9etwbptfa8batq2ccmaxwf6.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Oficina central."
+        },
+        {
+          "segundo": 2,
+          "rol": "agente",
+          "texto": "¿Hola? ¿Se encuentra ahí?"
+        },
+        {
+          "segundo": 11,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 12,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 13,
+          "rol": "sistema",
+          "texto": "[end_call: No hubo respuesta de una persona real tras dos intentos de saludo.]"
+        }
+      ]
+    },
+    {
+      "id": "conv_4301m9etwdafev9v81sgf8n47c1b",
+      "fecha_unix": 1796868063,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:01:03 pm",
+      "fecha_hora_lima": "09/12/2026 9:01:03 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Santos",
+      "celular": "+51 994 330 869",
+      "celular_digits": "51994330869",
+      "celular_mask": "+51 994 *** 869",
+      "celular_ult4": "0869",
+      "pedido_id": "45341",
+      "producto": "Collar Corazón Grabado Para mi esposa, presentación premium x2",
+      "monto_num": 158.0,
+      "monto_texto": "S/158",
+      "direccion": "San Juan de Lurigancho, Jicamarca valle (dirección incompleta)",
+      "fecha_entrega": "mañana jueves 10 de diciembre",
+      "ciudad": "San Juan de Lurigancho",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · San Juan de Lurigancho",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 17,
+      "duracion_texto": "17 s",
+      "resumen": "El agente inició la conversación con dos saludos (\"¿Aló?\", \"¿Hola?\"). El usuario no respondió a ninguno de los intentos. Consecuentemente, el agente finalizó la llamada debido a la falta de respuesta.",
+      "titulo": "Fin por no respuesta",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.0269,
+      "audio_url": "audio/conv_4301m9etwdafev9v81sgf8n47c1b.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 8,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 8,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 16,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 17,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 17,
+          "rol": "sistema",
+          "texto": "[end_call: No hubo respuesta después de dos intentos de saludo.]"
+        }
+      ]
+    },
+    {
+      "id": "conv_7801m9etwmbnffwsrdx9dr3gks4c",
+      "fecha_unix": 1796868054,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:00:54 pm",
+      "fecha_hora_lima": "09/12/2026 9:00:54 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Germán",
+      "celular": "+51 959 011 159",
+      "celular_digits": "51959011159",
+      "celular_mask": "+51 959 *** 159",
+      "celular_ult4": "1159",
+      "pedido_id": "45346",
+      "producto": "Collar Libro Eterno A mi nieta x2",
+      "monto_num": 169.9,
+      "monto_texto": "S/169.90",
+      "direccion": "Av Quilca 428, Bocanegra, Callao",
+      "fecha_entrega": "mañana jueves 10 de diciembre",
+      "ciudad": "Callao",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Callao",
+      "acepta_adelanto": null,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 72,
+      "duracion_texto": "1 min 12 s",
+      "resumen": "El agente llamó para confirmar un pedido de collares \"Libro Eterno A mi nieta\" para Callao. El usuario corrigió la cantidad de dos a uno. El agente confirmó la dirección (Av. Quilca 428, Bocanegra, Callao) y el usuario añadió la referencia \"frente a Tottus\". El pedido se alistará hoy para entrega mañana, 10 de diciembre, y el motorizado contactará al usuario por WhatsApp.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.1526,
+      "audio_url": "audio/conv_7801m9etwmbnffwsrdx9dr3gks4c.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 3,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido de los dos collares Libro Eterno A mi nieta para Callao, ¿correcto?"
+        },
+        {
+          "segundo": 10,
+          "rol": "cliente",
+          "texto": "Un, un collar nomás es."
+        },
+        {
+          "segundo": 13,
+          "rol": "agente",
+          "texto": "Entiendo, entonces confirmamos un solo collar Libro Eterno A mi nieta para Callao. ¿Me confirma si los..."
+        },
+        {
+          "segundo": 18,
+          "rol": "cliente",
+          "texto": "Ajá."
+        },
+        {
+          "segundo": 18,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 21,
+          "rol": "agente",
+          "texto": "¿Me confirma si los datos de entrega son correctos? La dirección es..."
+        },
+        {
+          "segundo": 25,
+          "rol": "cliente",
+          "texto": "Sí, sí."
+        },
+        {
+          "segundo": 26,
+          "rol": "agente",
+          "texto": "La dirección es avenida Quilca cuatrocientos veintiocho, en Bocanegra, Callao, con..."
+        },
+        {
+          "segundo": 32,
+          "rol": "cliente",
+          "texto": "Sí, ajá."
+        },
+        {
+          "segundo": 34,
+          "rol": "agente",
+          "texto": "La..."
+        },
+        {
+          "segundo": 34,
+          "rol": "cliente",
+          "texto": "Frente a-- referencia frente a Tottus."
+        },
+        {
+          "segundo": 36,
+          "rol": "agente",
+          "texto": "Perfecto, entonces queda en avenida Quilca cuatrocientos veintiocho, en..."
+        },
+        {
+          "segundo": 41,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 43,
+          "rol": "agente",
+          "texto": "Entonces queda en avenida Quilca cuatrocientos veintiocho, en Bocanegra, Callao, con referencia frente al Tottus Quilca. ¿Es correcto?"
+        },
+        {
+          "segundo": 43,
+          "rol": "cliente",
+          "texto": "Ajá."
+        },
+        {
+          "segundo": 43,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 53,
+          "rol": "agente",
+          "texto": "Excelente. Su pedido está siendo alistado hoy para entregarse mañana jueves diez de diciembre. Esté pendiente a su celular, el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias, Germán. Que tenga un excelente..."
+        },
+        {
+          "segundo": 66,
+          "rol": "cliente",
+          "texto": "Ya, ya, ya. Digo al modo, gracias."
+        },
+        {
+          "segundo": 71,
+          "rol": "agente",
+          "texto": "Que tenga un..."
+        }
+      ]
+    },
+    {
+      "id": "conv_4901m9etwkh0feybb8zczesp4abr",
+      "fecha_unix": 1796868052,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:00:52 pm",
+      "fecha_hora_lima": "09/12/2026 9:00:52 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Zenón",
+      "celular": "+51 920 020 896",
+      "celular_digits": "51920020896",
+      "celular_mask": "+51 920 *** 896",
+      "celular_ult4": "0896",
+      "pedido_id": "45344",
+      "producto": "Collar Libro Eterno A mi nieta x2",
+      "monto_num": 169.9,
+      "monto_texto": "S/169.90",
+      "direccion": "Av Luis Pardo, Villa María del Triunfo (dirección poco clara)",
+      "fecha_entrega": "mañana jueves 10 de diciembre",
+      "ciudad": "Villa María del Triunfo",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Villa María del Triunfo",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 8,
+      "duracion_texto": "8 s",
+      "resumen": "El agente inició la conversación, pero la llamada fue directamente al buzón de voz, reproduciendo un mensaje automático que indicaba que el buzón no estaba disponible. Se confirmó la detección del buzón de voz.",
+      "titulo": "Buzón de voz detectado",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.0118,
+      "audio_url": "audio/conv_4901m9etwkh0feybb8zczesp4abr.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "El buzón de voz del número al que está llamando no está disponible. Lo sentimos."
+        },
+        {
+          "segundo": 7,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ]
+    },
+    {
+      "id": "conv_8101m9etwcb0efdsz0wjq70ndsn7",
+      "fecha_unix": 1796868052,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:00:52 pm",
+      "fecha_hora_lima": "09/12/2026 9:00:52 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Achito",
+      "celular": "+51 962 093 272",
+      "celular_digits": "51962093272",
+      "celular_mask": "+51 962 *** 272",
+      "celular_ult4": "3272",
+      "pedido_id": "45339",
+      "producto": "Collar Libro Eterno A mi nieta x2",
+      "monto_num": 169.9,
+      "monto_texto": "S/169.90",
+      "direccion": "Jr Ayacucho 1058, Callao cercado",
+      "fecha_entrega": "mañana jueves 10 de diciembre",
+      "ciudad": "Callao",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Callao",
+      "acepta_adelanto": null,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 151,
+      "duracion_texto": "2 min 31 s",
+      "resumen": "El agente llamó para confirmar un pedido. Inicialmente hubo confusión sobre la cantidad, ya que el agente mencionó dos collares y el usuario aclaró que solo había pedido uno (\"Libro Eterno A mi nieta\") por 99 soles.\n\nEl usuario confirmó la dirección de entrega en Jr. Ayacucho 1058, Callao Cercado, con referencia en la cuadra 10 de Sáenz Peña. Finalmente, el agente informó que el pedido se entregará al día siguiente, 10 de diciembre, y que un motorizado coordinará la hora exacta por WhatsApp. La llamada concluyó tras la despedida del agente.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.2849,
+      "audio_url": "audio/conv_8101m9etwcb0efdsz0wjq70ndsn7.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 7,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 9,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 11,
+          "rol": "cliente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 13,
+          "rol": "agente",
+          "texto": "¿Hola? Le llamo para confirmar su pedido de los dos collares Libro Eterno A mi nieta para el Callao, ¿correcto?"
+        },
+        {
+          "segundo": 21,
+          "rol": "cliente",
+          "texto": "Dos pa' ellos, no he hecho, he hecho solo pa' ellos. ¿Aló?"
+        },
+        {
+          "segundo": 29,
+          "rol": "agente",
+          "texto": "Entiendo, le llamo para confirmar su pedido de los dos collares Libro Eterno A mi nieta para el Callao, ¿es correcto?"
+        },
+        {
+          "segundo": 38,
+          "rol": "cliente",
+          "texto": "Per-- un solo pedido, un solo pedido, no dos."
+        },
+        {
+          "segundo": 41,
+          "rol": "agente",
+          "texto": "Entiendo, e..."
+        },
+        {
+          "segundo": 41,
+          "rol": "cliente",
+          "texto": "99 soles vale, ¿no?"
+        },
+        {
+          "segundo": 44,
+          "rol": "agente",
+          "texto": "El monto de su pedido es de ciento sesenta y nueve soles con noventa céntimos. ¿Me..."
+        },
+        {
+          "segundo": 48,
+          "rol": "cliente",
+          "texto": "No, no, no, no, uno nomás de uno."
+        },
+        {
+          "segundo": 53,
+          "rol": "agente",
+          "texto": "Entiendo, entonces solo desea un collar Libro Eterno A mi nieta. El monto por una unidad es de noventa y nueve soles. ¿Me confirma si los datos de entrega son correctos? La..."
+        },
+        {
+          "segundo": 64,
+          "rol": "cliente",
+          "texto": "De acuerdo, de acuerdo, sí."
+        },
+        {
+          "segundo": 66,
+          "rol": "agente",
+          "texto": "La dirección..."
+        },
+        {
+          "segundo": 66,
+          "rol": "cliente",
+          "texto": "Correcto."
+        },
+        {
+          "segundo": 68,
+          "rol": "agente",
+          "texto": "Para confirmar, su dirección es Jr. Ayacucho 1058, en el Callao Cercado, con referencia en la cuadra 10 de Sáenz Peña, ¿es correcto?"
+        },
+        {
+          "segundo": 80,
+          "rol": "cliente",
+          "texto": "Esa callecita nace ahí de Girón-- Vigil."
+        },
+        {
+          "segundo": 84,
+          "rol": "agente",
+          "texto": "Entiendo, entonces queda en jirón..."
+        },
+        {
+          "segundo": 86,
+          "rol": "cliente",
+          "texto": "Como referencia."
+        },
+        {
+          "segundo": 87,
+          "rol": "agente",
+          "texto": "Entiendo, entonces queda en..."
+        },
+        {
+          "segundo": 88,
+          "rol": "cliente",
+          "texto": "Ayacucho."
+        },
+        {
+          "segundo": 90,
+          "rol": "agente",
+          "texto": "Entiendo, entonces queda en jirón Ayacucho mil cincuenta y ocho, en el Callao Cercado, con referencia en la cuadra diez de Sáenz..."
+        },
+        {
+          "segundo": 96,
+          "rol": "cliente",
+          "texto": "Diez, 1058."
+        },
+        {
+          "segundo": 99,
+          "rol": "agente",
+          "texto": "Entendido, entonces queda en jirón Ayacucho mil cincuenta y ocho, en el Callao Cercado,..."
+        },
+        {
+          "segundo": 104,
+          "rol": "cliente",
+          "texto": "No, 10-58, Ayacucho 10-58."
+        },
+        {
+          "segundo": 108,
+          "rol": "agente",
+          "texto": "Entendido, jirón Ayacucho mil cincuenta y ocho, en el Callao Cercado, con referencia en la cuadra diez de Sáenz Peña, ¿es correcto?"
+        },
+        {
+          "segundo": 117,
+          "rol": "cliente",
+          "texto": "Claro."
+        },
+        {
+          "segundo": 119,
+          "rol": "agente",
+          "texto": "Perfecto, su pedido de un collar Libro Eterno..."
+        },
+        {
+          "segundo": 121,
+          "rol": "cliente",
+          "texto": "A qué hora está-- a-- como a qué hora se está entregando, por favor."
+        },
+        {
+          "segundo": 129,
+          "rol": "agente",
+          "texto": "Su pedido está siendo alistado hoy para entregarse mañana jueves diez de diciembre. El motorizado le escribirá por WhatsApp para coordinar la hora exacta de la entrega. Muchas gracias, Achito. Que tenga un excelente día."
+        },
+        {
+          "segundo": 149,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 150,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 150,
+          "rol": "sistema",
+          "texto": "[end_call: La llamada ha finalizado y el cliente no ha respondido tras la despedida y el tiempo de espera reglamentario.]"
+        }
+      ]
+    },
+    {
+      "id": "conv_3101m9etw3she1fa7wca6hr0qhya",
+      "fecha_unix": 1796868045,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:00:45 pm",
+      "fecha_hora_lima": "09/12/2026 9:00:45 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Nextzibel",
+      "celular": "+51 980 528 142",
+      "celular_digits": "51980528142",
+      "celular_mask": "+51 980 *** 142",
+      "celular_ult4": "8142",
+      "pedido_id": "45335",
+      "producto": "Brazalete de cuero Nudo Infinito A mi hijo",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "Los Gorriones 470, Chorrillos",
+      "fecha_entrega": "mañana jueves 10 de diciembre",
+      "ciudad": "Chorrillos",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Chorrillos",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 12,
+      "duracion_texto": "12 s",
+      "resumen": "El agente inició la llamada, pero la comunicación fue dirigida a un buzón de voz. El sistema detectó automáticamente un saludo automatizado, confirmando que se trataba de un buzón de voz.",
+      "titulo": "Buzón de voz detectado",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.02,
+      "audio_url": "audio/conv_3101m9etw3she1fa7wca6hr0qhya.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 0,
+          "rol": "cliente",
+          "texto": "Te has comunicado con el buzón de voz de 51980528142. Por favor, deja tu mensaje después del tono."
+        },
+        {
+          "segundo": 12,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ]
+    },
+    {
+      "id": "conv_6401m9etwjebe48v3yvqk4pzar7v",
+      "fecha_unix": 1796868045,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:00:45 pm",
+      "fecha_hora_lima": "09/12/2026 9:00:45 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Marcela",
+      "celular": "+51 998 127 097",
+      "celular_digits": "51998127097",
+      "celular_mask": "+51 998 *** 097",
+      "celular_ult4": "7097",
+      "pedido_id": "45343",
+      "producto": "Regalo especial Rosa eterna y collar A mi hija",
+      "monto_num": 149.0,
+      "monto_texto": "S/149",
+      "direccion": "Calle Condesa de Lemos 107, San Miguel",
+      "fecha_entrega": "mañana jueves 10 de diciembre",
+      "ciudad": "San Miguel",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · San Miguel",
+      "acepta_adelanto": null,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 114,
+      "duracion_texto": "1 min 54 s",
+      "resumen": "El agente confirmó un pedido de una rosa eterna y un collar para San Miguel. El usuario verificó la dirección de entrega y proporcionó una referencia adicional: \"segunda paralela de la cuadra nueve de la avenida La Marina\".\n\nEl pedido será entregado el 10 de diciembre. El usuario solicitó que el motorizado lo llame por teléfono si no obtiene respuesta por WhatsApp para coordinar la entrega, a lo que el agente accedió.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.1827,
+      "audio_url": "audio/conv_6401m9etwjebe48v3yvqk4pzar7v.mp3",
+      "transcripcion": [
+        {
+          "segundo": 1,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Hola."
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "Hola, le llamo para confirmar su pedido de la rosa eterna y el collar A mi hija para San Miguel, ¿correcto?"
+        },
+        {
+          "segundo": 12,
+          "rol": "cliente",
+          "texto": "Sí, sí."
+        },
+        {
+          "segundo": 14,
+          "rol": "agente",
+          "texto": "Excelente. ¿Me confirma si los datos de entrega son correctos? La dirección es Calle Condesa de Lemos ciento siete, en San Miguel. En el pedido no figura una referencia, ¿me indica una referencia real, por favor, como un parque, un colegio o..."
+        },
+        {
+          "segundo": 28,
+          "rol": "cliente",
+          "texto": "Segunda, segunda paralela de la cuadra nueve de la avenida La Marina."
+        },
+        {
+          "segundo": 35,
+          "rol": "agente",
+          "texto": "Entendido, entonces queda en Calle Condesa de Lemos ciento siete, San Miguel, referencia segunda paralela de la cuadra nueve de la avenida La Marina. ¿Es correcto?"
+        },
+        {
+          "segundo": 45,
+          "rol": "cliente",
+          "texto": "Sí, sí. Con el Waze también lo pueden ubicar."
+        },
+        {
+          "segundo": 49,
+          "rol": "agente",
+          "texto": "Perfecto, muchas gracias. Su pedido está siendo alistado hoy para entregarse mañana jueves diez de diciembre. Esté pendiente a su celular, el motorizado le escribirá por WhatsApp para coordinar la hora. Que tenga un excelente día, Marcela."
+        },
+        {
+          "segundo": 65,
+          "rol": "cliente",
+          "texto": "Igual, gracias. Eh, si puede que me llame el motorizado, porque a veces me escriben y no estoy al tanto del, del WhatsApp, pero una llamada sí contesto al toque."
+        },
+        {
+          "segundo": 76,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente, Marcela. Le indicaré al motorizado que, además de escribirle, le realice una llamada telefónica para coordinar la entrega. Que tenga un excelente..."
+        },
+        {
+          "segundo": 85,
+          "rol": "cliente",
+          "texto": "Claro, en el caso de que no le responda, ¿no? Porque a veces sí estoy con el WhatsApp, o sea, o me doy cuenta que me llegó un mensaje y al toque respondo. Entonces, si de repente pasa tiempo y no le respondo es porque no lo vi, entonces una llamada, ¿no?"
+        },
+        {
+          "segundo": 100,
+          "rol": "agente",
+          "texto": "Entendido, Marcela. Le dejaré la indicación al motorizado para que, en caso de no obtener respuesta por WhatsApp, le realice una llamada telefónica. Que tenga un excelente día."
+        },
+        {
+          "segundo": 111,
+          "rol": "cliente",
+          "texto": "Gracias."
+        },
+        {
+          "segundo": 113,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 113,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió y esperé el tiempo necesario.]"
+        }
+      ]
+    },
+    {
+      "id": "conv_0001m9etwckben1bw0bns3bd6q8t",
+      "fecha_unix": 1796868039,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:00:39 pm",
+      "fecha_hora_lima": "09/12/2026 9:00:39 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Max",
+      "celular": "+51 922 140 846",
+      "celular_digits": "51922140846",
+      "celular_mask": "+51 922 *** 846",
+      "celular_ult4": "0846",
+      "pedido_id": "45337",
+      "producto": "Collar proyección Te Amo A mi esposa, presentación premium",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "Urb. Filadelfia Mz C Lt 26, San Martín de Porres",
+      "fecha_entrega": "mañana jueves 10 de diciembre",
+      "ciudad": "San Martín de Porres",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · San Martín de Porres",
+      "acepta_adelanto": false,
+      "resultado": "CONSULTA PENDIENTE",
+      "es_prueba": false,
+      "duracion_secs": 144,
+      "duracion_texto": "2 min 24 s",
+      "resumen": "El agente confirmó un pedido de un collar con proyección para la esposa del usuario en San Martín de Porres. El usuario confirmó la dirección de entrega y solicitó grabar el nombre \"Yola\" en la pieza. Debido a la personalización, se solicitó un adelanto de diez soles, que el usuario pagará mañana. El agente enviará los datos de pago por WhatsApp y coordinará la entrega para mañana, 10 de diciembre.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": "mañana sí ya pediré temprano",
+      "nota": "mañana sí ya pediré temprano",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.2622,
+      "audio_url": "audio/conv_0001m9etwckben1bw0bns3bd6q8t.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 3,
+          "rol": "agente",
+          "texto": "Hola, le saluda Sofía. Le llamo para confirmar su pedido del collar proyección Te Amo A mi esposa para San Martín de Porres, ¿correcto?"
+        },
+        {
+          "segundo": 13,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 14,
+          "rol": "agente",
+          "texto": "Excelente. ¿En qué ciudad y distrito se encuentra?"
+        },
+        {
+          "segundo": 19,
+          "rol": "cliente",
+          "texto": "San Martín de Torres."
+        },
+        {
+          "segundo": 21,
+          "rol": "agente",
+          "texto": "Entiendo, entonces se encuentra en el distrito de San Martín de Porres. ¿Me confirma si los datos de entrega son correctos? La dirección es Urb. Filadelfia Mz C Lt 26, la referencia es entre Av Canta Callao y Pacasmayo, y el distrito es San Martín de Porres."
+        },
+        {
+          "segundo": 39,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 41,
+          "rol": "agente",
+          "texto": "Perfecto. Como el pedido trae grabado, ¿me indica el nombre o los nombres que desea grabar en la pieza?"
+        },
+        {
+          "segundo": 50,
+          "rol": "cliente",
+          "texto": "Sí. ¿Sí? ¿Nombre-- se puede grabar nombre?"
+        },
+        {
+          "segundo": 54,
+          "rol": "agente",
+          "texto": "Sí, se puede grabar el nombre. Por favor, dígame qué nombre o nombres desea que grabemos en la pieza."
+        },
+        {
+          "segundo": 62,
+          "rol": "cliente",
+          "texto": "Nombre nomás, no, sin, sin apellido. Nombre, nombre nomás."
+        },
+        {
+          "segundo": 66,
+          "rol": "agente",
+          "texto": "Está bien, solo el nombre. Dígame, ¿qué nombre desea grabar?"
+        },
+        {
+          "segundo": 71,
+          "rol": "cliente",
+          "texto": "Está mi señora, señora Yola, Yola Espinoza."
+        },
+        {
+          "segundo": 76,
+          "rol": "agente",
+          "texto": "Entendido, grabaremos el nombre Yola. Como la pieza va grabada con el..."
+        },
+        {
+          "segundo": 79,
+          "rol": "cliente",
+          "texto": "Bien."
+        },
+        {
+          "segundo": 81,
+          "rol": "agente",
+          "texto": "Como la pieza va grabada con su nombre y no se la podemos dar a otra persona, le pedimos un..."
+        },
+        {
+          "segundo": 86,
+          "rol": "cliente",
+          "texto": "Bien."
+        },
+        {
+          "segundo": 88,
+          "rol": "agente",
+          "texto": "Le pedimos un..."
+        },
+        {
+          "segundo": 89,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 90,
+          "rol": "agente",
+          "texto": "Le pedimos un adelanto de diez soles. Le escribiré a su WhatsApp con el Yape de la empresa para que nos envíe la captura del adelanto, y el resto lo paga al recibir. ¿Estaría bien?"
+        },
+        {
+          "segundo": 104,
+          "rol": "cliente",
+          "texto": "Ahm, ahorita-- mañana sí ya pediré temprano."
+        },
+        {
+          "segundo": 108,
+          "rol": "agente",
+          "texto": "Está bien, le enviaré los números de cuenta a su WhatsApp para que los tenga a la mano, y mañana le estaré devolviendo la llamada para que nos confirme su adelanto y poder gestionar su envío. Que tenga un excelente día."
+        },
+        {
+          "segundo": 114,
+          "rol": "cliente",
+          "texto": "Okey."
+        },
+        {
+          "segundo": 114,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 114,
+          "rol": "cliente",
+          "texto": "¿Para cuándo me está llegando?"
+        },
+        {
+          "segundo": 124,
+          "rol": "agente",
+          "texto": "Su pedido está siendo alistado hoy para entregarse mañana jueves diez de diciembre. Esté pendiente a su celular, el motorizado le escribirá por WhatsApp para coordinar la hora. Que tenga un excelente día."
+        },
+        {
+          "segundo": 138,
+          "rol": "cliente",
+          "texto": "Okey. Yo-- ya, ya. Ya, ya ."
+        }
+      ]
+    },
+    {
+      "id": "conv_6501m9etw2pdfajv1641754f8cvy",
+      "fecha_unix": 1796868027,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:00:27 pm",
+      "fecha_hora_lima": "09/12/2026 9:00:27 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Victoria",
+      "celular": "+51 981 561 807",
+      "celular_digits": "51981561807",
+      "celular_mask": "+51 981 *** 807",
+      "celular_ult4": "1807",
+      "pedido_id": "45331",
+      "producto": "Collar Libro Eterno A mi nieta x2",
+      "monto_num": 169.9,
+      "monto_texto": "S/169.90",
+      "direccion": "Mz J2 Lt 15, Coovitiomar, Santa Rosa, Ancón",
+      "fecha_entrega": "mañana jueves 10 de diciembre",
+      "ciudad": "Santa Rosa, Ancón",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Santa Rosa, Ancón",
+      "acepta_adelanto": true,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 91,
+      "duracion_texto": "1 min 31 s",
+      "resumen": "El agente llamó para confirmar un pedido de collares \"Libro Eterno A mi nieta\". El usuario corrigió la cantidad de dos a uno. Se confirmó la dirección de entrega en Santa Rosa, Ancón. Se acordó un adelanto de diez soles vía Yape y el resto al recibir. El nombre a grabar en el collar es \"La A\". El agente informó que el motorizado coordinará la entrega por WhatsApp.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.1497,
+      "audio_url": "audio/conv_6501m9etw2pdfajv1641754f8cvy.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Aló. Aló."
+        },
+        {
+          "segundo": 3,
+          "rol": "agente",
+          "texto": "¿Hola? ¿Me escucha?"
+        },
+        {
+          "segundo": 6,
+          "rol": "cliente",
+          "texto": "Dígame."
+        },
+        {
+          "segundo": 7,
+          "rol": "agente",
+          "texto": "Hola, le llamo para confirmar su pedido de los dos collares Libro Eterno A mi nieta para Santa Rosa, Ancón, ¿correcto?"
+        },
+        {
+          "segundo": 15,
+          "rol": "cliente",
+          "texto": "No, es uno, no es dos. Está mami aquí."
+        },
+        {
+          "segundo": 18,
+          "rol": "agente",
+          "texto": "Entiendo, entonces confirmamos el pedido por un collar Libro Eterno A mi nieta para Santa Rosa, Ancón, ¿es correcto?"
+        },
+        {
+          "segundo": 27,
+          "rol": "cliente",
+          "texto": "Sí, correcto."
+        },
+        {
+          "segundo": 29,
+          "rol": "agente",
+          "texto": "Perfecto. ¿Me confirma si los datos de entrega son correctos? La dirección es Mz J2 Lt 15, Coovitiomar, Santa Rosa, Ancón, la referencia es pasando una cuadra del parque Sr. del Mar y el distrito es Santa Rosa."
+        },
+        {
+          "segundo": 49,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 50,
+          "rol": "agente",
+          "texto": "Excelente. Como la pieza va grabada con su nombre y no se la podemos dar a otra persona, le pedimos un adelanto de diez soles. Le escribiré a su WhatsApp con el Yape de la empresa para que nos envíe la captura del adelanto, y el resto lo paga al recibir. ¿Estaría bien?"
+        },
+        {
+          "segundo": 71,
+          "rol": "cliente",
+          "texto": "Mm, ya."
+        },
+        {
+          "segundo": 72,
+          "rol": "agente",
+          "texto": "¿Me indica el nombre que desea que grabemos en el collar, por favor?"
+        },
+        {
+          "segundo": 78,
+          "rol": "cliente",
+          "texto": "La A."
+        },
+        {
+          "segundo": 79,
+          "rol": "agente",
+          "texto": "Perfecto, anotado. Esté pendiente a su celular, el motorizado le escribirá por WhatsApp para coordinar la hora de entrega. Muchas gracias, Victoria. Que tenga un excelente día."
+        }
+      ]
+    },
+    {
+      "id": "conv_7801m9etw3gwe4samn4c36ag2qse",
+      "fecha_unix": 1796868027,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:00:27 pm",
+      "fecha_hora_lima": "09/12/2026 9:00:27 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Sonia",
+      "celular": "+51 981 647 106",
+      "celular_digits": "51981647106",
+      "celular_mask": "+51 981 *** 106",
+      "celular_ult4": "7106",
+      "pedido_id": "45332",
+      "producto": "Collar Libro Eterno A mi nieta x3",
+      "monto_num": 209.9,
+      "monto_texto": "S/209.90",
+      "direccion": "Av Separadora Industrial 2886, Urb. Santa Raquel 1.ª etapa, La Molina",
+      "fecha_entrega": "mañana jueves 10 de diciembre",
+      "ciudad": "La Molina",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · La Molina",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 5,
+      "duracion_texto": "5 s",
+      "resumen": "El agente inició la llamada y fue recibido por un mensaje de buzón de voz, lo que indica que la llamada no fue contestada por una persona.",
+      "titulo": "Buzón de voz",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.0088,
+      "audio_url": "audio/conv_7801m9etw3gwe4samn4c36ag2qse.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Después del tono, grabe su mensaje."
+        },
+        {
+          "segundo": 5,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ]
+    },
+    {
+      "id": "conv_3401m9ettc2cf1z9dxatas1312xc",
+      "fecha_unix": 1796868015,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:00:15 pm",
+      "fecha_hora_lima": "09/12/2026 9:00:15 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Feliciano",
+      "celular": "+51 925 394 845",
+      "celular_digits": "51925394845",
+      "celular_mask": "+51 925 *** 845",
+      "celular_ult4": "4845",
+      "pedido_id": "39492",
+      "producto": "Antena Digital HD + Codificador TV Libre",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Tacna",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Tacna",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 4,
+      "duracion_texto": "4 s",
+      "resumen": "El agente saludó y el usuario respondió con un mensaje de buzón de voz automático. El sistema detectó la respuesta del usuario como un saludo de buzón de voz.",
+      "titulo": "Detección de buzón",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.0066,
+      "audio_url": "audio/conv_3401m9ettc2cf1z9dxatas1312xc.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Después del tono, grabe su mensaje."
+        },
+        {
+          "segundo": 4,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ]
+    },
+    {
+      "id": "conv_4801m9ettpc9fsbt5ka95rbjrpen",
+      "fecha_unix": 1796868010,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:00:10 pm",
+      "fecha_hora_lima": "09/12/2026 9:00:10 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "David",
+      "celular": "+51 983 739 393",
+      "celular_digits": "51983739393",
+      "celular_mask": "+51 983 *** 393",
+      "celular_ult4": "9393",
+      "pedido_id": "39502",
+      "producto": "AeroFly™ - Dron avión acrobático de combate x2",
+      "monto_num": 189.9,
+      "monto_texto": "S/189.90",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Curahuasi",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Curahuasi",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 4,
+      "duracion_texto": "4 s",
+      "resumen": "El agente inició la conversación. La respuesta del usuario (\"Grabe su mensaje\") indicó que se trataba de un buzón de voz. El sistema detectó con éxito un saludo automático de buzón de voz.",
+      "titulo": "Detección de buzón de",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.0071,
+      "audio_url": "audio/conv_4801m9ettpc9fsbt5ka95rbjrpen.mp3",
+      "transcripcion": [
+        {
+          "segundo": 1,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Grabe su mensaje."
+        },
+        {
+          "segundo": 4,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ]
+    },
+    {
+      "id": "conv_3901m9ettkk0fy4apbje50dks84b",
+      "fecha_unix": 1796868001,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:00:01 pm",
+      "fecha_hora_lima": "09/12/2026 9:00:01 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Joel",
+      "celular": "+51 995 676 099",
+      "celular_digits": "51995676099",
+      "celular_mask": "+51 995 *** 099",
+      "celular_ult4": "6099",
+      "pedido_id": "39494",
+      "producto": "Cortina LED Inteligente NovaLux 3x3 metros x2",
+      "monto_num": 469.0,
+      "monto_texto": "S/469",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Puno",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Puno",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 13,
+      "duracion_texto": "13 s",
+      "resumen": "El agente realizó una llamada y se encontró con un buzón de voz, lo cual fue confirmado por la herramienta de detección de buzones de voz.",
+      "titulo": "Detección de buzón de",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.0322,
+      "audio_url": "audio/conv_3901m9ettkk0fy4apbje50dks84b.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 0,
+          "rol": "cliente",
+          "texto": "Te has comunicado con el buzón de voz de 51995676099. Por favor, deja tu mensaje después del tono."
+        },
+        {
+          "segundo": 13,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ]
+    },
+    {
+      "id": "conv_9101m9ett2w3f2w8mkecm87g40c0",
+      "fecha_unix": 1796868000,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:00:00 pm",
+      "fecha_hora_lima": "09/12/2026 9:00:00 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Angel",
+      "celular": "+51 926 046 038",
+      "celular_digits": "51926046038",
+      "celular_mask": "+51 926 *** 038",
+      "celular_ult4": "6038",
+      "pedido_id": "39505",
+      "producto": "Antena Digital HD + Codificador TV Libre",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Jauja",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Jauja",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 17,
+      "duracion_texto": "17 s",
+      "resumen": "El agente inició la conversación con dos saludos (\"¿Aló?\", \"¿Hola?\"). El usuario no respondió a ninguno de los intentos. Consecuentemente, el agente finalizó la llamada debido a la falta de respuesta.",
+      "titulo": "Llamada sin respuesta",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.026,
+      "audio_url": "audio/conv_9101m9ett2w3f2w8mkecm87g40c0.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 7,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 8,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 16,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 16,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 17,
+          "rol": "sistema",
+          "texto": "[end_call: No hubo respuesta tras dos intentos de saludo.]"
+        }
+      ]
+    },
+    {
+      "id": "conv_2001m9ettbgeeh7bj65f6jdp4s7d",
+      "fecha_unix": 1796867999,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "8:59:59 pm",
+      "fecha_hora_lima": "09/12/2026 8:59:59 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Alberto",
+      "celular": "+51 944 205 230",
+      "celular_digits": "51944205230",
+      "celular_mask": "+51 944 *** 230",
+      "celular_ult4": "5230",
+      "pedido_id": "39491",
+      "producto": "Antena Digital HD + Codificador TV Libre",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Cusco",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Cusco",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 4,
+      "duracion_texto": "4 s",
+      "resumen": "El agente inició la conversación. La respuesta del usuario fue un saludo automático, lo que llevó a la detección exitosa de un buzón de voz por parte de una herramienta.",
+      "titulo": "Detección buzón voz",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.0066,
+      "audio_url": "audio/conv_2001m9ettbgeeh7bj65f6jdp4s7d.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Después del tono, grabe su mensaje."
+        },
+        {
+          "segundo": 4,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ]
+    },
+    {
+      "id": "conv_8501m9ettek5fy8b8002nzff7a0r",
+      "fecha_unix": 1796867986,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "8:59:46 pm",
+      "fecha_hora_lima": "09/12/2026 8:59:46 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Amarildo",
+      "celular": "+51 931 923 927",
+      "celular_digits": "51931923927",
+      "celular_mask": "+51 931 *** 927",
+      "celular_ult4": "3927",
+      "pedido_id": "39499",
+      "producto": "Antena Digital HD + Codificador TV Libre",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Iquitos",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Iquitos",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 18,
+      "duracion_texto": "18 s",
+      "resumen": "El agente inició la conversación con dos saludos, pero el usuario no respondió. Debido a la falta de respuesta, el agente finalizó la llamada.",
+      "titulo": "Llamada sin respuesta",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.0526,
+      "audio_url": "audio/conv_8501m9ettek5fy8b8002nzff7a0r.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 8,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 9,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 16,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 17,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 18,
+          "rol": "sistema",
+          "texto": "[end_call: No hubo respuesta de una persona tras dos intentos de saludo.]"
+        }
+      ]
+    },
+    {
+      "id": "conv_8001m9ettjcre2v83w2y4pt3y3yb",
+      "fecha_unix": 1796867979,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "8:59:39 pm",
+      "fecha_hora_lima": "09/12/2026 8:59:39 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Pedro",
+      "celular": "+51 975 218 737",
+      "celular_digits": "51975218737",
+      "celular_mask": "+51 975 *** 737",
+      "celular_ult4": "8737",
+      "pedido_id": "39504",
+      "producto": "Cortina LED Inteligente NovaLux 3x3 metros x2",
+      "monto_num": 469.0,
+      "monto_texto": "S/469",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Chiclayo",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Chiclayo",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 17,
+      "duracion_texto": "17 s",
+      "resumen": "El agente inició la llamada con dos saludos (\"¿Aló?\", \"¿Hola?\"). El usuario no respondió a ninguno de los intentos. Consecuentemente, el agente finalizó la llamada por falta de respuesta.",
+      "titulo": "Llamada sin respuesta",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.0268,
+      "audio_url": "audio/conv_8001m9ettjcre2v83w2y4pt3y3yb.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 8,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 8,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 16,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 17,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 17,
+          "rol": "sistema",
+          "texto": "[end_call: No hubo respuesta tras dos intentos de saludo.]"
+        }
+      ]
+    },
+    {
+      "id": "conv_7501m9ett3f8f6vaa8pkgx0w00me",
+      "fecha_unix": 1796867976,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "8:59:36 pm",
+      "fecha_hora_lima": "09/12/2026 8:59:36 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Marcos",
+      "celular": "+51 912 900 514",
+      "celular_digits": "51912900514",
+      "celular_mask": "+51 912 *** 514",
+      "celular_ult4": "0514",
+      "pedido_id": "39507",
+      "producto": "Cortina LED Inteligente NovaLux 3x3 metros",
+      "monto_num": 249.0,
+      "monto_texto": "S/249",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Cañete",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Cañete",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 28,
+      "duracion_texto": "28 s",
+      "resumen": "El agente intentó confirmar un pedido de cortina de luces. El usuario no respondió verbalmente tras dos intentos del agente. Por lo tanto, el agente finalizó la llamada debido a la falta de respuesta.",
+      "titulo": "No grabar mensaje",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.0667,
+      "audio_url": "audio/conv_7501m9ett3f8f6vaa8pkgx0w00me.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Pues no grabe su mensaje."
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "Hola, le saluda Sofía. Le llamo para confirmar su pedido de la cortina de luces para Cañete, ¿correcto?"
+        },
+        {
+          "segundo": 17,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 18,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 26,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 27,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 27,
+          "rol": "sistema",
+          "texto": "[end_call: No hubo respuesta de una persona tras dos intentos de saludo.]"
+        }
+      ]
+    },
+    {
+      "id": "conv_8501m9ettbhwff6bnse6h80xxdzz",
+      "fecha_unix": 1796867976,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "8:59:36 pm",
+      "fecha_hora_lima": "09/12/2026 8:59:36 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Yelenia",
+      "celular": "+51 979 462 633",
+      "celular_digits": "51979462633",
+      "celular_mask": "+51 979 *** 633",
+      "celular_ult4": "2633",
+      "pedido_id": "39498",
+      "producto": "Antena Digital HD + Codificador TV Libre",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Chiclayo",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Chiclayo",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 6,
+      "duracion_texto": "6 s",
+      "resumen": "El agente inició la conversación con un saludo. El usuario respondió con un mensaje automático de buzón de voz, indicando que se debía grabar un mensaje después del tono. Una herramienta de detección de buzón de voz confirmó exitosamente la presencia de un saludo automatizado.",
+      "titulo": "Buzón de voz",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.0224,
+      "audio_url": "audio/conv_8501m9ettbhwff6bnse6h80xxdzz.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Después del tono, grabe su mensaje."
+        },
+        {
+          "segundo": 6,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ]
+    },
+    {
+      "id": "conv_6601m9ett550fztta8fwc94kdjn8",
+      "fecha_unix": 1796867970,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "8:59:30 pm",
+      "fecha_hora_lima": "09/12/2026 8:59:30 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Felix",
+      "celular": "+51 964 058 976",
+      "celular_digits": "51964058976",
+      "celular_mask": "+51 964 *** 976",
+      "celular_ult4": "8976",
+      "pedido_id": "39490",
+      "producto": "Antena Digital HD + Codificador TV Libre",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Puno",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Puno",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 18,
+      "duracion_texto": "18 s",
+      "resumen": "El agente inició la conversación con dos saludos (\"¿Aló?\", \"¿Hola?\"). El usuario no respondió en ningún momento. Consecuentemente, el agente finalizó la llamada debido a la falta de respuesta del usuario.",
+      "titulo": "Llamada sin respuesta",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.0266,
+      "audio_url": "audio/conv_6601m9ett550fztta8fwc94kdjn8.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 8,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 9,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 16,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 17,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 17,
+          "rol": "sistema",
+          "texto": "[end_call: No hubo respuesta de una persona real tras dos intentos de saludo.]"
+        }
+      ]
+    },
+    {
+      "id": "conv_0201m9ett48reybrja9st41d2gfa",
+      "fecha_unix": 1796867967,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "8:59:27 pm",
+      "fecha_hora_lima": "09/12/2026 8:59:27 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Edgar",
+      "celular": "+51 996 462 000",
+      "celular_digits": "51996462000",
+      "celular_mask": "+51 996 *** 000",
+      "celular_ult4": "2000",
+      "pedido_id": "39510",
+      "producto": "Cortina LED Inteligente NovaLux 3x3 metros",
+      "monto_num": 249.0,
+      "monto_texto": "S/249",
+      "direccion": "Jr. Almirante Guisse 1198, Jesús María",
+      "fecha_entrega": "mañana jueves 10 de diciembre",
+      "ciudad": "Jesús María",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Jesús María",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 4,
+      "duracion_texto": "4 s",
+      "resumen": "Sin transcripción ni audio útil (llamada no conectada o sin respuesta).",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0064,
+      "audio_url": null,
+      "transcripcion": []
+    },
+    {
+      "id": "conv_5201m9etpjqhec5atc7d0y6ke5f1",
+      "fecha_unix": 1796867882,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "8:58:02 pm",
+      "fecha_hora_lima": "09/12/2026 8:58:02 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "David",
+      "celular": "+51 983 739 393",
+      "celular_digits": "51983739393",
+      "celular_mask": "+51 983 *** 393",
+      "celular_ult4": "9393",
+      "pedido_id": "39502",
+      "producto": "AeroFly™ - Dron avión acrobático de combate x2",
+      "monto_num": 189.9,
+      "monto_texto": "S/189.90",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Curahuasi",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Curahuasi",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 4,
+      "duracion_texto": "4 s",
+      "resumen": "El usuario solicitó al agente que grabara un mensaje. El agente detectó un saludo automático, identificando la situación como un buzón de voz.",
+      "titulo": "Detección de buzón",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.0092,
+      "audio_url": "audio/conv_5201m9etpjqhec5atc7d0y6ke5f1.mp3",
+      "transcripcion": [
+        {
+          "segundo": 1,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Grabe su mensaje."
+        },
+        {
+          "segundo": 4,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ]
+    },
+    {
+      "id": "conv_6401m9etpf1wenx969axmvz2xret",
+      "fecha_unix": 1796867880,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "8:58:00 pm",
+      "fecha_hora_lima": "09/12/2026 8:58:00 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Amarildo",
+      "celular": "+51 931 923 927",
+      "celular_digits": "51931923927",
+      "celular_mask": "+51 931 *** 927",
+      "celular_ult4": "3927",
+      "pedido_id": "39499",
+      "producto": "Antena Digital HD + Codificador TV Libre",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Iquitos",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Iquitos",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 17,
+      "duracion_texto": "17 s",
+      "resumen": "El agente inició la conversación con dos saludos (\"¿Aló?\", \"¿Hola?\"). El usuario no respondió, por lo que el agente finalizó la llamada debido a la falta de respuesta.",
+      "titulo": "Fin por no respuesta",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.026,
+      "audio_url": "audio/conv_6401m9etpf1wenx969axmvz2xret.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 7,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 8,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 16,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 16,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 17,
+          "rol": "sistema",
+          "texto": "[end_call: No hubo respuesta de una persona tras dos intentos de saludo.]"
+        }
+      ]
+    },
+    {
+      "id": "conv_4001m9etppctf6cajn6pd1q60h4m",
+      "fecha_unix": 1796867879,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "8:57:59 pm",
+      "fecha_hora_lima": "09/12/2026 8:57:59 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Yelenia",
+      "celular": "+51 979 462 633",
+      "celular_digits": "51979462633",
+      "celular_mask": "+51 979 *** 633",
+      "celular_ult4": "2633",
+      "pedido_id": "39498",
+      "producto": "Antena Digital HD + Codificador TV Libre",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Chiclayo",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Chiclayo",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 4,
+      "duracion_texto": "4 s",
+      "resumen": "El agente inició la conversación. El usuario respondió con una indicación de grabar un mensaje, lo que llevó a la detección exitosa de un saludo automático de buzón de voz por parte de la herramienta `voicemail_detection`.",
+      "titulo": "Detección buzón de voz",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.0068,
+      "audio_url": "audio/conv_4001m9etppctf6cajn6pd1q60h4m.mp3",
+      "transcripcion": [
+        {
+          "segundo": 1,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Grabe su mensaje."
+        },
+        {
+          "segundo": 3,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ]
+    },
+    {
+      "id": "conv_4801m9etp9jje9db980wpydrz7py",
+      "fecha_unix": 1796867870,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "8:57:50 pm",
+      "fecha_hora_lima": "09/12/2026 8:57:50 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Alberto",
+      "celular": "+51 944 205 230",
+      "celular_digits": "51944205230",
+      "celular_mask": "+51 944 *** 230",
+      "celular_ult4": "5230",
+      "pedido_id": "39491",
+      "producto": "Antena Digital HD + Codificador TV Libre",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Cusco",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Cusco",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 16,
+      "duracion_texto": "16 s",
+      "resumen": "El agente inició la conversación con un saludo. La respuesta del usuario fue un mensaje de buzón de voz, lo cual fue detectado y confirmado por una herramienta.",
+      "titulo": "Detección buzón de voz",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.028,
+      "audio_url": "audio/conv_4801m9etp9jje9db980wpydrz7py.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 0,
+          "rol": "cliente",
+          "texto": "Después del tono, grabe su mensaje."
+        },
+        {
+          "segundo": 16,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        },
+        {
+          "segundo": 3,
+          "rol": "cliente",
+          "texto": "Después del tono, grabe su mensaje."
+        }
+      ]
+    },
+    {
+      "id": "conv_0801m9etp1q9f349msxfb7ag7atj",
+      "fecha_unix": 1796867869,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "8:57:49 pm",
+      "fecha_hora_lima": "09/12/2026 8:57:49 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Angel",
+      "celular": "+51 926 046 038",
+      "celular_digits": "51926046038",
+      "celular_mask": "+51 926 *** 038",
+      "celular_ult4": "6038",
+      "pedido_id": "39505",
+      "producto": "Antena Digital HD + Codificador TV Libre",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Jauja",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Jauja",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 18,
+      "duracion_texto": "18 s",
+      "resumen": "El agente inició la conversación con dos saludos (\"¿Aló?\", \"¿Hola?\"). El usuario no respondió a ninguno de los intentos. Consecuentemente, el agente finalizó la llamada debido a la falta de respuesta.",
+      "titulo": "Fin de llamada",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.0395,
+      "audio_url": "audio/conv_0801m9etp1q9f349msxfb7ag7atj.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 7,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 8,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 16,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 17,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 18,
+          "rol": "sistema",
+          "texto": "[end_call: No hubo respuesta tras dos intentos de saludo.]"
+        }
+      ]
+    },
+    {
+      "id": "conv_4701m9etpaqje57vhcw2yyntp0k3",
+      "fecha_unix": 1796867867,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "8:57:47 pm",
+      "fecha_hora_lima": "09/12/2026 8:57:47 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Feliciano",
+      "celular": "+51 925 394 845",
+      "celular_digits": "51925394845",
+      "celular_mask": "+51 925 *** 845",
+      "celular_ult4": "4845",
+      "pedido_id": "39492",
+      "producto": "Antena Digital HD + Codificador TV Libre",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Tacna",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Tacna",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 4,
+      "duracion_texto": "4 s",
+      "resumen": "El agente inició la conversación con un saludo. El usuario respondió con un mensaje automático de buzón de voz, indicando que se grabara un mensaje después del tono. El sistema detectó y confirmó exitosamente la presencia de un buzón de voz.",
+      "titulo": "Detección de buzón",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.0065,
+      "audio_url": "audio/conv_4701m9etpaqje57vhcw2yyntp0k3.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 0,
+          "rol": "cliente",
+          "texto": "Después del tono, grabe su mensaje."
+        },
+        {
+          "segundo": 3,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ]
+    },
+    {
+      "id": "conv_1501m9etp6y0f82trfr3xqgczx6h",
+      "fecha_unix": 1796867865,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "8:57:45 pm",
+      "fecha_hora_lima": "09/12/2026 8:57:45 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Felix",
+      "celular": "+51 964 058 976",
+      "celular_digits": "51964058976",
+      "celular_mask": "+51 964 *** 976",
+      "celular_ult4": "8976",
+      "pedido_id": "39490",
+      "producto": "Antena Digital HD + Codificador TV Libre",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Puno",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Puno",
+      "acepta_adelanto": null,
+      "resultado": "ERROR",
+      "es_prueba": false,
+      "duracion_secs": 60,
+      "duracion_texto": "1 min",
+      "resumen": "No salió la llamada: No user message received for a long period of time - probably a network error occurred.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "No user message received for a long period of time - probably a network error occurred.",
+      "costo_usd": 0.0798,
+      "audio_url": null,
+      "transcripcion": []
+    },
+    {
+      "id": "conv_5701m9etphv8e75avm14et9tnvrd",
+      "fecha_unix": 1796867850,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "8:57:30 pm",
+      "fecha_hora_lima": "09/12/2026 8:57:30 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Joel",
+      "celular": "+51 995 676 099",
+      "celular_digits": "51995676099",
+      "celular_mask": "+51 995 *** 099",
+      "celular_ult4": "6099",
+      "pedido_id": "39494",
+      "producto": "Cortina LED Inteligente NovaLux 3x3 metros x2",
+      "monto_num": 469.0,
+      "monto_texto": "S/469",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Puno",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Puno",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 12,
+      "duracion_texto": "12 s",
+      "resumen": "Sin transcripción ni audio útil (llamada no conectada o sin respuesta).",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0159,
+      "audio_url": null,
+      "transcripcion": []
+    },
+    {
+      "id": "conv_6701m9etp1rpecwa1rgza6encfnc",
+      "fecha_unix": 1796867850,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "8:57:30 pm",
+      "fecha_hora_lima": "09/12/2026 8:57:30 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Paulino",
+      "celular": "+51 974 898 995",
+      "celular_digits": "51974898995",
+      "celular_mask": "+51 974 *** 995",
+      "celular_ult4": "8995",
+      "pedido_id": "39511",
+      "producto": "Antena Digital HD + Codificador TV Libre",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Cusco",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Cusco",
+      "acepta_adelanto": true,
+      "resultado": "CONSULTA PENDIENTE",
+      "es_prueba": false,
+      "duracion_secs": 70,
+      "duracion_texto": "1 min 10 s",
+      "resumen": "El agente contacta al usuario para confirmar un pedido de un kit de antena con decodificador. El usuario informa que se encuentra en una zona remota a tres horas de Cusco. El agente propone el envío a través de Shalom u Olva Courier, solicitando un adelanto de veinte soles y el resto al recoger el pedido. El agente se compromete a enviar los números de cuenta por WhatsApp para el pago del adelanto.",
+      "titulo": "Confirmar envío pedido",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.1272,
+      "audio_url": "audio/conv_6701m9etp1rpecwa1rgza6encfnc.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Hola, buenas noches."
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "Hola, buenas noches. Le llamo para confirmar su pedido del kit de antena con decodificador, ¿correcto?"
+        },
+        {
+          "segundo": 14,
+          "rol": "cliente",
+          "texto": "Mmm, ya que estoy lejos, señorita."
+        },
+        {
+          "segundo": 17,
+          "rol": "agente",
+          "texto": "Entiendo. ¿En qué ciudad y distrito se encuentra?"
+        },
+        {
+          "segundo": 22,
+          "rol": "cliente",
+          "texto": "Estoy en Cusco, pero de Cusco hay que medir 3 horas salir en carro."
+        },
+        {
+          "segundo": 28,
+          "rol": "agente",
+          "texto": "Entiendo, entonces se encuentra en una zona alejada de Cusco. Para poder enviarle su pedido, podemos hacerlo a través de la agencia Shalom o Olva Courier, con un adelanto de veinte soles para gestionar el envío, y el restante lo cancela al recoger su pedido. El kit llega aproximadamente en veinticuatro a cuarenta y ocho horas después del envío. ¿Estaría bien?"
+        },
+        {
+          "segundo": 55,
+          "rol": "cliente",
+          "texto": "Ya, pero ¿cómo hago?"
+        },
+        {
+          "segundo": 57,
+          "rol": "agente",
+          "texto": "Le escribiré a su WhatsApp para enviarle los números de cuenta, para que pueda realizar su adelanto. Que tenga un excelente día."
+        }
+      ]
+    },
+    {
+      "id": "conv_0101m9etpgddfq5sr3k5jvddr514",
+      "fecha_unix": 1796867847,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "8:57:27 pm",
+      "fecha_hora_lima": "09/12/2026 8:57:27 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Pedro",
+      "celular": "+51 975 218 737",
+      "celular_digits": "51975218737",
+      "celular_mask": "+51 975 *** 737",
+      "celular_ult4": "8737",
+      "pedido_id": "39504",
+      "producto": "Cortina LED Inteligente NovaLux 3x3 metros x2",
+      "monto_num": 469.0,
+      "monto_texto": "S/469",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Chiclayo",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Chiclayo",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 53,
+      "duracion_texto": "53 s",
+      "resumen": "Sin transcripción ni audio útil (llamada no conectada o sin respuesta).",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.07,
+      "audio_url": null,
+      "transcripcion": []
+    },
+    {
+      "id": "conv_1501m9etp0zmfaaty3b15jktsvrk",
+      "fecha_unix": 1796867836,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "8:57:16 pm",
+      "fecha_hora_lima": "09/12/2026 8:57:16 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Marcos",
+      "celular": "+51 912 900 514",
+      "celular_digits": "51912900514",
+      "celular_mask": "+51 912 *** 514",
+      "celular_ult4": "0514",
+      "pedido_id": "39507",
+      "producto": "Cortina LED Inteligente NovaLux 3x3 metros",
+      "monto_num": 249.0,
+      "monto_texto": "S/249",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Cañete",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Cañete",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 4,
+      "duracion_texto": "4 s",
+      "resumen": "El agente inició la conversación con un saludo. El usuario respondió con un mensaje automático de buzón de voz, lo que fue detectado y confirmado por la herramienta de detección de buzón de voz.",
+      "titulo": "Detección de buzón",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.0068,
+      "audio_url": "audio/conv_1501m9etp0zmfaaty3b15jktsvrk.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 0,
+          "rol": "cliente",
+          "texto": "Después del tono, grabe su mensaje."
+        },
+        {
+          "segundo": 3,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ]
+    },
+    {
+      "id": "conv_9801m9etp2wye5vv8d7n8ym6p4sw",
+      "fecha_unix": 1796867831,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "8:57:11 pm",
+      "fecha_hora_lima": "09/12/2026 8:57:11 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Edgar",
+      "celular": "+51 996 462 000",
+      "celular_digits": "51996462000",
+      "celular_mask": "+51 996 *** 000",
+      "celular_ult4": "2000",
+      "pedido_id": "39510",
+      "producto": "Cortina LED Inteligente NovaLux 3x3 metros",
+      "monto_num": 249.0,
+      "monto_texto": "S/249",
+      "direccion": "Jr. Almirante Guisse 1198, Jesús María",
+      "fecha_entrega": "mañana jueves 10 de diciembre",
+      "ciudad": "Jesús María",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Jesús María",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 9,
+      "duracion_texto": "9 s",
+      "resumen": "Sin transcripción ni audio útil (llamada no conectada o sin respuesta).",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.012,
+      "audio_url": null,
+      "transcripcion": []
+    },
     {
       "id": "conv_9501m9et4pz4fk1tj7mb3ddjrfwp",
       "fecha_unix": 1796867301,
