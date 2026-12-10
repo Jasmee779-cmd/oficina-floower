@@ -1,5 +1,5 @@
 {
-  "generado_lima": "2026-12-09 21:06:48 Lima (UTC-5)",
+  "generado_lima": "2026-12-09 21:07:56 Lima (UTC-5)",
   "estado_sistema": "En vivo — lote de confirmaciones reales (desde 25/11/2026 17:39 Lima)",
   "agente": {
     "id": "agent_0001m87br4eqf1nvrs7xcr875ys9",
@@ -22,47 +22,47 @@
   },
   "twilio": {
     "numero_salida": "+1 908 676 6906",
-    "saldo_usd": 13.39,
-    "saldo_nota": "En vivo desde Twilio · saldo al 9/12/2026 9:06 p. m. Lima",
+    "saldo_usd": 13.08,
+    "saldo_nota": "En vivo desde Twilio · saldo al 9/12/2026 9:07 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-09 21:06:44 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-09 21:07:52 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-09",
     "hoy": {
-      "total": 157,
-      "conectables": 140,
-      "confirmadas": 15,
+      "total": 166,
+      "conectables": 149,
+      "confirmadas": 16,
       "reprogramadas": 0,
       "canceladas": 1,
-      "no_contesta": 115,
+      "no_contesta": 123,
       "errores": 17,
       "tasa_confirmacion_pct": 11,
-      "monto_confirmado": 2878.6
+      "monto_confirmado": 3048.5
     },
     "semana": {
-      "total": 456,
-      "conectables": 423,
-      "confirmadas": 25,
+      "total": 465,
+      "conectables": 432,
+      "confirmadas": 26,
       "reprogramadas": 2,
       "canceladas": 4,
-      "no_contesta": 378,
+      "no_contesta": 386,
       "errores": 33,
       "tasa_confirmacion_pct": 6,
-      "monto_confirmado": 4990.4
+      "monto_confirmado": 5160.3
     },
     "total_historico": {
-      "total": 615,
-      "conectables": 569,
-      "confirmadas": 37,
+      "total": 624,
+      "conectables": 578,
+      "confirmadas": 38,
       "reprogramadas": 4,
       "canceladas": 9,
-      "no_contesta": 496,
+      "no_contesta": 504,
       "errores": 46,
       "tasa_confirmacion_pct": 7,
-      "monto_confirmado": 6758.4
+      "monto_confirmado": 6928.3
     }
   },
   "confirmados_extra": {
@@ -77,6 +77,708 @@
   },
   "cola": [],
   "llamadas": [
+    {
+      "id": "conv_2001m9ev82n9fjj9jvqvxzw1ja66",
+      "fecha_unix": 1796868430,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:07:10 pm",
+      "fecha_hora_lima": "09/12/2026 9:07:10 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Cristina",
+      "celular": "+51 969 758 390",
+      "celular_digits": "51969758390",
+      "celular_mask": "+51 969 *** 390",
+      "celular_ult4": "8390",
+      "pedido_id": "45336",
+      "producto": "Brazalete de cuero Nudo Infinito A mi hijo x2",
+      "monto_num": 158.0,
+      "monto_texto": "S/158",
+      "direccion": "Manco Cápac 440 A, Magdalena",
+      "fecha_entrega": "mañana jueves 10 de diciembre",
+      "ciudad": "Magdalena",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Magdalena",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 12,
+      "duracion_texto": "12 s",
+      "resumen": "end_call tool was called.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.0189,
+      "audio_url": null,
+      "transcripcion": []
+    },
+    {
+      "id": "conv_8701m9ev7y4bepj97ar3hf2adq9b",
+      "fecha_unix": 1796868426,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:07:06 pm",
+      "fecha_hora_lima": "09/12/2026 9:07:06 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Nextzibel",
+      "celular": "+51 980 528 142",
+      "celular_digits": "51980528142",
+      "celular_mask": "+51 980 *** 142",
+      "celular_ult4": "8142",
+      "pedido_id": "45335",
+      "producto": "Brazalete de cuero Nudo Infinito A mi hijo",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "Los Gorriones 470, Chorrillos",
+      "fecha_entrega": "mañana jueves 10 de diciembre",
+      "ciudad": "Chorrillos",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Chorrillos",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 13,
+      "duracion_texto": "13 s",
+      "resumen": "voicemail_detection tool was called.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.0203,
+      "audio_url": null,
+      "transcripcion": []
+    },
+    {
+      "id": "conv_6001m9ev86njefhbv9vmbee0249v",
+      "fecha_unix": 1796868414,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:06:54 pm",
+      "fecha_hora_lima": "09/12/2026 9:06:54 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Santos",
+      "celular": "+51 994 330 869",
+      "celular_digits": "51994330869",
+      "celular_mask": "+51 994 *** 869",
+      "celular_ult4": "0869",
+      "pedido_id": "45341",
+      "producto": "Collar Corazón Grabado Para mi esposa, presentación premium x2",
+      "monto_num": 158.0,
+      "monto_texto": "S/158",
+      "direccion": "San Juan de Lurigancho, Jicamarca valle (dirección incompleta)",
+      "fecha_entrega": "mañana jueves 10 de diciembre",
+      "ciudad": "San Juan de Lurigancho",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · San Juan de Lurigancho",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": []
+    },
+    {
+      "id": "conv_3101m9ev7rvhf4wvbfc2yg5sh51n",
+      "fecha_unix": 1796868409,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:06:49 pm",
+      "fecha_hora_lima": "09/12/2026 9:06:49 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Sonia",
+      "celular": "+51 981 647 106",
+      "celular_digits": "51981647106",
+      "celular_mask": "+51 981 *** 106",
+      "celular_ult4": "7106",
+      "pedido_id": "45332",
+      "producto": "Collar Libro Eterno A mi nieta x3",
+      "monto_num": 209.9,
+      "monto_texto": "S/209.90",
+      "direccion": "Av Separadora Industrial 2886, Urb. Santa Raquel 1.ª etapa, La Molina",
+      "fecha_entrega": "mañana jueves 10 de diciembre",
+      "ciudad": "La Molina",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · La Molina",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 5,
+      "duracion_texto": "5 s",
+      "resumen": "El agente inició la conversación con un saludo. El usuario respondió con un mensaje de contestador automático (\"Después del tono, grabe su mensaje\"), lo que llevó a la detección exitosa de un buzón de voz por parte de la herramienta `voicemail_detection`.",
+      "titulo": "Buzón de voz",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.0093,
+      "audio_url": "audio/conv_3101m9ev7rvhf4wvbfc2yg5sh51n.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Después del tono, grabe su mensaje."
+        },
+        {
+          "segundo": 5,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ]
+    },
+    {
+      "id": "conv_0401m9ev3bq2f30t3hjf1rysjts9",
+      "fecha_unix": 1796868303,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:05:03 pm",
+      "fecha_hora_lima": "09/12/2026 9:05:03 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Santos",
+      "celular": "+51 994 330 869",
+      "celular_digits": "51994330869",
+      "celular_mask": "+51 994 *** 869",
+      "celular_ult4": "0869",
+      "pedido_id": "45341",
+      "producto": "Collar Corazón Grabado Para mi esposa, presentación premium x2",
+      "monto_num": 158.0,
+      "monto_texto": "S/158",
+      "direccion": "San Juan de Lurigancho, Jicamarca valle (dirección incompleta)",
+      "fecha_entrega": "mañana jueves 10 de diciembre",
+      "ciudad": "San Juan de Lurigancho",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · San Juan de Lurigancho",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 17,
+      "duracion_texto": "17 s",
+      "resumen": "El agente inició la conversación con dos saludos, pero no recibió respuesta del usuario. Consecuentemente, el agente finalizó la llamada debido a la falta de interacción.",
+      "titulo": "Llamada sin respuesta",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.0263,
+      "audio_url": "audio/conv_0401m9ev3bq2f30t3hjf1rysjts9.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 8,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 8,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 16,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 16,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 17,
+          "rol": "sistema",
+          "texto": "[end_call: No hubo respuesta tras dos intentos.]"
+        }
+      ]
+    },
+    {
+      "id": "conv_9501m9ev3anze0yt91e08c6fh8ww",
+      "fecha_unix": 1796868297,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:04:57 pm",
+      "fecha_hora_lima": "09/12/2026 9:04:57 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Cristina",
+      "celular": "+51 969 758 390",
+      "celular_digits": "51969758390",
+      "celular_mask": "+51 969 *** 390",
+      "celular_ult4": "8390",
+      "pedido_id": "45336",
+      "producto": "Brazalete de cuero Nudo Infinito A mi hijo x2",
+      "monto_num": 158.0,
+      "monto_texto": "S/158",
+      "direccion": "Manco Cápac 440 A, Magdalena",
+      "fecha_entrega": "mañana jueves 10 de diciembre",
+      "ciudad": "Magdalena",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Magdalena",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 28,
+      "duracion_texto": "28 s",
+      "resumen": "El agente inició la llamada para confirmar un pedido de dos brazaletes de cuero \"Nudo Infinito A mi Hijo\". Tras dos intentos de saludo y la falta de respuesta por parte del usuario, el agente finalizó la llamada.",
+      "titulo": "Llamada sin respuesta",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.0662,
+      "audio_url": "audio/conv_9501m9ev3anze0yt91e08c6fh8ww.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Oficina central."
+        },
+        {
+          "segundo": 3,
+          "rol": "agente",
+          "texto": "Hola, le saluda Sofía. Le llamo para confirmar su pedido de los dos brazaletes de cuero Nudo Infinito A mi Hijo, ¿correcto?"
+        },
+        {
+          "segundo": 17,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 18,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 26,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 27,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 27,
+          "rol": "sistema",
+          "texto": "[end_call: No hubo respuesta de una persona tras dos intentos de saludo.]"
+        }
+      ]
+    },
+    {
+      "id": "conv_5801m9ev398sfdf8kzyaxjpghwxn",
+      "fecha_unix": 1796868275,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:04:35 pm",
+      "fecha_hora_lima": "09/12/2026 9:04:35 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Sonia",
+      "celular": "+51 981 647 106",
+      "celular_digits": "51981647106",
+      "celular_mask": "+51 981 *** 106",
+      "celular_ult4": "7106",
+      "pedido_id": "45332",
+      "producto": "Collar Libro Eterno A mi nieta x3",
+      "monto_num": 209.9,
+      "monto_texto": "S/209.90",
+      "direccion": "Av Separadora Industrial 2886, Urb. Santa Raquel 1.ª etapa, La Molina",
+      "fecha_entrega": "mañana jueves 10 de diciembre",
+      "ciudad": "La Molina",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · La Molina",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 18,
+      "duracion_texto": "18 s",
+      "resumen": "El agente inició la conversación con dos saludos (\"¿Aló?\", \"¿Hola?\"). Al no recibir respuesta del usuario, el agente finalizó la llamada.",
+      "titulo": "Llamada sin respuesta",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.0266,
+      "audio_url": "audio/conv_5801m9ev398sfdf8kzyaxjpghwxn.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 8,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 8,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 16,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 17,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 17,
+          "rol": "sistema",
+          "texto": "[end_call: No hubo respuesta tras dos intentos de saludo.]"
+        }
+      ]
+    },
+    {
+      "id": "conv_1001m9ev39vmegqabqjh7geskmqf",
+      "fecha_unix": 1796868274,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:04:34 pm",
+      "fecha_hora_lima": "09/12/2026 9:04:34 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Nextzibel",
+      "celular": "+51 980 528 142",
+      "celular_digits": "51980528142",
+      "celular_mask": "+51 980 *** 142",
+      "celular_ult4": "8142",
+      "pedido_id": "45335",
+      "producto": "Brazalete de cuero Nudo Infinito A mi hijo",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "Los Gorriones 470, Chorrillos",
+      "fecha_entrega": "mañana jueves 10 de diciembre",
+      "ciudad": "Chorrillos",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Chorrillos",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 13,
+      "duracion_texto": "13 s",
+      "resumen": "El agente realizó una llamada y se encontró con un buzón de voz automático, lo cual fue confirmado por una herramienta de detección de buzones de voz.",
+      "titulo": "Detección de buzón de",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.032,
+      "audio_url": "audio/conv_1001m9ev39vmegqabqjh7geskmqf.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 0,
+          "rol": "cliente",
+          "texto": "Te has comunicado con el buzón de voz de 51980528142. Por favor, deja tu mensaje después del tono."
+        },
+        {
+          "segundo": 12,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ]
+    },
+    {
+      "id": "conv_1701m9ev3ckffr1ry1rpxzhrxdn1",
+      "fecha_unix": 1796868272,
+      "fecha_iso": "2026-12-09",
+      "fecha_corta": "09/12/2026",
+      "hora_lima": "9:04:32 pm",
+      "fecha_hora_lima": "09/12/2026 9:04:32 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Zenón",
+      "celular": "+51 920 020 896",
+      "celular_digits": "51920020896",
+      "celular_mask": "+51 920 *** 896",
+      "celular_ult4": "0896",
+      "pedido_id": "45344",
+      "producto": "Collar Libro Eterno A mi nieta x2",
+      "monto_num": 169.9,
+      "monto_texto": "S/169.90",
+      "direccion": "Av Luis Pardo, Villa María del Triunfo (dirección poco clara)",
+      "fecha_entrega": "mañana jueves 10 de diciembre",
+      "ciudad": "Villa María del Triunfo",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Villa María del Triunfo",
+      "acepta_adelanto": null,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 134,
+      "duracion_texto": "2 min 14 s",
+      "resumen": "La conversación se centra en la confirmación de un pedido de dos collares \"Libro Eterno A mi nieta\" para Villa María del Triunfo. El agente solicitó al usuario, Zenón, una referencia más clara para la dirección de entrega (Avenida Luis Pardo), ya que la inicial era ambigua. Zenón proporcionó como referencia el \"instituto Juan Velasco Alvarado\" en la última cuadra de la avenida y pidió que el motorizado lo contacte por WhatsApp para compartir la ubicación exacta antes de la entrega. El pedido se alistará hoy para ser entregado mañana, 10 de diciembre.",
+      "titulo": "Confirmación dirección entrega",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.2594,
+      "audio_url": "audio/conv_1701m9ev3ckffr1ry1rpxzhrxdn1.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Aló, ¿estás"
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "¿Hola? Le llamo para confirmar su pedido de los dos collares Libro Eterno A mi nieta para Villa María del Triunfo, ¿correcto?"
+        },
+        {
+          "segundo": 13,
+          "rol": "cliente",
+          "texto": "Correcto, señorita."
+        },
+        {
+          "segundo": 15,
+          "rol": "agente",
+          "texto": "Excelente, Zenón. ¿Me confirma si los datos de entrega son correctos? La dirección es avenida Luis Pardo, en Villa María del Triunfo, pero no figura una referencia..."
+        },
+        {
+          "segundo": 25,
+          "rol": "cliente",
+          "texto": "Sí, ."
+        },
+        {
+          "segundo": 29,
+          "rol": "agente",
+          "texto": "Entiendo, Zenón. Como la dirección es poco clara, ¿me podría indicar una referencia real, como un parque, un colegio o una tienda cerca, y también el número de casa, lote o..."
+        },
+        {
+          "segundo": 39,
+          "rol": "cliente",
+          "texto": "Colonia."
+        },
+        {
+          "segundo": 41,
+          "rol": "agente",
+          "texto": "Entiendo, ¿me p..."
+        },
+        {
+          "segundo": 42,
+          "rol": "cliente",
+          "texto": "Avenida Luis Tarde."
+        },
+        {
+          "segundo": 44,
+          "rol": "agente",
+          "texto": "Comprendo,..."
+        },
+        {
+          "segundo": 45,
+          "rol": "cliente",
+          "texto": "Avenida Luis Pardo, una referencia co-- Avenida Luis Pardo y un institutooo Juan Vilaco Alvarado, de ahí Avenida Luis Pardo, última cuadra."
+        },
+        {
+          "segundo": 57,
+          "rol": "agente",
+          "texto": "Perfecto, entonces queda en avenida..."
+        },
+        {
+          "segundo": 58,
+          "rol": "cliente",
+          "texto": "Bien. Cuando alguien, alguien viene, me-- una llamadita y yo le voy a mandar la ubicación pa que vengan más rápido."
+        },
+        {
+          "segundo": 66,
+          "rol": "agente",
+          "texto": "Entendido, Zenón. Entonces queda en avenida Luis Pardo, última cuadra, referencia instituto Juan..."
+        },
+        {
+          "segundo": 72,
+          "rol": "cliente",
+          "texto": "El último, bueno."
+        },
+        {
+          "segundo": 73,
+          "rol": "agente",
+          "texto": "Entendido,..."
+        },
+        {
+          "segundo": 74,
+          "rol": "cliente",
+          "texto": "Uh. Para ver ahora."
+        },
+        {
+          "segundo": 77,
+          "rol": "agente",
+          "texto": "Entendido. Entonces..."
+        },
+        {
+          "segundo": 78,
+          "rol": "cliente",
+          "texto": "Sí, comadre."
+        },
+        {
+          "segundo": 80,
+          "rol": "agente",
+          "texto": "Entendido. Entonces queda en avenida..."
+        },
+        {
+          "segundo": 82,
+          "rol": "cliente",
+          "texto": "Ya se me olvidó."
+        },
+        {
+          "segundo": 84,
+          "rol": "agente",
+          "texto": "No se preocupe,..."
+        },
+        {
+          "segundo": 84,
+          "rol": "cliente",
+          "texto": "Avenida Luis Pardo."
+        },
+        {
+          "segundo": 86,
+          "rol": "agente",
+          "texto": "Entendido, Zenón. Entonces queda en avenida Luis Pardo, última cuadra, referencia instituto Juan Velasco Alvarado, en Villa María del Triunfo. ¿Es..."
+        },
+        {
+          "segundo": 95,
+          "rol": "cliente",
+          "texto": "Sí, ya comienza deee-- comienza de ahí, de ahí comienza Luis Pardo."
+        },
+        {
+          "segundo": 102,
+          "rol": "agente",
+          "texto": "Perfecto, entonces queda en avenida Luis Pardo, última cuadra, referencia instituto Juan Velasco Alvarado, en Villa..."
+        },
+        {
+          "segundo": 107,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 109,
+          "rol": "agente",
+          "texto": "Perfecto, Zenón. Su..."
+        },
+        {
+          "segundo": 110,
+          "rol": "cliente",
+          "texto": "Claro, inteligente. Sí."
+        },
+        {
+          "segundo": 113,
+          "rol": "agente",
+          "texto": "Su pedido está..."
+        },
+        {
+          "segundo": 114,
+          "rol": "cliente",
+          "texto": "Gracias, señorita."
+        },
+        {
+          "segundo": 115,
+          "rol": "agente",
+          "texto": "Su pedido está siendo alistado hoy para entregarse mañana jueves diez de diciembre. Esté pendiente a su celular, el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias,..."
+        },
+        {
+          "segundo": 127,
+          "rol": "cliente",
+          "texto": "Gracias a usted. Ya, ya. Ya, ."
+        }
+      ]
+    },
     {
       "id": "conv_6301m9etwbptfa8batq2ccmaxwf6",
       "fecha_unix": 1796868072,
@@ -257,7 +959,7 @@
       "duracion_secs": 72,
       "duracion_texto": "1 min 12 s",
       "resumen": "El agente llamó para confirmar un pedido de collares \"Libro Eterno A mi nieta\" para Callao. El usuario corrigió la cantidad de dos a uno. El agente confirmó la dirección (Av. Quilca 428, Bocanegra, Callao) y el usuario añadió la referencia \"frente a Tottus\". El pedido se alistará hoy para entrega mañana, 10 de diciembre, y el motorizado contactará al usuario por WhatsApp.",
-      "titulo": "Llamada de confirmación",
+      "titulo": "Confirmación pedido",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -467,7 +1169,7 @@
       "duracion_secs": 151,
       "duracion_texto": "2 min 31 s",
       "resumen": "El agente llamó para confirmar un pedido. Inicialmente hubo confusión sobre la cantidad, ya que el agente mencionó dos collares y el usuario aclaró que solo había pedido uno (\"Libro Eterno A mi nieta\") por 99 soles.\n\nEl usuario confirmó la dirección de entrega en Jr. Ayacucho 1058, Callao Cercado, con referencia en la cuadra 10 de Sáenz Peña. Finalmente, el agente informó que el pedido se entregará al día siguiente, 10 de diciembre, y que un motorizado coordinará la hora exacta por WhatsApp. La llamada concluyó tras la despedida del agente.",
-      "titulo": "Llamada de confirmación",
+      "titulo": "Confirmación pedido collar",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -742,7 +1444,7 @@
       "duracion_secs": 114,
       "duracion_texto": "1 min 54 s",
       "resumen": "El agente confirmó un pedido de una rosa eterna y un collar para San Miguel. El usuario verificó la dirección de entrega y proporcionó una referencia adicional: \"segunda paralela de la cuadra nueve de la avenida La Marina\".\n\nEl pedido será entregado el 10 de diciembre. El usuario solicitó que el motorizado lo llame por teléfono si no obtiene respuesta por WhatsApp para coordinar la entrega, a lo que el agente accedió.",
-      "titulo": "Llamada de confirmación",
+      "titulo": "Confirmación pedido entrega",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -867,7 +1569,7 @@
       "duracion_secs": 144,
       "duracion_texto": "2 min 24 s",
       "resumen": "El agente confirmó un pedido de un collar con proyección para la esposa del usuario en San Martín de Porres. El usuario confirmó la dirección de entrega y solicitó grabar el nombre \"Yola\" en la pieza. Debido a la personalización, se solicitó un adelanto de diez soles, que el usuario pagará mañana. El agente enviará los datos de pago por WhatsApp y coordinará la entrega para mañana, 10 de diciembre.",
-      "titulo": "Llamada de confirmación",
+      "titulo": "Confirmación pedido collar",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -1052,7 +1754,7 @@
       "duracion_secs": 91,
       "duracion_texto": "1 min 31 s",
       "resumen": "El agente llamó para confirmar un pedido de collares \"Libro Eterno A mi nieta\". El usuario corrigió la cantidad de dos a uno. Se confirmó la dirección de entrega en Santa Rosa, Ancón. Se acordó un adelanto de diez soles vía Yape y el resto al recibir. El nombre a grabar en el collar es \"La A\". El agente informó que el motorizado coordinará la entrega por WhatsApp.",
-      "titulo": "Llamada de confirmación",
+      "titulo": "Confirmación pedido collar",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
