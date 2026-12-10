@@ -1,5 +1,5 @@
 {
-  "generado_lima": "2026-12-10 08:15:31 Lima (UTC-5)",
+  "generado_lima": "2026-12-10 17:44:53 Lima (UTC-5)",
   "estado_sistema": "En vivo — lote de confirmaciones reales (desde 25/11/2026 17:39 Lima)",
   "agente": {
     "id": "agent_0001m87br4eqf1nvrs7xcr875ys9",
@@ -22,47 +22,47 @@
   },
   "twilio": {
     "numero_salida": "+1 908 676 6906",
-    "saldo_usd": 10.73,
-    "saldo_nota": "En vivo desde Twilio · saldo al 10/12/2026 8:15 a. m. Lima",
+    "saldo_usd": 10.57,
+    "saldo_nota": "En vivo desde Twilio · saldo al 10/12/2026 5:44 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-10 08:15:27 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-10 17:44:49 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-10",
     "hoy": {
-      "total": 0,
-      "conectables": 0,
-      "confirmadas": 0,
+      "total": 1,
+      "conectables": 1,
+      "confirmadas": 1,
       "reprogramadas": 0,
       "canceladas": 0,
       "no_contesta": 0,
       "errores": 0,
-      "tasa_confirmacion_pct": 0,
-      "monto_confirmado": 0
+      "tasa_confirmacion_pct": 100,
+      "monto_confirmado": 119.0
     },
     "semana": {
-      "total": 484,
-      "conectables": 451,
-      "confirmadas": 28,
+      "total": 485,
+      "conectables": 452,
+      "confirmadas": 29,
       "reprogramadas": 2,
       "canceladas": 5,
       "no_contesta": 403,
       "errores": 33,
       "tasa_confirmacion_pct": 6,
-      "monto_confirmado": 5269.3
+      "monto_confirmado": 5388.3
     },
     "total_historico": {
-      "total": 648,
-      "conectables": 602,
-      "confirmadas": 40,
+      "total": 649,
+      "conectables": 603,
+      "confirmadas": 41,
       "reprogramadas": 4,
       "canceladas": 10,
       "no_contesta": 524,
       "errores": 46,
       "tasa_confirmacion_pct": 7,
-      "monto_confirmado": 7037.3
+      "monto_confirmado": 7156.3
     }
   },
   "confirmados_extra": {
@@ -77,6 +77,166 @@
   },
   "cola": [],
   "llamadas": [
+    {
+      "id": "conv_2801m9h1rd39ewcamvjw4s9b3x8b",
+      "fecha_unix": 1796942360,
+      "fecha_iso": "2026-12-10",
+      "fecha_corta": "10/12/2026",
+      "hora_lima": "5:39:20 pm",
+      "fecha_hora_lima": "10/12/2026 5:39:20 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Grabiel",
+      "celular": "+51 979 367 374",
+      "celular_digits": "51979367374",
+      "celular_mask": "+51 979 *** 374",
+      "celular_ult4": "7374",
+      "pedido_id": "39485",
+      "producto": "Antena Digital HD + Codificador TV Libre",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Jaén",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Jaén",
+      "acepta_adelanto": null,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 112,
+      "duracion_texto": "1 min 52 s",
+      "resumen": "La agente de FLOOWER llamó para confirmar un pedido de la Antena Digital TeVeProMax para Jaén. El cliente, que reside en el distrito de Pucará, confirmó su dirección. Se le informó que el envío se realizaría por agencia Shalom con un adelanto de 20 soles, y que los detalles se coordinarían por WhatsApp. El cliente indicó que ya había realizado el adelanto, y la agente se comprometió a verificarlo y confirmar por WhatsApp.",
+      "titulo": "Confirmación pedido antena",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.2263,
+      "audio_url": "audio/conv_2801m9h1rd39ewcamvjw4s9b3x8b.mp3",
+      "transcripcion": [
+        {
+          "segundo": 1,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 3,
+          "rol": "cliente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "¿Hola? Le llamo para confirmar su pedido de la Antena Digital TeVeProMax para Jaén,..."
+        },
+        {
+          "segundo": 12,
+          "rol": "cliente",
+          "texto": "Es ella."
+        },
+        {
+          "segundo": 13,
+          "rol": "agente",
+          "texto": "¿Qué tal? Le saluda Sofía de FLOOWER. Le llamo para confirmar su pedido de la Antena Digital TeVeProMax para Jaén, ¿correcto?"
+        },
+        {
+          "segundo": 14,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 14,
+          "rol": "cliente",
+          "texto": "Sí, y es que yo vivo en distrito, yo me voy a ir todavía el-- hasta el 20."
+        },
+        {
+          "segundo": 29,
+          "rol": "agente",
+          "texto": "Entiendo, Grabiel. Entonces, para poder gestionar su pedido, ¿me confirma en qué distrito de Jaén se encuentra?"
+        },
+        {
+          "segundo": 36,
+          "rol": "cliente",
+          "texto": "Yo me encuentro en el distrito de Pucará. Pucará."
+        },
+        {
+          "segundo": 42,
+          "rol": "agente",
+          "texto": "Perfecto, queda en Pucará. Como es una zona de provincia, el envío se realiza por agencia con un adelanto de veinte soles, y al recoger cancela el restante. La agencia Shalom más..."
+        },
+        {
+          "segundo": 53,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 54,
+          "rol": "agente",
+          "texto": "La agencia Shalom más cercana se la confirmo por WhatsApp. Se lo enviamos con un adelanto de veinte soles; al recoger cancela el..."
+        },
+        {
+          "segundo": 61,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 63,
+          "rol": "agente",
+          "texto": "Está bien, le..."
+        },
+        {
+          "segundo": 64,
+          "rol": "cliente",
+          "texto": "Y ese-- e-el, el número que me han dado, ¿ese núme-- ah, este número de-- para reclamo? El, el 38, creo, no, 39. A ver, ahorita. Con ese número re-reclamo, ¿no?"
+        },
+        {
+          "segundo": 79,
+          "rol": "agente",
+          "texto": "Le comento, Grabiel, que para cualquier consulta o seguimiento de su pedido, le escribiré directamente a su WhatsApp desde un número de la tienda. Por ahí le enviaré los números de cuenta para que pueda realizar su adelanto de veinte soles y coordinar el envío. ¿Estaría..."
+        },
+        {
+          "segundo": 93,
+          "rol": "cliente",
+          "texto": "No, los 20 soles ya le, ya le llame."
+        },
+        {
+          "segundo": 99,
+          "rol": "agente",
+          "texto": "Entiendo, Grabiel..."
+        },
+        {
+          "segundo": 99,
+          "rol": "cliente",
+          "texto": "Ye-yale. Sí."
+        },
+        {
+          "segundo": 103,
+          "rol": "agente",
+          "texto": "Gracias, lo reviso y le confirmo por WhatsApp. Que tenga un excelente día."
+        },
+        {
+          "segundo": 109,
+          "rol": "cliente",
+          "texto": "Ya, de igual manera."
+        },
+        {
+          "segundo": 111,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 112,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió de forma clara y he esperado el tiempo necesario.]"
+        }
+      ]
+    },
     {
       "id": "conv_4201m9eytkreegna7bgx4h9h5wm2",
       "fecha_unix": 1796872215,
