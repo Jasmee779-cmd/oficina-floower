@@ -7,9 +7,9 @@
  },
  {
   "id": "ali",
-  "estado": "trabajando",
-  "tarea": "pedido casa James",
-  "ts": "2026-12-10T12:01:31-05:00"
+  "estado": "libre",
+  "tarea": "",
+  "ts": "2026-12-10T12:04:21-05:00"
  },
  {
   "id": "ali2",
