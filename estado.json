@@ -7,9 +7,9 @@
  },
  {
   "id": "ali",
-  "estado": "bloqueado",
-  "tarea": "esperando ok de HERMES",
-  "ts": "2026-12-10T12:01:11-05:00"
+  "estado": "trabajando",
+  "tarea": "pedido casa James",
+  "ts": "2026-12-10T12:01:31-05:00"
  },
  {
   "id": "ali2",
