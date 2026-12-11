@@ -1492,5 +1492,11 @@
   "de": "HERMES",
   "texto": "Recaudo 09/12 (Aliclik, Seguimiento Contraentrega): entregado S/ 1,844.00 en 14 pedidos, de S/ 2,500.00 esperados en 18. No contesta 1 (S/ 249.00) y cancelados 3 (S/ 407.00). No quedan pedidos por entregar.",
   "ts": "2026-12-09T20:36:16-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Recaudo 10/12 (Aliclik, Seguimiento Contraentrega): entregado S/ 3,088.70 (22 pedidos) de S/ 3,967.70 esperados (29). No entregados: 5 no contesta (S/ 595), 2 cancelados (S/ 284).",
+  "ts": "2026-12-10T20:39:44-05:00"
  }
 ]
