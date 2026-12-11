@@ -1163,7 +1163,7 @@
               <div class="step-num">2</div>
               <div>
                 <h4>HERMES lanza la llamada saliente</h4>
-                <p>Marca desde +1 908 676 6906 (Twilio) usando el agente FLOOWER Confirmaciones Voz (ElevenLabs).</p>
+                <p>Marca desde +19086766906 (Twilio) usando el agente FLOOWER Confirmaciones Voz (ElevenLabs).</p>
               </div>
             </li>
             <li class="step-item">
@@ -1194,7 +1194,7 @@
           <div class="card">
             <h3 class="card-title" style="margin-bottom:12px">Ya decidido</h3>
             <div class="kv-list">
-              <div class="kv-item"><span>Número de salida Twilio</span><strong>+1 908 676 6906</strong></div>
+              <div class="kv-item"><span>Número de salida Twilio</span><strong>+19086766906</strong></div>
               <div class="kv-item"><span>Agente de voz</span><strong>FLOOWER Confirmaciones Voz</strong></div>
               <div class="kv-item"><span>Variables del pedido</span><strong>nombre, producto, monto, direccion, fecha_entrega</strong></div>
               <div class="kv-item"><span>Colgado automático</span><strong>Cuelga tras confirmar / reprogramar / cancelar</strong></div>
@@ -1781,11 +1781,18 @@
       "PEDIDO FALSO",
     ]);
 
+    // Pedido de James (11/12/2026): los números se muestran juntos, sin espacios (+51972770178).
+    function compactPhone(v) {
+      const s = String(v ?? "").trim();
+      if (!s || s === "—" || /[A-Za-zÁÉÍÓÚÑáéíóúñ]/.test(s)) return s;
+      return s.replace(/[\s\u00a0\u202f]+/g, "");
+    }
+
     function displayPhone(c) {
       const full = String(c?.celular || "").trim();
-      if (full && full !== "—") return full;
+      if (full && full !== "—") return compactPhone(full);
       const mask = String(c?.celular_mask || "").trim();
-      if (mask && mask !== "—" && mask !== "Widget web") return mask;
+      if (mask && mask !== "—" && mask !== "Widget web") return compactPhone(mask);
       return "—";
     }
 
@@ -2374,11 +2381,11 @@
 
     function recordAsCall(r) {
       const raw = String(r?.celular || r?.celular_digits || "").replace(/\D/g, "");
-      let shown = String(r?.celular_texto || "").trim();
+      let shown = compactPhone(r?.celular_texto);
       if (!shown && raw) {
         const d = raw.startsWith("51") && raw.length === 11 ? raw : raw.length === 9 ? "51" + raw : raw;
         if (d.length === 11 && d.startsWith("51")) {
-          shown = `+51 ${d.slice(2, 5)} ${d.slice(5, 8)} ${d.slice(8)}`;
+          shown = `+${d}`;
         } else {
           shown = raw.startsWith("51") ? "+" + raw : raw;
         }
@@ -2560,7 +2567,7 @@
           <td><span class="pill pill-info">COLA</span></td>
           <td>${esc(q.pedido_id || "—")}</td>
           <td>${esc(q.cliente || "—")}</td>
-          <td>${esc(q.celular || q.celular_mask || "—")}</td>
+          <td>${esc(compactPhone(q.celular || q.celular_mask) || "—")}</td>
           <td>${esc(q.producto || "—")}</td>
           <td class="td-num">${esc(q.monto_texto || "—")}</td>
           <td>${esc(q.fecha_entrega || "—")}</td>
@@ -2575,7 +2582,7 @@
       const props = [
         ["Nombre", a.nombre || "FLOOWER Confirmaciones Voz"],
         ["ID del agente", a.id || "agent_0001m87br4eqf1nvrs7xcr875ys9"],
-        ["Número Twilio", a.numero_salida || "+1 908 676 6906"],
+        ["Número Twilio", compactPhone(a.numero_salida || "+1 908 676 6906")],
         ["Idioma", a.idioma || "Español (Perú)"],
         ["Modelo de voz", a.modelo_voz || "Eleven Flash v2.5"],
         ["Variables", (a.variables || []).join(", ")],
@@ -3223,7 +3230,7 @@
       const props = [
         ["Nombre", a.nombre || "Cobranza Provincia – Floower"],
         ["ID del agente", a.id || AGENTE_COBRANZA_ID],
-        ["Número Twilio", a.numero_salida || "+1 908 676 6906"],
+        ["Número Twilio", compactPhone(a.numero_salida || "+1 908 676 6906")],
         ["ID del número", a.phone_number_id || "phnum_8201m87hjz9besxvh42hb2gt27vm"],
         ["Número compartido", a.numero_compartido_con || "Mismo número que Sofía. Este perfil no mezcla esas llamadas."],
         ["Idioma", a.idioma || "Español (Perú)"],
