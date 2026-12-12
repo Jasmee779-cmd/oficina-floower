@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-12 15:35:49 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-12 15:37:07 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -420,15 +420,15 @@
     },
     {
       "pedido_id": "39524",
-      "nombre": "Malpartida",
+      "nombre": "Daniel (Malpartida)",
       "celular": "51962550500",
       "producto": "Antena Digital HD + Codificador TV Libre x2",
       "total": "S/199",
-      "destino": "Shalom · Tocache",
-      "pendiente": "Consulta pendiente",
+      "destino": "Shalom · Tocache (cliente pide sede Shalom Fernando Belaunde)",
+      "pendiente": "Aceptó adelanto S/20 · falta pago",
       "fecha": "2026-12-12",
       "courier": "Shalom",
-      "nota": "Contestó y dijo «Sí» al producto/Tocache, pero cortó a los 24 s: no se habló del adelanto S/20. NO está confirmado; falta cerrar adelanto.",
+      "nota": "Reintento 12/12 3:29 p. m.: aceptó el adelanto de S/20 («yo le voy a dar un adelanto de 20 soles»), dará sus datos y enviará por WhatsApp el nombre del cable que pide incluir (no quiere los cables amarillo/blanco). Prefiere recoger en la sede Shalom de Fernando Belaunde (Tocache). Aún no pagó; cuentas pendientes de enviar. NO confirmado hasta validar el adelanto.",
       "origen": "llamada",
       "ciclo": "D2/X7"
     },

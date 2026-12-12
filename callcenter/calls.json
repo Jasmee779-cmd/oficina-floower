@@ -1,6 +1,6 @@
 {
-  "generado_lima": "2026-12-12 15:35:49 Lima (UTC-5)",
-  "generado_unix": 1797107749,
+  "generado_lima": "2026-12-12 15:37:07 Lima (UTC-5)",
+  "generado_unix": 1797107827,
   "ultima_llamada": {
     "id": "conv_9101m9nz5e7yejeapha23k4h15r6",
     "cliente": "Fidel",
@@ -45,10 +45,10 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 3.04,
-    "saldo_nota": "En vivo desde Twilio · saldo al 12/12/2026 3:35 p. m. Lima",
+    "saldo_usd": 2.57,
+    "saldo_nota": "En vivo desde Twilio · saldo al 12/12/2026 3:37 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-12 15:35:45 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-12 15:37:04 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
@@ -57,35 +57,35 @@
     "hoy": {
       "total": 39,
       "conectables": 39,
-      "confirmadas": 3,
+      "confirmadas": 4,
       "reprogramadas": 0,
       "canceladas": 1,
-      "no_contesta": 31,
+      "no_contesta": 30,
       "errores": 0,
-      "tasa_confirmacion_pct": 8,
-      "monto_confirmado": 647.0
+      "tasa_confirmacion_pct": 10,
+      "monto_confirmado": 846.0
     },
     "semana": {
       "total": 508,
       "conectables": 474,
-      "confirmadas": 31,
+      "confirmadas": 32,
       "reprogramadas": 2,
       "canceladas": 6,
-      "no_contesta": 415,
+      "no_contesta": 414,
       "errores": 34,
       "tasa_confirmacion_pct": 7,
-      "monto_confirmado": 5755.4
+      "monto_confirmado": 5954.4
     },
     "total_historico": {
       "total": 731,
       "conectables": 684,
-      "confirmadas": 46,
+      "confirmadas": 47,
       "reprogramadas": 4,
       "canceladas": 13,
-      "no_contesta": 590,
+      "no_contesta": 589,
       "errores": 47,
       "tasa_confirmacion_pct": 7,
-      "monto_confirmado": 7991.3
+      "monto_confirmado": 8190.3
     }
   },
   "confirmados_extra": {
@@ -547,12 +547,12 @@
       "agencia": "Shalom",
       "tipo_envio": "AGENCIA_ADELANTO",
       "envio_texto": "Shalom · Tocache",
-      "acepta_adelanto": null,
-      "resultado": "NO CONTESTA",
+      "acepta_adelanto": true,
+      "resultado": "CONFIRMADO",
       "es_prueba": false,
       "duracion_secs": 345,
       "duracion_texto": "5 min 45 s",
-      "resumen": "Call ended by remote party",
+      "resumen": "La conversación inició con el agente intentando confirmar un pedido de dos kits de antena con decodificador. El usuario, Daniel, aclaró que tenía una consulta, explicando su experiencia previa negativa con antenas sin decodificador que no funcionaron.\n\nEl agente confirmó que el kit ofrecido incluye el decodificador necesario para la señal digital, lo cual Daniel valoró como una alternativa al deficiente servicio de cable en su zona de Tocache. Daniel solicitó que se incluyera un tipo de cable moderno para la conexión, ya que los cables antiguos (amarillo/blanco) no son compatibles con su televisor.\n\nSe confirmaron los detalles del pedido: envío por agencia Shalom a Tocache, costo total de 199 soles con un adelanto de 20 soles. Daniel proporcionó su nombre y acordó enviar los detalles del cable específico por WhatsApp.",
       "titulo": "Llamada de confirmación",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
@@ -564,12 +564,203 @@
       "motivo_cancelacion": null,
       "terminacion": "Call ended by remote party",
       "costo_usd": 0.6103,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_9001m9nz51mpfkfvc671q9kgc6bv.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "Hola, le llamo para confirmar su pedido de los dos kits de antena con decodificador para Tocache, ¿correcto?"
+        },
+        {
+          "segundo": 14,
+          "rol": "cliente",
+          "texto": "Este, no sé, no sé. Tenía que hacerte más bien una consulta. Esta es de-- es un codificador ."
+        },
+        {
+          "segundo": 27,
+          "rol": "agente",
+          "texto": "Sí, es el kit de antena con decodificador. Le comento que este kit es mejor que la antena sola, ya que capta más señal digital y mejora la calidad de imagen y audio, permitiéndole ver canales de televisión sin mensualidad. ¿Desea que..."
+        },
+        {
+          "segundo": 32,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 32,
+          "rol": "cliente",
+          "texto": "El internet no me alcanza. Ya, te, te le digo, yo tengo-- ya había comprado anteriormente dos, esa antena sola, así, esa bolita. Ese ya había comprado. También ahí me ofrecieron que ese con-- tan solo con ese, pero yo entre medio dije que solo no creo que va a captar, tiene que haber instalado otro codificador, no sé, otros accesorios más para que pueda funcionar. O sea, después de que he comprado dos, he sacado mi cuenta que como no funciona, era puesto. ¿Me-Al derecho, no funciona. Directo al, al, al televisor y no-- buscando el sitio por todos lados, no, no capta. Entonces, ahí me sacé mi cuenta y dije: \"Entonces, esto funciona con un cod-codificador.\""
+        },
+        {
+          "segundo": 93,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente su situación y le agradezco que me lo comente. Precisamente por eso le ofrecemos este kit, que incluye el decodificador, el cual es necesario para procesar la señal digital y que pueda disfrutar de los canales con una excelente calidad de imagen. Como usted está en Tocache, este equipo..."
+        },
+        {
+          "segundo": 111,
+          "rol": "cliente",
+          "texto": "Sí, sí, yo soy tocaya, pero de tocaya, una o dos horas, una hora. Que es camino. Ahí donde yo vivo actualmente, yo tengo cable, pero lo resulta que cable hay veces se, se, se, se va la luz o tocas el, este, como trae por intermedio del cable, como tanto la lluvia, viento, hay veces derriba el poste y demoran dos, tres días y uno no sé qué, ninguna, no, no, no comunicación, nada.Como ya no haya cable abierto, digo, este, ante-- este, antena abierta, anteriormente teníamos como una antena aérea, se podía captar, pero dos, tres canales, ¿no? Más que todo del Estado. Eso ya no hay ahora, ya ni, ni con antena. ¿Por qué? Porque ya hay cable. Hay una empresa grande, ha puesto cable en toda la zona. Como te digo, es como es, si uno solo es, ah, da lo que quiere, lo que quiere corta y es una-- es pésimo servicio.Es por eso que me convenía eso, lo que usted está ofreciendo."
+        },
+        {
+          "segundo": 187,
+          "rol": "agente",
+          "texto": "Comprendo perfectamente, es una excelente alternativa para no depender de ese..."
+        },
+        {
+          "segundo": 190,
+          "rol": "cliente",
+          "texto": "Mmm."
+        },
+        {
+          "segundo": 190,
+          "rol": "cliente",
+          "texto": "Mmm. Ya. Este, yo-- ahí estaba viendo yo en su propaganda. Hay unos ca-cables amarillos, así, eh, blancos, no sé. Eso ya no, ya no utiliza los televisores, ya no viene para eso. Hay un cable que me, me estaban comentando, cable que es exclusión para eso. No sé si podrías incluir ese cable. No, ya no es, eh, cable amarillo, blanco, creo que eso ya no, no se utiliza ya. Va a ser por gusto. Parahacer mi pedido."
+        },
+        {
+          "segundo": 228,
+          "rol": "agente",
+          "texto": "Entiendo su duda. El kit que le enviamos incluye todo lo necesario para que lo pueda conectar a su televisor, ya sea mediante el..."
+        },
+        {
+          "segundo": 237,
+          "rol": "cliente",
+          "texto": "Vale."
+        },
+        {
+          "segundo": 238,
+          "rol": "agente",
+          "texto": "Exacto, el kit incluye lo necesario para que pueda conectarlo a su televisor. Como usted se encuentra en Tocache, el envío se realiza por agencia, y tenemos disponible la agencia Shalom en el jirón Fredy Aliaga número tres mil cuarenta y seis. El costo total es de ciento noventa y nueve soles y se lo enviamos con un adelanto de veinte soles. ¿Estaría bien?"
+        },
+        {
+          "segundo": 264,
+          "rol": "cliente",
+          "texto": "No, sí, sí, sí. Yo siempre compro, eh, no hay problema. Yo-- la que está Shalom en Fernando Belaunde."
+        },
+        {
+          "segundo": 273,
+          "rol": "agente",
+          "texto": "Entiendo,..."
+        },
+        {
+          "segundo": 273,
+          "rol": "cliente",
+          "texto": "Es que está--  un poquito, está ligado. Lo que yo respondo es en, en Belaunde."
+        },
+        {
+          "segundo": 282,
+          "rol": "agente",
+          "texto": "Comprendo, entonces lo enviamos a la..."
+        },
+        {
+          "segundo": 284,
+          "rol": "cliente",
+          "texto": "Yeah."
+        },
+        {
+          "segundo": 285,
+          "rol": "agente",
+          "texto": "Perfecto, en..."
+        },
+        {
+          "segundo": 286,
+          "rol": "cliente",
+          "texto": "Bien. Pero le voy a-- yo le voy a, a dar un adelanto de 20 soles y le voy a dar mis datos, todo, y luego le voy a enviar el nombre del cable que usted va a, este, incluir ahí. Ya no esos cables amarillos, que blanco, ya no, eso no, no va-- va a ser por gusto porque no voy a poder utilizar. ¿Sí?"
+        },
+        {
+          "segundo": 308,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente. Por favor, indíqueme su nombre para registrar el pedido y, sobre el cable que..."
+        },
+        {
+          "segundo": 311,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 311,
+          "rol": "cliente",
+          "texto": "Daniel."
+        },
+        {
+          "segundo": 316,
+          "rol": "agente",
+          "texto": "Muchas gracias, Daniel..."
+        },
+        {
+          "segundo": 317,
+          "rol": "cliente",
+          "texto": "Sí, sí, y-y-yo le voy a enviar el nombre. Ya, gracias. Ya."
+        },
+        {
+          "segundo": 323,
+          "rol": "agente",
+          "texto": "Está bien, Daniel. Le escribiré a su WhatsApp para..."
+        },
+        {
+          "segundo": 325,
+          "rol": "cliente",
+          "texto": "Listo."
+        },
+        {
+          "segundo": 326,
+          "rol": "agente",
+          "texto": "Le escribiré a su WhatsApp..."
+        },
+        {
+          "segundo": 328,
+          "rol": "cliente",
+          "texto": "Que tenga"
+        },
+        {
+          "segundo": 329,
+          "rol": "agente",
+          "texto": "Muchas gracias, Daniel. Que tenga..."
+        },
+        {
+          "segundo": 330,
+          "rol": "cliente",
+          "texto": "Bien, listo. Listo, listo, listo, ya."
+        },
+        {
+          "segundo": 336,
+          "rol": "agente",
+          "texto": "Muchas gracias, Daniel. Que tenga un excelente..."
+        },
+        {
+          "segundo": 336,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 342,
+          "rol": "sistema",
+          "texto": "[end_call: Llamada finalizada]"
+        },
+        {
+          "segundo": 339,
+          "rol": "cliente",
+          "texto": "Lea, reali-- igual, igual, ya."
+        },
+        {
+          "segundo": 343,
+          "rol": "agente",
+          "texto": "Muchas gracias,..."
+        }
+      ],
       "ciclo_dia": 2,
       "ciclo_x": 7,
       "courier": "Shalom",
-      "categoria": "SIN RESPUESTA"
+      "categoria": "PENDIENTE ADELANTO"
     },
     {
       "id": "conv_4001m9nz0xvvepqv8g43v95ppr6n",
