@@ -1,5 +1,5 @@
 {
-  "generado_lima": "2026-12-11 18:08:59 Lima (UTC-5)",
+  "generado_lima": "2026-12-11 19:20:16 Lima (UTC-5)",
   "estado_sistema": "En vivo — lote de confirmaciones reales (desde 25/11/2026 17:39 Lima)",
   "agente": {
     "id": "agent_0001m87br4eqf1nvrs7xcr875ys9",
@@ -22,44 +22,44 @@
   },
   "twilio": {
     "numero_salida": "+1 908 676 6906",
-    "saldo_usd": 8.37,
-    "saldo_nota": "En vivo desde Twilio · saldo al 11/12/2026 6:08 p. m. Lima",
+    "saldo_usd": 8.29,
+    "saldo_nota": "En vivo desde Twilio · saldo al 11/12/2026 7:20 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-11 18:08:55 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-11 19:20:12 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-11",
     "hoy": {
-      "total": 18,
-      "conectables": 18,
+      "total": 19,
+      "conectables": 19,
       "confirmadas": 1,
       "reprogramadas": 0,
       "canceladas": 1,
-      "no_contesta": 13,
+      "no_contesta": 14,
       "errores": 0,
-      "tasa_confirmacion_pct": 6,
+      "tasa_confirmacion_pct": 5,
       "monto_confirmado": 119.0
     },
     "semana": {
-      "total": 500,
-      "conectables": 467,
+      "total": 501,
+      "conectables": 468,
       "confirmadas": 30,
       "reprogramadas": 2,
       "canceladas": 6,
-      "no_contesta": 413,
+      "no_contesta": 414,
       "errores": 33,
       "tasa_confirmacion_pct": 6,
       "monto_confirmado": 5507.3
     },
     "total_historico": {
-      "total": 667,
-      "conectables": 621,
+      "total": 668,
+      "conectables": 622,
       "confirmadas": 42,
       "reprogramadas": 4,
       "canceladas": 11,
-      "no_contesta": 537,
+      "no_contesta": 538,
       "errores": 46,
       "tasa_confirmacion_pct": 7,
       "monto_confirmado": 7275.3
@@ -77,6 +77,66 @@
   },
   "cola": [],
   "llamadas": [
+    {
+      "id": "conv_7601m9kstq7pexsb5tgj80rhvh38",
+      "fecha_unix": 1797034734,
+      "fecha_iso": "2026-12-11",
+      "fecha_corta": "11/12/2026",
+      "hora_lima": "7:18:54 pm",
+      "fecha_hora_lima": "11/12/2026 7:18:54 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Richard",
+      "celular": "+51970261275",
+      "celular_digits": "51970261275",
+      "celular_mask": "+51 970 *** 275",
+      "celular_ult4": "1275",
+      "pedido_id": "39525",
+      "producto": "Rosa eterna (sin collar)",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Iquitos",
+      "agencia": "Olva Courier",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Olva Courier · Iquitos",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 14,
+      "duracion_texto": "14 s",
+      "resumen": "El agente realizó una llamada y se encontró con un buzón de voz automático. La herramienta de detección de buzón de voz confirmó que se trataba de un saludo automatizado.",
+      "titulo": "Detección de buzón de",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "voicemail_detection tool was called.",
+      "costo_usd": 0.034,
+      "audio_url": "audio/conv_7601m9kstq7pexsb5tgj80rhvh38.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 0,
+          "rol": "cliente",
+          "texto": "Te has comunicado con el buzón de voz de 51970261275. Por favor, deja tu mensaje después del tono."
+        },
+        {
+          "segundo": 13,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ]
+    },
     {
       "id": "conv_1501m9knjk4kfhh93jx54wexg65e",
       "fecha_unix": 1797030257,
