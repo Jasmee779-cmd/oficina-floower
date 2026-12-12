@@ -1,7 +1,22 @@
 {
-  "actualizado_lima": "2026-12-12 15:24:22 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-12 15:34:38 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
+    {
+      "pedido_id": "39574",
+      "nombre": "Tony",
+      "celular": "51974224562",
+      "producto": "Cortina LED Inteligente NovaLux 3x3 metros",
+      "total": "S/249",
+      "destino": "Jr. Pedro Bertonelli 131, La Victoria",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-12",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X1",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "39554",
       "nombre": "Walter Cano Ruiz",
@@ -349,6 +364,48 @@
   ],
   "seguimiento": [
     {
+      "pedido_id": "39575",
+      "nombre": "Faustino",
+      "celular": "51963379407",
+      "producto": "AeroFly™ - Dron avión acrobático de combate",
+      "total": "S/119.90",
+      "destino": "Shalom · Quillabamba",
+      "pendiente": "Consulta pendiente",
+      "fecha": "2026-12-12",
+      "courier": "Shalom",
+      "ciclo": "D1/X1",
+      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "39573",
+      "nombre": "Fidel",
+      "celular": "51958093235",
+      "producto": "Regalo Inolvidable Rosa eterna y collar A mi hija x2",
+      "total": "S/199",
+      "destino": "Shalom · Chala",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-12",
+      "courier": "Shalom",
+      "ciclo": "D1/X2",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "39571",
+      "nombre": "Juan",
+      "celular": "51994643836",
+      "producto": "Cortina LED Inteligente NovaLux 3x3 metros",
+      "total": "S/249",
+      "destino": "Shalom · Barranca",
+      "pendiente": "Consulta pendiente",
+      "fecha": "2026-12-12",
+      "courier": "Shalom",
+      "ciclo": "D1/X1",
+      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
+      "origen": "llamada"
+    },
+    {
       "pedido_id": "39525",
       "nombre": "Richard Flores",
       "celular": "51970261275",
@@ -373,7 +430,7 @@
       "courier": "Shalom",
       "nota": "Contestó y dijo «Sí» al producto/Tocache, pero cortó a los 24 s: no se habló del adelanto S/20. NO está confirmado; falta cerrar adelanto.",
       "origen": "llamada",
-      "ciclo": "D2/X5"
+      "ciclo": "D2/X7"
     },
     {
       "pedido_id": "39551",
