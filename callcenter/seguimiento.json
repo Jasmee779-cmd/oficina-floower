@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-12 10:00:42 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-12 15:23:10 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -359,7 +359,21 @@
       "fecha": "2026-12-12",
       "courier": "Olva",
       "nota": "Rechazó Shalom (cobra caro) y pidió Olva. Cuentas de Olva (adelanto S/20) enviadas por crm2 el 12/12; esperando comprobante. Sofía le llamó en Ronda 1 del Día 2 y cayó en buzón.",
-      "ciclo": "D2/X4"
+      "ciclo": "D2/X5"
+    },
+    {
+      "pedido_id": "39524",
+      "nombre": "Malpartida",
+      "celular": "51962550500",
+      "producto": "Antena Digital HD + Codificador TV Libre x2",
+      "total": "S/199",
+      "destino": "Shalom · Tocache",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-12",
+      "courier": "Shalom",
+      "ciclo": "D2/X5",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
     },
     {
       "pedido_id": "39551",
