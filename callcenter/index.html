@@ -624,6 +624,20 @@
       letter-spacing: 0.02em;
     }
     .ciclo-outcome { margin-top: 4px; }
+    tr.ciclo-pendiente { background: rgba(74, 155, 232, 0.14); }
+    tr.ciclo-pendiente:hover, tr.ciclo-pendiente.open, tr.ciclo-pendiente.open:hover { background: rgba(74, 155, 232, 0.22); }
+    tr.ciclo-pendiente td:first-child { box-shadow: inset 4px 0 0 #4a9be8; }
+    tr.ciclo-pendiente .ciclo-xn { color: #0a3a66; }
+    .pill-pend { background: rgba(74, 155, 232, 0.16); color: #9ad0ff; border: 1px solid rgba(74, 155, 232, 0.35); }
+    .pill-silencio { background: rgba(255, 255, 255, 0.08); color: #cbd5e1; border: 1px solid var(--line); }
+    .pill-buzon { background: rgba(167, 139, 250, 0.16); color: #d4c4ff; border: 1px solid rgba(167, 139, 250, 0.35); }
+    .courier-badge { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; font-size: 11px; font-weight: 800; letter-spacing: .02em; vertical-align: middle; }
+    .courier-shalom { background: rgba(74, 155, 232, 0.16); color: #9ad0ff; border: 1px solid rgba(74, 155, 232, 0.35); }
+    .courier-olva { background: rgba(249, 115, 22, 0.16); color: #fdba74; border: 1px solid rgba(249, 115, 22, 0.38); }
+    .courier-contra { background: rgba(52, 199, 140, 0.14); color: #8be5bd; border: 1px solid rgba(52, 199, 140, 0.34); }
+    .live-strip { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; margin: 0 0 14px; padding: 9px 14px; border-radius: 12px; border: 1px solid var(--line); background: rgba(255,255,255,0.04); font-size: 12.5px; color: var(--soft); }
+    .live-strip strong { color: var(--text, #fff); font-weight: 800; }
+    .live-strip.stale { border-color: rgba(234, 179, 8, 0.5); background: rgba(234, 179, 8, 0.08); }
     tr.ciclo-confirmado {
       background: rgba(245, 158, 11, 0.22);
     }
@@ -944,21 +958,22 @@
           <button id="logoutHeaderBtn" class="btn-ghost" type="button">Cerrar sesión</button>
           <div class="status-banner">
             <span class="pulse"></span>
-            <span id="statusBannerTxt">En prueba solo con James — no se llama a clientes</span>
+            <span id="statusBannerTxt">En vivo — llamadas reales de Sofía</span>
           </div>
         </div>
       </div>
       <div id="twilioAlert" class="saldo-alert" hidden></div>
+      <div id="liveStrip" class="live-strip solo-llamadas" hidden></div>
 
       <!-- TAB: PANEL -->
       <section id="tab-panel" class="solo-llamadas">
         <div class="card" style="padding:12px 16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px">
           <div>
             <strong>Resumen de métricas</strong>
-            <span class="card-sub" id="kpiScopeDesc" style="margin-left:8px">Pruebas registradas</span>
+            <span class="card-sub" id="kpiScopeDesc" style="margin-left:8px">Llamadas reales</span>
           </div>
           <div class="seg" id="kpiRangeSeg">
-            <button data-range="hoy" class="active">Hoy (25/11)</button>
+            <button data-range="hoy" class="active">Hoy</button>
             <button data-range="semana">Últimos 7 días</button>
             <button data-range="total_historico">Todo</button>
           </div>
@@ -1001,16 +1016,17 @@
             <input id="qInput" class="search-box" type="search" placeholder="Buscar por nombre, celular, pedido o producto..." />
             <select id="dateFilter" class="select-box">
               <option value="all">Todas las fechas</option>
-              <option value="2026-11-25">Hoy · 25/11/2026</option>
-              <option value="2026-11-24">Ayer · 24/11/2026</option>
             </select>
             <select id="resFilter" class="select-box">
               <option value="ALL">Todos los resultados</option>
               <option value="CONFIRMADO">CONFIRMADO</option>
-              <option value="REPROGRAMADO">REPROGRAMADO</option>
+              <option value="PENDIENTE ADELANTO">PENDIENTE ADELANTO</option>
               <option value="CONSULTA PENDIENTE">CONSULTA PENDIENTE</option>
+              <option value="REPROGRAMADO">REPROGRAMADO</option>
               <option value="CANCELADO">CANCELADO</option>
-              <option value="NO CONTESTA">NO CONTESTA</option>
+              <option value="PEDIDO FALSO">PEDIDO FALSO</option>
+              <option value="BUZÓN DE VOZ">BUZÓN DE VOZ</option>
+              <option value="SIN RESPUESTA">SIN RESPUESTA (silencio)</option>
               <option value="RECORDATORIO">RECORDATORIO</option>
               <option value="PRUEBA">Solo PRUEBA</option>
               <option value="ERROR">ERROR técnico</option>
@@ -1049,7 +1065,7 @@
           <div class="card-head">
             <div>
               <h2 class="card-title">Clientes confirmados</h2>
-              <div class="card-sub" id="confirmadosSub">Contraentrega confirmada, o envío con adelanto ya pagado · solo los que están confirmados en la base de datos</div>
+              <div class="card-sub" id="confirmadosSub">Contraentrega confirmada por Sofía, o envío con adelanto ya validado</div>
             </div>
             <div class="seg" id="confTipoSeg">
               <button type="button" data-tipo="all" class="active">Todos</button>
@@ -1115,25 +1131,24 @@
           <div class="card-head">
             <div>
               <h2 class="card-title">Cola por llamar</h2>
-              <div class="card-sub">Pedidos nuevos pendientes de confirmación telefónica</div>
+              <div class="card-sub" id="colaSub">Clientes sin contacto que siguen en el ciclo de llamadas de Sofía</div>
             </div>
-            <span class="pill pill-nc">0 pedidos reales en cola</span>
+            <span class="pill pill-nc" id="colaPill">0 pendientes</span>
           </div>
-          <p class="card-sub" style="margin-top:0;line-height:1.5">
-            El sistema está en fase de pruebas contigo y no marca a clientes reales. Cuando apruebes activarlo, aquí aparecerán los pedidos por confirmar con su horario permitido (propuesto: 9:00 a.m.–8:00 p.m. Lima) y reintentos.
-          </p>
           <div class="table-wrap" style="margin-top:12px">
             <table>
               <thead>
                 <tr>
-                  <th>Tipo</th>
                   <th>Pedido</th>
                   <th>Cliente</th>
                   <th>Celular</th>
                   <th>Producto</th>
                   <th class="td-num">Monto</th>
-                  <th>Fecha entrega</th>
-                  <th>Estado</th>
+                  <th>Envío</th>
+                  <th>Último intento</th>
+                  <th>Próxima llamada</th>
+                  <th>Último resultado</th>
+                  <th>Última llamada (Lima)</th>
                 </tr>
               </thead>
               <tbody id="colaTbody"></tbody>
@@ -1163,7 +1178,7 @@
               <div class="step-num">2</div>
               <div>
                 <h4>HERMES lanza la llamada saliente</h4>
-                <p>Marca desde +19086766906 (Twilio) usando el agente FLOOWER Confirmaciones Voz (ElevenLabs).</p>
+                <p>Marca desde +51928416727 (Twilio) usando a Sofía, el agente FLOOWER Confirmaciones Voz (ElevenLabs).</p>
               </div>
             </li>
             <li class="step-item">
@@ -1194,7 +1209,7 @@
           <div class="card">
             <h3 class="card-title" style="margin-bottom:12px">Ya decidido</h3>
             <div class="kv-list">
-              <div class="kv-item"><span>Número de salida Twilio</span><strong>+19086766906</strong></div>
+              <div class="kv-item"><span>Número de salida (Twilio)</span><strong>+51928416727</strong></div>
               <div class="kv-item"><span>Agente de voz</span><strong>FLOOWER Confirmaciones Voz</strong></div>
               <div class="kv-item"><span>Variables del pedido</span><strong>nombre, producto, monto, direccion, fecha_entrega</strong></div>
               <div class="kv-item"><span>Colgado automático</span><strong>Cuelga tras confirmar / reprogramar / cancelar</strong></div>
@@ -1221,17 +1236,8 @@
             <div class="kv-list" id="agentProps"></div>
           </div>
           <div class="card">
-            <h2 class="card-title" style="margin-bottom:12px">Por mejorar (hallazgos de pruebas)</h2>
-            <div class="kv-list">
-              <div class="kv-item">
-                <span>1. Colgado prematuro</span>
-                <strong>Escuchar consulta antes de usar end_call</strong>
-              </div>
-              <div class="kv-item">
-                <span>2. Filtro del celular</span>
-                <strong>Detectar «Revisaré si está disponible» sin cortar flujo</strong>
-              </div>
-            </div>
+            <h2 class="card-title" style="margin-bottom:12px">Configuración vigente de Sofía</h2>
+            <div class="kv-list" id="agentConfig"></div>
             <h3 class="card-title" style="margin:16px 0 8px;font-size:14px">Saludo inicial configurado</h3>
             <div class="script-box" id="agentGreeting">—</div>
           </div>
@@ -1587,7 +1593,11 @@
         const label = recLabels[key] || ("RECORDATORIO · " + (res || "—"));
         return `<span class="pill pill-rec">${esc(label)}</span>`;
       }
+      if (call && call.categoria) res = call.categoria;
       const map = {
+        "PENDIENTE ADELANTO": ["pill-pend", "PENDIENTE ADELANTO"],
+        "BUZÓN DE VOZ": ["pill-buzon", "BUZÓN DE VOZ"],
+        "SIN RESPUESTA": ["pill-silencio", "SIN RESPUESTA"],
         CONFIRMADO: ["pill-ok", "CONFIRMADO"],
         ADELANTO: ["pill-ok", "ADELANTO"],
         REPROGRAMADO: ["pill-reprog", "REPROGRAMADO"],
@@ -1599,6 +1609,18 @@
       };
       const [cls, label] = map[res] || ["pill-info", res];
       return `<span class="pill ${cls}">${esc(label)}</span>`;
+    }
+
+    function courierBadgeHtml(courier) {
+      const k = String(courier || "").toLowerCase();
+      if (k.includes("olva")) return '<span class="courier-badge courier-olva">Olva</span>';
+      if (k.includes("shalom")) return '<span class="courier-badge courier-shalom">Shalom</span>';
+      if (k.includes("contra")) return '<span class="courier-badge courier-contra">Contraentrega</span>';
+      return "";
+    }
+
+    function courierBadge(c) {
+      return courierBadgeHtml(c?.courier);
     }
 
     function notaCell(c) {
@@ -1670,6 +1692,24 @@
       return perfilActual && perfilActual.id === "cobranza";
     }
 
+    // Sincronización en pantalla: cada 60 s revisa si hay una publicación nueva y recarga los datos; refresca el "hace X min".
+    setInterval(async () => {
+      try {
+        if (document.hidden || esCobranza() || !DATA) return;
+        const appView = document.getElementById("appView");
+        if (!appView || appView.hidden) return;
+        const resp = await fetch("seguimiento.json?_=" + Date.now());
+        if (resp.ok) {
+          const j = await resp.json();
+          if (j && j.actualizado_lima && j.actualizado_lima !== ESTADO_STAMP) {
+            await loadCalls();
+            return;
+          }
+        }
+        renderLiveStrip();
+      } catch (err) {}
+    }, 60000);
+
     async function enterApp() {
       expandedGroups = new Set();
       applyPerfilChrome();
@@ -1695,8 +1735,12 @@
       } catch (err) {
         ESTADO = { confirmados: [], seguimiento: [] };
       }
+      computeCiclo(DATA.llamadas || []);
+      ESTADO_STAMP = ESTADO?.actualizado_lima || "";
       document.getElementById("syncStamp").textContent = "Actualizado: " + (DATA.generado_lima || "—");
-      document.getElementById("statusBannerTxt").textContent = DATA.estado_sistema || "En prueba";
+      document.getElementById("statusBannerTxt").textContent = DATA.estado_sistema || "En vivo";
+      fillDateFilter();
+      renderLiveStrip();
       document.getElementById("navCount").textContent = String((DATA.llamadas || []).length);
       document.getElementById("colaCount").textContent = String((DATA.cola || []).length);
       renderKpis();
@@ -1708,15 +1752,60 @@
       renderAgent();
     }
 
+    let ESTADO_STAMP = "";
+
+    function fillDateFilter() {
+      const sel = document.getElementById("dateFilter");
+      if (!sel || !DATA) return;
+      const prev = sel.value || "all";
+      const counts = new Map();
+      for (const c of DATA.llamadas || []) {
+        const iso = callIsoDate(c);
+        if (iso) counts.set(iso, (counts.get(iso) || 0) + 1);
+      }
+      const ref = String(DATA?.kpis?.fecha_referencia_lima || "");
+      const dates = [...counts.keys()].sort().reverse();
+      sel.innerHTML =
+        '<option value="all">Todas las fechas · ' + (DATA.llamadas || []).length + "</option>" +
+        dates
+          .map((iso) => {
+            const [y, m, d] = iso.split("-");
+            const tag = iso === ref ? "Hoy · " : "";
+            return '<option value="' + esc(iso) + '">' + esc(tag + d + "/" + m + "/" + y + " · " + counts.get(iso)) + "</option>";
+          })
+          .join("");
+      sel.value = [...sel.options].some((o) => o.value === prev) ? prev : "all";
+    }
+
+    function renderLiveStrip() {
+      const box = document.getElementById("liveStrip");
+      if (!box || !DATA || esCobranza()) return;
+      const ul = DATA.ultima_llamada;
+      const ur = DATA.ultima_ronda;
+      const gen = Number(DATA.generado_unix || 0);
+      const mins = gen ? Math.max(0, Math.round((Date.now() / 1000 - gen) / 60)) : null;
+      const hace = mins == null ? "" : mins < 1 ? " (hace menos de 1 min)" : mins < 90 ? " (hace " + mins + " min)" : " (hace " + Math.round(mins / 60) + " h)";
+      const parts = [];
+      parts.push("Última llamada: <strong>" + esc(ul ? ul.texto : "—") + "</strong>");
+      parts.push("Última ronda: <strong>" + esc(ur ? ur.texto : "—") + "</strong>");
+      parts.push("Última sincronización: <strong>" + esc(DATA.generado_lima || "—") + "</strong>" + esc(hace));
+      box.innerHTML = parts.map((x) => "<span>" + x + "</span>").join("");
+      box.classList.toggle("stale", mins != null && mins > 60);
+      box.hidden = false;
+    }
+
     function renderKpis() {
       if (!DATA) return;
       const k = (DATA.kpis && DATA.kpis[currentRange]) || {};
+      const refIso = String(DATA?.kpis?.fecha_referencia_lima || "");
+      const refCorta = /^\d{4}-\d{2}-\d{2}$/.test(refIso) ? refIso.split("-").reverse().join("/") : "";
       const desc =
         currentRange === "hoy"
-          ? "Hoy 25/11/2026 (hora Lima) · solo pruebas"
+          ? "Hoy " + (refCorta || "") + " (hora Lima)"
           : currentRange === "semana"
-          ? "Últimos 7 días · solo pruebas"
-          : "Todo el histórico almacenado · solo pruebas";
+          ? "Últimos 7 días"
+          : "Todo el histórico almacenado";
+      document.querySelectorAll('#kpiRangeSeg button[data-range="hoy"]').forEach((b) => { b.textContent = refCorta ? "Hoy (" + refCorta.slice(0, 5) + ")" : "Hoy"; });
       document.getElementById("kpiScopeDesc").textContent = desc;
 
       const tw = DATA.twilio || {};
@@ -1729,7 +1818,7 @@
         { label: "Confirmadas", val: k.confirmadas ?? 0, sub: `${k.reprogramadas ?? 0} reprogramadas · ${k.canceladas ?? 0} canceladas`, cls: "green" },
         { label: "Tasa confirmación", val: `${k.tasa_confirmacion_pct ?? 0}%`, sub: `Sobre ${k.conectables ?? 0} llamadas conectables`, cls: "blue" },
         { label: "No contesta", val: k.no_contesta ?? 0, sub: `${k.errores ?? 0} errores técnicos de arranque`, cls: "amber" },
-        { label: "Monto confirmado (prueba)", val: `S/${k.monto_confirmado ?? 0}`, sub: "No corresponde a pedidos reales", cls: "pink" },
+        { label: "Monto confirmado", val: `S/${k.monto_confirmado ?? 0}`, sub: "Suma de las llamadas confirmadas", cls: "pink" },
         { label: "Saldo Twilio", val: `US$${Number(tw.saldo_usd ?? 0).toFixed(2)}`, sub: saldoSub, cls: alerta ? "red" : "", alert: alerta },
       ];
       document.getElementById("kpiGrid").innerHTML = cards
@@ -1903,25 +1992,42 @@
       });
     }
 
-    /* Ciclo de confirmación (James, 26/11/2026; 25/11 cuenta como Día 1):
-       Día 1 = 25/11/2026.
-       Día 2 = 26/11 (ronda 1, noche) + 27/11 (rondas 2 y 3).
-       Día 3 = solo WhatsApp; hasta que aplique se muestra "Por iniciar".
+    /* Ciclo de confirmación (dinámico, por cliente):
+       D = nº de día distinto en que se le llamó (D1 primer día, D2 segundo, D3 solo mensaje).
+       X = nº acumulado de llamadas a ese cliente (incluye intentos fallidos), p. ej. D2/X4.
        Se cuentan llamadas reales: no prueba, no recordatorio de adelanto. */
-    const CICLO_DAY_BY_ISO = {
-      "2026-11-25": 1,
-      "2026-11-26": 2,
-      "2026-11-27": 2,
-    };
     const CICLO_TOTAL_DAYS = 3;
     const CICLO_RESOLVED = new Set([
       "CANCELADO",
       "CONFIRMADO",
       "ADELANTO",
       "REPROGRAMADO",
-      "CONSULTA PENDIENTE",
       "PEDIDO FALSO",
     ]);
+
+    function computeCiclo(list) {
+      const by = new Map();
+      for (const c of list) {
+        c.ciclo_dia = null;
+        c.ciclo_x = null;
+        if (!c || c.es_prueba || isRecordatorioCall(c)) continue;
+        if (String(c.pedido_id || "").toUpperCase() === "PRUEBA") continue;
+        const k = phoneKey(c);
+        if (!k) continue;
+        if (!by.has(k)) by.set(k, []);
+        by.get(k).push(c);
+      }
+      for (const arr of by.values()) {
+        arr.sort((a, b) => (Number(a.fecha_unix) || 0) - (Number(b.fecha_unix) || 0));
+        const dias = [];
+        arr.forEach((c, i) => {
+          const iso = callIsoDate(c);
+          if (!dias.includes(iso)) dias.push(iso);
+          c.ciclo_dia = dias.indexOf(iso) + 1;
+          c.ciclo_x = i + 1;
+        });
+      }
+    }
 
     function callIsoDate(c) {
       const iso = String(c?.fecha_iso || "").trim();
@@ -1933,8 +2039,7 @@
     }
 
     function cicloDayOf(c) {
-      const iso = callIsoDate(c);
-      return iso ? (CICLO_DAY_BY_ISO[iso] || null) : null;
+      return c && c.ciclo_dia ? c.ciclo_dia : null;
     }
 
     function isCycleCall(c) {
@@ -1946,6 +2051,7 @@
     function isCicloResolvedResult(res) {
       const u = String(res || "").toUpperCase().trim();
       if (CICLO_RESOLVED.has(u)) return true;
+      if (u.includes("PENDIENTE")) return false;
       return u.includes("CONFIRMADO") || u.includes("ADELANTO");
     }
 
@@ -1956,24 +2062,31 @@
         return phoneKey(c) === phone;
       });
       const calls = all.length ? all : (fallbackCalls || []).filter(isCycleCall);
-      const counts = { 1: 0, 2: 0, 3: 0 };
+      const counts = {};
+      let maxDay = CICLO_TOTAL_DAYS;
       let resolvedDay = null;
       let resolvedRes = "";
+      let resolvedCat = "";
+      let resolvedX = 0;
       const chrono = calls.slice().sort((a, b) => (Number(a.fecha_unix) || 0) - (Number(b.fecha_unix) || 0));
       for (const c of chrono) {
         const d = cicloDayOf(c);
         if (!d) continue;
-        counts[d] += 1;
+        counts[d] = c.ciclo_x || (counts[d] || 0) + 1;
+        if (d > maxDay) maxDay = d;
         if (isCicloResolvedResult(c.resultado)) {
           resolvedDay = d;
           resolvedRes = String(c.resultado || "").toUpperCase().trim();
+          resolvedCat = String(c.categoria || "").toUpperCase().trim();
+          resolvedX = c.ciclo_x || counts[d];
         }
       }
+      if (resolvedDay) counts[resolvedDay] = resolvedX;
       if (!resolvedDay && phone && typeof confirmadosExtra === "function") {
         const extra = confirmadosExtra();
         const inExtra = extra.phones.has(phone) || chrono.some((c) => extra.ids.has(c.id));
         if (inExtra) {
-          for (let d = CICLO_TOTAL_DAYS; d >= 1; d--) {
+          for (let d = maxDay; d >= 1; d--) {
             if (counts[d]) {
               resolvedDay = d;
               resolvedRes = String(chrono[chrono.length - 1]?.resultado || "").toUpperCase().trim();
@@ -1982,11 +2095,11 @@
           }
         }
       }
-      return { counts, resolvedDay, resolvedRes, hasCycle: calls.length > 0 };
+      return { counts, maxDay, resolvedDay, resolvedRes, resolvedCat, hasCycle: calls.length > 0 };
     }
 
     function cicloInfoForCall(c) {
-      if (!c || c.es_prueba) return { hasCycle: false, counts: { 1: 0, 2: 0, 3: 0 }, resolvedDay: null, resolvedRes: "" };
+      if (!c || c.es_prueba) return { hasCycle: false, counts: {}, resolvedDay: null, resolvedRes: "" };
       return cicloInfoForPhone(phoneKey(c), [c]);
     }
 
@@ -1994,7 +2107,7 @@
       const sample = g.resultCall || g.latest;
       const attempts = g.attempts || [];
       if (sample?.es_prueba && !attempts.some((a) => !a.es_prueba)) {
-        return { hasCycle: false, counts: { 1: 0, 2: 0, 3: 0 }, resolvedDay: null, resolvedRes: "" };
+        return { hasCycle: false, counts: {}, resolvedDay: null, resolvedRes: "" };
       }
       const phone = (g.key && !String(g.key).startsWith("id:")) ? g.key : phoneKey(sample);
       return cicloInfoForPhone(phone, attempts);
@@ -2004,6 +2117,7 @@
       if (!info || !info.hasCycle || !info.resolvedDay) return "";
       const r = info.resolvedRes || "";
       if (r === "CANCELADO" || r === "PEDIDO FALSO") return " ciclo-cancelado";
+      if (info.resolvedCat === "PENDIENTE ADELANTO") return " ciclo-pendiente";
       return " ciclo-confirmado";
     }
 
@@ -2013,7 +2127,7 @@
           ? resultPill(resultCallForPill.resultado, resultCallForPill) + pruebaMark(resultCallForPill.es_prueba)
           : "";
       }
-      const days = info.resolvedDay ? [info.resolvedDay] : [1, 2, 3];
+      const days = info.resolvedDay ? [info.resolvedDay] : Array.from({ length: Math.max(CICLO_TOTAL_DAYS, info.maxDay || 0) }, (_, i) => i + 1);
       const lines = days.map((d) => {
         const n = info.counts[d] || 0;
         if (n > 0) {
@@ -2111,7 +2225,7 @@
       return `
         <tr class="click-row${cicloRowClass(ciclo)}" data-id="${esc(c.id)}">
           <td style="white-space:nowrap">${esc(c.fecha_hora_lima)}</td>
-          <td><strong>${esc(c.cliente)}</strong><span class="subtxt">${esc(c.pedido_id !== "—" ? "Pedido " + c.pedido_id : c.titulo)}</span></td>
+          <td><strong>${esc(c.cliente)}</strong><span class="subtxt">${esc(c.pedido_id !== "—" ? "Pedido " + c.pedido_id : c.titulo)}</span>${courierBadge(c)}</td>
           <td>${phoneWithCopy(c)}<span class="subtxt">${esc(c.canal)}</span></td>
           <td>${esc(c.producto)}</td>
           <td class="td-num">${montoCell(c)}</td>
@@ -2131,7 +2245,7 @@
       let html = `
         <tr class="group-row${open ? " open" : ""}${cicloRowClass(ciclo)}" data-group="${esc(g.key)}" aria-expanded="${open ? "true" : "false"}">
           ${groupFechaCell(c.fecha_hora_lima)}
-          <td><strong>${esc(c.cliente)}</strong>${intentosBadge(g.attempts.length)}<span class="subtxt">${esc(c.pedido_id !== "—" ? "Pedido " + c.pedido_id : c.titulo)}</span></td>
+          <td><strong>${esc(c.cliente)}</strong>${intentosBadge(g.attempts.length)}<span class="subtxt">${esc(c.pedido_id !== "—" ? "Pedido " + c.pedido_id : c.titulo)}</span>${courierBadge(c)}</td>
           <td>${phoneWithCopy(c)}<span class="subtxt">${esc(c.canal)}</span></td>
           <td>${esc(c.producto)}</td>
           <td class="td-num">${montoCell(c)}</td>
@@ -2146,7 +2260,7 @@
           html += `
         <tr class="click-row sub-row" data-id="${esc(a.id)}">
           ${intentoFechaCell(a.fecha_hora_lima, i + 1)}
-          <td><strong>${esc(a.cliente)}</strong><span class="subtxt">${esc(a.pedido_id !== "—" ? "Pedido " + a.pedido_id : a.titulo)}</span></td>
+          <td><strong>${esc(a.cliente)}</strong><span class="subtxt">${esc(a.pedido_id !== "—" ? "Pedido " + a.pedido_id : a.titulo)}</span>${courierBadge(a)}</td>
           <td>${phoneWithCopy(a)}<span class="subtxt">${esc(a.canal)}</span></td>
           <td>${esc(a.producto)}</td>
           <td class="td-num">${montoCell(a)}</td>
@@ -2206,7 +2320,7 @@
         if (rf === "PRUEBA" && !c.es_prueba) return false;
         if (rf === "RECORDATORIO") {
           if (!isRecordatorioCall(c) && !RECORDATORIO_RESULTS.has(String(c.resultado || "").toUpperCase().trim())) return false;
-        } else if (rf !== "ALL" && rf !== "PRUEBA" && c.resultado !== rf) return false;
+        } else if (rf !== "ALL" && rf !== "PRUEBA" && (c.categoria || c.resultado) !== rf) return false;
         if (q) {
           const hay = [c.cliente, c.celular, c.celular_digits, c.celular_mask, c.celular_ult4, c.pedido_id, c.producto, c.id, c.resumen, c.nota, c.fecha_adelanto_prometida]
             .join(" ")
@@ -2495,8 +2609,8 @@
           <td>${esc(formatPedidoId(r.pedido_id))}</td>
           <td>${esc(r.producto || "—")}</td>
           <td class="td-num">${esc(r.total || "—")}</td>
-          <td>${esc(r.destino || "—")}</td>
-          <td>${confirmadoBadge(r.tipo)}</td>
+          <td>${esc(r.destino || "—")}${courierBadgeHtml(r.courier)}</td>
+          <td>${confirmadoBadge(r.tipo)}${r.ciclo ? '<span class="subtxt">' + esc(r.ciclo) + "</span>" : ""}</td>
           <td>${esc(entrega)}</td>
           <td class="td-nota">${esc(r.nota || "—")}</td>
         </tr>`;
@@ -2535,8 +2649,8 @@
           <td>${esc(formatPedidoId(r.pedido_id))}</td>
           <td>${esc(r.producto || "—")}</td>
           <td class="td-num">${esc(r.total || "—")}</td>
-          <td>${esc(r.destino || "—")}</td>
-          <td>${pendientePill(r.pendiente)}</td>
+          <td>${esc(r.destino || "—")}${courierBadgeHtml(r.courier)}</td>
+          <td>${pendientePill(r.pendiente)}${r.ciclo ? '<span class="subtxt">' + esc(r.ciclo) + "</span>" : ""}</td>
           <td class="td-nota">${esc(r.nota || "—")}</td>
         </tr>`;
         })
@@ -2546,32 +2660,33 @@
     function renderCola() {
       const cola = DATA?.cola || [];
       const tbody = document.getElementById("colaTbody");
+      const pill = document.getElementById("colaPill");
+      if (pill) pill.textContent = cola.length + (cola.length === 1 ? " pendiente" : " pendientes");
+      const sub = document.getElementById("colaSub");
+      if (sub) {
+        const prox = [...new Set(cola.map((q) => q.proximo).filter(Boolean))];
+        sub.textContent = cola.length
+          ? "Sin contacto en su último intento · " + (prox.length === 1 ? "próxima: " + prox[0] : "varias rondas pendientes")
+          : "No hay clientes pendientes por llamar";
+      }
       if (!cola.length) {
-        tbody.innerHTML = `
-          <tr style="opacity:0.78">
-            <td><span class="pill pill-nc">EJEMPLO</span></td>
-            <td>#00000</td>
-            <td>Cliente de ejemplo</td>
-            <td>900 *** 000</td>
-            <td>Producto de ejemplo</td>
-            <td class="td-num">S/0</td>
-            <td>—</td>
-            <td>Pendiente de confirmar (diseño)</td>
-          </tr>`;
+        tbody.innerHTML = '<tr><td colspan="10" style="text-align:center;color:var(--soft);padding:24px">No hay clientes pendientes por llamar.</td></tr>';
         return;
       }
       tbody.innerHTML = cola
         .map(
           (q) => `
-        <tr>
-          <td><span class="pill pill-info">COLA</span></td>
-          <td>${esc(q.pedido_id || "—")}</td>
-          <td>${esc(q.cliente || "—")}</td>
-          <td>${esc(compactPhone(q.celular || q.celular_mask) || "—")}</td>
+        <tr${q._conv ? ` class="click-row" data-id="${esc(q._conv)}"` : ""}>
+          <td>${esc(formatPedidoId(q.pedido_id))}</td>
+          <td><strong>${esc(q.cliente || "—")}</strong></td>
+          <td>${phoneWithCopy(q)}</td>
           <td>${esc(q.producto || "—")}</td>
           <td class="td-num">${esc(q.monto_texto || "—")}</td>
-          <td>${esc(q.fecha_entrega || "—")}</td>
-          <td>${esc(q.estado || "Pendiente")}</td>
+          <td>${courierBadgeHtml(q.courier) || "—"}</td>
+          <td><span class="ciclo-chip">${esc(q.ciclo || "—")}</span></td>
+          <td>${esc(q.proximo || "—")}</td>
+          <td>${resultPill(q.ultimo_resultado, { categoria: q.ultimo_resultado })}</td>
+          <td style="white-space:nowrap">${esc(q.ultima_llamada || "—")}</td>
         </tr>`
         )
         .join("");
@@ -2582,7 +2697,7 @@
       const props = [
         ["Nombre", a.nombre || "FLOOWER Confirmaciones Voz"],
         ["ID del agente", a.id || "agent_0001m87br4eqf1nvrs7xcr875ys9"],
-        ["Número Twilio", compactPhone(a.numero_salida || "+1 908 676 6906")],
+        ["Número de salida", compactPhone(a.numero_salida || "+51 928 416 727")],
         ["Idioma", a.idioma || "Español (Perú)"],
         ["Modelo de voz", a.modelo_voz || "Eleven Flash v2.5"],
         ["Variables", (a.variables || []).join(", ")],
@@ -2592,6 +2707,17 @@
         .map(([k, v]) => `<div class="kv-item"><span>${esc(k)}</span><strong>${esc(v)}</strong></div>`)
         .join("");
       document.getElementById("agentGreeting").textContent = a.saludo_inicial || "—";
+      const cfgBox = document.getElementById("agentConfig");
+      if (cfgBox) {
+        const cfgRows = [
+          ["Saludo", "«¿Aló?» y, si hay silencio, «¿Hola?»"],
+          ["Espera entre turnos (turn_timeout)", String(a.turn_timeout_s ?? 4.5).replace(".", ",") + " s"],
+          ["Velocidad de la voz", a.velocidad_voz || "1.08×"],
+          ["Buzón de voz", "Detecta la grabación de la operadora y cuelga al instante"],
+          ["Silencio", "Cuelga hacia los 10 s si nadie habla"],
+        ];
+        cfgBox.innerHTML = cfgRows.map(([k, v]) => '<div class="kv-item"><span>' + esc(k) + "</span><strong>" + esc(v) + "</strong></div>").join("");
+      }
     }
 
     function openDetail(id) {
@@ -2678,7 +2804,7 @@
       const titles = {
         panel: ["Panel general", "KPIs del día y últimos 7 días · hora Lima (UTC-5)"],
         llamadas: ["Historial de llamadas", "Buscador por nombre, celular o pedido · grabaciones y transcripciones"],
-        confirmados: ["Confirmados", "Contraentrega confirmada, o envío con adelanto ya pagado · solo lo confirmado en la base de datos"],
+        confirmados: ["Confirmados", "Contraentrega confirmada por Sofía, o envío con adelanto ya validado"],
         seguimiento: ["Seguimiento", "Dijeron que sí pero aún no dan el adelanto, o no contestaron y ya se les envió WhatsApp"],
         cola: ["Cola por llamar", "Pedidos pendientes de confirmación"],
         flujo: ["Cómo funciona", "Ejecución paso a paso, decisiones tomadas y propuestas"],
@@ -3230,7 +3356,7 @@
       const props = [
         ["Nombre", a.nombre || "Cobranza Provincia – Floower"],
         ["ID del agente", a.id || AGENTE_COBRANZA_ID],
-        ["Número Twilio", compactPhone(a.numero_salida || "+1 908 676 6906")],
+        ["Número de salida", compactPhone(a.numero_salida || "+51 928 416 727")],
         ["ID del número", a.phone_number_id || "phnum_8201m87hjz9besxvh42hb2gt27vm"],
         ["Número compartido", a.numero_compartido_con || "Mismo número que Sofía. Este perfil no mezcla esas llamadas."],
         ["Idioma", a.idioma || "Español (Perú)"],
