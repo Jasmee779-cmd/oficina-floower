@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-13 18:27:26 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-13 18:29:10 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -483,6 +483,20 @@
       "origen": "llamada"
     },
     {
+      "pedido_id": "45582",
+      "nombre": "Olinda",
+      "celular": "51995362840",
+      "producto": "un Regalo Inolvidable: rosa eterna con collar «A mi hija»",
+      "total": "S/149",
+      "destino": "Shalom · Ica",
+      "pendiente": "Consulta pendiente",
+      "fecha": "2026-12-13",
+      "courier": "Shalom",
+      "ciclo": "D1/X2",
+      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
+      "origen": "llamada"
+    },
+    {
       "pedido_id": "45577",
       "nombre": "Guillermo",
       "celular": "51931034893",
@@ -508,6 +522,20 @@
       "courier": "",
       "ciclo": "D1/X1",
       "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "45547",
+      "nombre": "Patrick",
+      "celular": "51906805458",
+      "producto": "dos brazaletes de cuero Nudo Infinito «A mi hijo» con grabado del nombre en un brazalete",
+      "total": "S/168",
+      "destino": "Shalom · Huánuco",
+      "pendiente": "Reprogramado",
+      "fecha": "2026-12-13",
+      "courier": "Shalom",
+      "ciclo": "D1/X3",
+      "nota": "Pidió otra fecha: mañana. Promete pagar: mañana.",
       "origen": "llamada"
     },
     {
@@ -550,6 +578,20 @@
       "courier": "Shalom",
       "ciclo": "D1/X3",
       "nota": "Aceptó el adelanto por llamada; falta validar el comprobante. Promete pagar: en unos 20 minutos.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "45522",
+      "nombre": "Claudio",
+      "celular": "51953266727",
+      "producto": "el anillo de los Cinco Emperadores (riqueza y prosperidad) y la pulsera Feng Shui Premium",
+      "total": "S/123",
+      "destino": "Shalom · Piura",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-13",
+      "courier": "Shalom",
+      "ciclo": "D1/X3",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante. Promete pagar: mañana.",
       "origen": "llamada"
     },
     {
