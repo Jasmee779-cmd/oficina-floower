@@ -1,6 +1,6 @@
 {
-  "generado_lima": "2026-12-13 16:10:55 Lima (UTC-5)",
-  "generado_unix": 1797196255,
+  "generado_lima": "2026-12-13 16:35:06 Lima (UTC-5)",
+  "generado_unix": 1797197706,
   "ultima_llamada": {
     "id": "conv_2901m9rknf9we0vbmrwqnrvcqrpp",
     "cliente": "Edgar",
@@ -18,8 +18,8 @@
   "conteos": {
     "llamadas": 881,
     "confirmados": 31,
-    "seguimiento": 28,
-    "cola": 91
+    "seguimiento": 29,
+    "cola": 90
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
   "agente": {
@@ -45,10 +45,10 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 9.79,
-    "saldo_nota": "En vivo desde Twilio · saldo al 13/12/2026 4:10 p. m. Lima",
+    "saldo_usd": 8.76,
+    "saldo_nota": "En vivo desde Twilio · saldo al 13/12/2026 4:35 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-13 16:10:51 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-13 16:35:02 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
@@ -60,7 +60,7 @@
       "confirmadas": 11,
       "reprogramadas": 5,
       "canceladas": 5,
-      "no_contesta": 123,
+      "no_contesta": 122,
       "errores": 2,
       "tasa_confirmacion_pct": 7,
       "monto_confirmado": 1467.0
@@ -71,7 +71,7 @@
       "confirmadas": 41,
       "reprogramadas": 6,
       "canceladas": 11,
-      "no_contesta": 429,
+      "no_contesta": 428,
       "errores": 27,
       "tasa_confirmacion_pct": 8,
       "monto_confirmado": 7172.5
@@ -82,7 +82,7 @@
       "confirmadas": 58,
       "reprogramadas": 9,
       "canceladas": 18,
-      "no_contesta": 712,
+      "no_contesta": 711,
       "errores": 49,
       "tasa_confirmacion_pct": 7,
       "monto_confirmado": 9657.3
@@ -498,22 +498,6 @@
       "ultimo_resultado": "NO CONTESTA",
       "estado": "Pendiente · D1 · Ronda 2",
       "_conv": "conv_9401m9rdcw5veb2s47vs6vsagwjz"
-    },
-    {
-      "pedido_id": "39588",
-      "cliente": "Doris",
-      "celular": "+51991381348",
-      "producto": "Antena Digital HD + Codificador TV Libre",
-      "monto_texto": "S/119",
-      "fecha_entrega": "—",
-      "courier": "Shalom",
-      "envio_texto": "Shalom · Huaraz",
-      "ciclo": "D1/X1",
-      "proximo": "D1 · Ronda 2",
-      "ultima_llamada": "13/12/2026 2:17:28 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 2",
-      "_conv": "conv_5201m9rdcw5zfd3b31shm58gzfe5"
     },
     {
       "pedido_id": "39589",
@@ -13147,7 +13131,7 @@
       "tipo_envio": "AGENCIA_ADELANTO",
       "envio_texto": "Shalom · Huaraz",
       "acepta_adelanto": null,
-      "resultado": "NO CONTESTA",
+      "resultado": "CONSULTA PENDIENTE",
       "es_prueba": false,
       "duracion_secs": 102,
       "duracion_texto": "1 min 42 s",
@@ -13249,7 +13233,7 @@
       "ciclo_dia": 1,
       "ciclo_x": 1,
       "courier": "Shalom",
-      "categoria": "SIN RESPUESTA"
+      "categoria": "CONSULTA PENDIENTE"
     },
     {
       "id": "conv_2601m9rdckcrfqbrztgaragc5ek4",
