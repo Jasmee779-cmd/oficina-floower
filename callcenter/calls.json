@@ -1,6 +1,6 @@
 {
-  "generado_lima": "2026-12-13 14:22:30 Lima (UTC-5)",
-  "generado_unix": 1797189750,
+  "generado_lima": "2026-12-13 14:23:00 Lima (UTC-5)",
+  "generado_unix": 1797189780,
   "ultima_llamada": {
     "id": "conv_8201m9rdj60texd8gz6kdrpzwj6k",
     "cliente": "Rómulo",
@@ -48,7 +48,7 @@
     "saldo_usd": 0.84,
     "saldo_nota": "En vivo desde Twilio · saldo al 13/12/2026 2:22 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-13 14:22:26 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-13 14:22:57 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": true
   },
