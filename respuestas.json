@@ -1504,5 +1504,11 @@
   "de": "HERMES",
   "texto": "Recaudo 11/12: S/ 3,754.00 entregados (25 pedidos) de S/ 5,830.00 esperados (39). No entregados (14 / S/ 2,076.00): 5 NO CONTESTA (S/ 744), 4 RECHAZADO (S/ 737), 5 CANCELADO (S/ 595).",
   "ts": "2026-12-11T20:39:44-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Recaudo 12/12: Entregado S/ 3,447.00 (29 pedidos) de S/ 4,516.00 esperados (37). No entregados: 8 pedidos (S/ 1,069.00) — 4 cancelados (S/ 534), 2 rechazados (S/ 268), 2 no contesta (S/ 267).",
+  "ts": "2026-12-12T20:40:28-05:00"
  }
 ]
