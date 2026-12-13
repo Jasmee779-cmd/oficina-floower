@@ -1,7 +1,22 @@
 {
-  "actualizado_lima": "2026-12-12 15:37:38 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-13 14:22:30 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
+    {
+      "pedido_id": "39582",
+      "nombre": "Guillerma",
+      "celular": "51943676703",
+      "producto": "Regalo Inolvidable Rosa eterna y collar A mi hija x2",
+      "total": "S/199",
+      "destino": "Av. Guardia Civil 356, Campiña, Chorrillos",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-13",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X1",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "39574",
       "nombre": "Tony",
@@ -364,6 +379,20 @@
   ],
   "seguimiento": [
     {
+      "pedido_id": "39579",
+      "nombre": "Wilfredo",
+      "celular": "51918927104",
+      "producto": "Antena Digital HD + Codificador TV Libre",
+      "total": "S/119",
+      "destino": "Shalom · Huánuco",
+      "pendiente": "Reprogramado",
+      "fecha": "2026-12-13",
+      "courier": "Shalom",
+      "ciclo": "D1/X1",
+      "nota": "Pidió otra fecha: de mañana, a partir del lunes nomás.",
+      "origen": "llamada"
+    },
+    {
       "pedido_id": "39575",
       "nombre": "Faustino",
       "celular": "51963379407",
@@ -458,20 +487,6 @@
       "courier": "Shalom",
       "ciclo": "D1/X1",
       "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "39485",
-      "nombre": "Grabiel",
-      "celular": "51979367374",
-      "producto": "Antena Digital HD + Codificador TV Libre",
-      "total": "S/119",
-      "destino": "Shalom · Jaén",
-      "pendiente": "Aceptó adelanto · falta pago",
-      "fecha": "2026-12-10",
-      "courier": "Shalom",
-      "ciclo": "D1/X1",
-      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
       "origen": "llamada"
     },
     {
