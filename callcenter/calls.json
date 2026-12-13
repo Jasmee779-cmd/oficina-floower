@@ -1,22 +1,22 @@
 {
-  "generado_lima": "2026-12-13 15:22:35 Lima (UTC-5)",
-  "generado_unix": 1797193355,
+  "generado_lima": "2026-12-13 16:05:19 Lima (UTC-5)",
+  "generado_unix": 1797195919,
   "ultima_llamada": {
-    "id": "conv_6601m9rgvm5cfx8rg3zawcb5x9g1",
-    "cliente": "Claudia",
-    "pedido_id": "45532",
-    "fecha_hora_lima": "13/12/2026 3:18:28 pm",
-    "texto": "13/12/2026 3:18:28 pm Lima"
+    "id": "conv_0701m9rkesprfb99tzw27aqxav6p",
+    "cliente": "Flor",
+    "pedido_id": "45533",
+    "fecha_hora_lima": "13/12/2026 4:03:26 pm",
+    "texto": "13/12/2026 4:03:26 pm Lima"
   },
   "ultima_ronda": {
     "fecha": "13/12/2026",
-    "inicio_lima": "2:45:59 pm",
-    "fin_lima": "3:18:28 pm",
-    "llamadas": 114,
-    "texto": "13/12/2026 2:45–3:18 pm Lima · 114 llamadas"
+    "inicio_lima": "4:00:23 pm",
+    "fin_lima": "4:03:26 pm",
+    "llamadas": 3,
+    "texto": "13/12/2026 4:00–4:03 pm Lima · 3 llamadas"
   },
   "conteos": {
-    "llamadas": 865,
+    "llamadas": 868,
     "confirmados": 31,
     "seguimiento": 28,
     "cola": 91
@@ -45,44 +45,44 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 10.89,
-    "saldo_nota": "En vivo desde Twilio · saldo al 13/12/2026 3:22 p. m. Lima",
+    "saldo_usd": 10.65,
+    "saldo_nota": "En vivo desde Twilio · saldo al 13/12/2026 4:05 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-13 15:22:32 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-13 16:05:09 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-13",
     "hoy": {
-      "total": 134,
-      "conectables": 132,
+      "total": 137,
+      "conectables": 135,
       "confirmadas": 11,
       "reprogramadas": 5,
-      "canceladas": 4,
-      "no_contesta": 108,
+      "canceladas": 5,
+      "no_contesta": 110,
       "errores": 2,
       "tasa_confirmacion_pct": 8,
       "monto_confirmado": 1467.0
     },
     "semana": {
-      "total": 521,
-      "conectables": 494,
+      "total": 524,
+      "conectables": 497,
       "confirmadas": 41,
       "reprogramadas": 6,
-      "canceladas": 10,
-      "no_contesta": 414,
+      "canceladas": 11,
+      "no_contesta": 416,
       "errores": 27,
       "tasa_confirmacion_pct": 8,
       "monto_confirmado": 7172.5
     },
     "total_historico": {
-      "total": 865,
-      "conectables": 816,
+      "total": 868,
+      "conectables": 819,
       "confirmadas": 58,
       "reprogramadas": 9,
-      "canceladas": 17,
-      "no_contesta": 697,
+      "canceladas": 18,
+      "no_contesta": 699,
       "errores": 49,
       "tasa_confirmacion_pct": 7,
       "monto_confirmado": 9657.3
@@ -1557,6 +1557,233 @@
     }
   ],
   "llamadas": [
+    {
+      "id": "conv_0701m9rkesprfb99tzw27aqxav6p",
+      "fecha_unix": 1797195806,
+      "fecha_iso": "2026-12-13",
+      "fecha_corta": "13/12/2026",
+      "hora_lima": "4:03:26 pm",
+      "fecha_hora_lima": "13/12/2026 4:03:26 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Flor",
+      "celular": "+51953660092",
+      "celular_digits": "51953660092",
+      "celular_mask": "+51 953 *** 092",
+      "celular_ult4": "0092",
+      "pedido_id": "45533",
+      "producto": "dos collares Libro Eterno «A mi nieta»",
+      "monto_num": 169.0,
+      "monto_texto": "S/169",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Ilo",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Ilo",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 13,
+      "duracion_texto": "13 s",
+      "resumen": "El agente inició la conversación con dos saludos, pero el usuario no respondió. Consecuentemente, el agente finalizó la llamada debido a la falta de respuesta del usuario.",
+      "titulo": "Llamada sin respuesta",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "D1/X1 4 p. m. 13/12: contestó, dijo «No» al confirmar los 2 collares Libro Eterno y se cortó (15 s). 2 reintentos inmediatos: silencio/colgó. Sin motivo; pendiente D1/X2.",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.0202,
+      "audio_url": "audio/conv_0701m9rkesprfb99tzw27aqxav6p.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 5,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 6,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 11,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 12,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 12,
+          "rol": "sistema",
+          "texto": "[end_call: No hubo respuesta tras dos intentos de saludo.]"
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 3,
+      "courier": "Shalom",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_6601m9rkccnweejrv8rpc68x4d28",
+      "fecha_unix": 1797195724,
+      "fecha_iso": "2026-12-13",
+      "fecha_corta": "13/12/2026",
+      "hora_lima": "4:02:04 pm",
+      "fecha_hora_lima": "13/12/2026 4:02:04 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Flor",
+      "celular": "+51953660092",
+      "celular_digits": "51953660092",
+      "celular_mask": "+51 953 *** 092",
+      "celular_ult4": "0092",
+      "pedido_id": "45533",
+      "producto": "dos collares Libro Eterno «A mi nieta»",
+      "monto_num": 169.0,
+      "monto_texto": "S/169",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Ilo",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Ilo",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 10,
+      "duracion_texto": "10 s",
+      "resumen": "El agente inició la conversación con saludos (\"¿Aló?\", \"¿Hola?\"). El usuario respondió brevemente con \"...\" y \"Bueno, todo\", y el agente repitió el saludo.",
+      "titulo": "Saludo inicial",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "D1/X1 4 p. m. 13/12: contestó, dijo «No» al confirmar los 2 collares Libro Eterno y se cortó (15 s). 2 reintentos inmediatos: silencio/colgó. Sin motivo; pendiente D1/X2.",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0183,
+      "audio_url": "audio/conv_6601m9rkccnweejrv8rpc68x4d28.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 5,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 6,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 7,
+          "rol": "cliente",
+          "texto": "Bueno, todo."
+        },
+        {
+          "segundo": 9,
+          "rol": "agente",
+          "texto": "¿Hola?..."
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 2,
+      "courier": "Shalom",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_6801m9rk9agjet7bkxs7km6s68mq",
+      "fecha_unix": 1797195623,
+      "fecha_iso": "2026-12-13",
+      "fecha_corta": "13/12/2026",
+      "hora_lima": "4:00:23 pm",
+      "fecha_hora_lima": "13/12/2026 4:00:23 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Flor",
+      "celular": "+51953660092",
+      "celular_digits": "51953660092",
+      "celular_mask": "+51 953 *** 092",
+      "celular_ult4": "0092",
+      "pedido_id": "45533",
+      "producto": "dos collares Libro Eterno «A mi nieta»",
+      "monto_num": 169.0,
+      "monto_texto": "S/169",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Ilo",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Ilo",
+      "acepta_adelanto": null,
+      "resultado": "CANCELADO",
+      "es_prueba": false,
+      "duracion_secs": 15,
+      "duracion_texto": "15 s",
+      "resumen": "El agente llamó para confirmar un pedido de dos collares \"Libro Eterno A mi nieta\". El usuario negó haber realizado dicho pedido, y el agente solicitó el motivo de la negación.",
+      "titulo": "Confirmación de pedido",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "D1/X1 4 p. m. 13/12: contestó, dijo «No» al confirmar los 2 collares Libro Eterno y se cortó (15 s). 2 reintentos inmediatos: silencio/colgó. Sin motivo; pendiente D1/X2.",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0239,
+      "audio_url": "audio/conv_6801m9rk9agjet7bkxs7km6s68mq.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 3,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "¿Hola? Le llamo para confirmar su pedido de los dos collares Libro Eterno A mi nieta, ¿correcto?"
+        },
+        {
+          "segundo": 11,
+          "rol": "cliente",
+          "texto": "No."
+        },
+        {
+          "segundo": 13,
+          "rol": "agente",
+          "texto": "Entiendo. ¿Me comenta el motivo,..."
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 1,
+      "courier": "Shalom",
+      "categoria": "CANCELADO"
+    },
     {
       "id": "conv_6601m9rgvm5cfx8rg3zawcb5x9g1",
       "fecha_unix": 1797193108,
