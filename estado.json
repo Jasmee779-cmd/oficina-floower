@@ -7,9 +7,9 @@
  },
  {
   "id": "ali",
-  "estado": "trabajando",
-  "tarea": "Pedido casa James Aliclik",
-  "ts": "2026-12-13T14:42:07-05:00"
+  "estado": "bloqueado",
+  "tarea": "Producto no disponible, esperando decision",
+  "ts": "2026-12-13T14:46:51-05:00"
  },
  {
   "id": "ali2",
