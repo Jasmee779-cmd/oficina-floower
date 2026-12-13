@@ -1,6 +1,6 @@
 {
-  "generado_lima": "2026-12-13 14:23:42 Lima (UTC-5)",
-  "generado_unix": 1797189822,
+  "generado_lima": "2026-12-13 14:26:22 Lima (UTC-5)",
+  "generado_unix": 1797189982,
   "ultima_llamada": {
     "id": "conv_8201m9rdj60texd8gz6kdrpzwj6k",
     "cliente": "Rómulo",
@@ -46,9 +46,9 @@
   "twilio": {
     "numero_salida": "+51 928 416 727",
     "saldo_usd": 0.84,
-    "saldo_nota": "En vivo desde Twilio · saldo al 13/12/2026 2:23 p. m. Lima",
+    "saldo_nota": "En vivo desde Twilio · saldo al 13/12/2026 2:26 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-13 14:23:38 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-13 14:26:18 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": true
   },
@@ -611,7 +611,7 @@
       "duracion_secs": 4,
       "duracion_texto": "4 s",
       "resumen": "La conversación fue breve. El agente inició la llamada y el usuario respondió con un mensaje de contestador automático. Se detectó que la llamada llegó a un buzón de voz.",
-      "titulo": "Llamada de confirmación",
+      "titulo": "Buzón de voz",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -622,7 +622,7 @@
       "motivo_cancelacion": null,
       "terminacion": "voicemail_detection tool was called.",
       "costo_usd": 0.0067,
-      "audio_url": null,
+      "audio_url": "audio/conv_8201m9rdj60texd8gz6kdrpzwj6k.mp3",
       "transcripcion": [
         {
           "segundo": 0,
@@ -675,7 +675,7 @@
       "duracion_secs": 3,
       "duracion_texto": "3 s",
       "resumen": "El agente inició la conversación con un saludo. El usuario respondió con un mensaje de buzón de voz automático, lo cual fue detectado exitosamente por una herramienta.",
-      "titulo": "Llamada de confirmación",
+      "titulo": "Detección de buzón",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -686,7 +686,7 @@
       "motivo_cancelacion": null,
       "terminacion": "voicemail_detection tool was called.",
       "costo_usd": 0.0059,
-      "audio_url": null,
+      "audio_url": "audio/conv_9701m9rdj4twfzfs095jmn0qabdy.mp3",
       "transcripcion": [
         {
           "segundo": 0,
@@ -739,7 +739,7 @@
       "duracion_secs": 3,
       "duracion_texto": "3 s",
       "resumen": "El agente inició la conversación con un saludo.",
-      "titulo": "Llamada de confirmación",
+      "titulo": "Saludo inicial",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -750,7 +750,7 @@
       "motivo_cancelacion": null,
       "terminacion": "Call ended by remote party",
       "costo_usd": 0.0031,
-      "audio_url": null,
+      "audio_url": "audio/conv_2301m9rdj54rfdxrgznexh2aard7.mp3",
       "transcripcion": [
         {
           "segundo": 0,
