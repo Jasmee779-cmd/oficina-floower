@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-13 14:26:22 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-13 14:48:41 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -378,6 +378,20 @@
     }
   ],
   "seguimiento": [
+    {
+      "pedido_id": "45470",
+      "nombre": "Dorita",
+      "celular": "51921963890",
+      "producto": "un brazalete de cuero Nudo Infinito «A mi hijo» y una pulsera Corazón Infinito «A mi hija» con grabado del nombre en un brazalete",
+      "total": "S/168",
+      "destino": "Shalom · Mazuko",
+      "pendiente": "Reprogramado",
+      "fecha": "2026-12-13",
+      "courier": "Shalom",
+      "ciclo": "D1/X1",
+      "nota": "Pidió otra fecha: Mañana lunes. Promete pagar: Mañana lunes.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "39579",
       "nombre": "Wilfredo",
