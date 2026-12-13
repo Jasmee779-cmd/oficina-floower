@@ -1,7 +1,22 @@
 {
-  "actualizado_lima": "2026-12-13 15:11:26 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-13 15:22:13 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
+    {
+      "pedido_id": "45561",
+      "nombre": "Laura",
+      "celular": "51917068866",
+      "producto": "un brazalete Pixiu Premium de la riqueza y protección",
+      "total": "S/99",
+      "destino": "Distrito mi peru f 1 lote 23 bentanulla",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-13",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X1",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "45557",
       "nombre": "Jin",
@@ -14,6 +29,21 @@
       "fecha": "2026-12-13",
       "courier": "Contraentrega",
       "ciclo": "D1/X1",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "45556",
+      "nombre": "Rolando",
+      "celular": "51999287463",
+      "producto": "un collar de proyección «Te amo» «A mi esposa», con presentación premium",
+      "total": "S/99",
+      "destino": "Asuncion 115 la Molina",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-13",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X2",
       "nota": "Confirmó contraentrega por llamada de Sofía.",
       "origen": "llamada"
     },
@@ -439,6 +469,34 @@
   ],
   "seguimiento": [
     {
+      "pedido_id": "45584",
+      "nombre": "Demetrio",
+      "celular": "51963692822",
+      "producto": "un brazalete Pixiu Premium de la riqueza y protección",
+      "total": "S/99",
+      "destino": "Shalom · Huancayo",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-13",
+      "courier": "Shalom",
+      "ciclo": "D1/X1",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "45577",
+      "nombre": "Guillermo",
+      "celular": "51931034893",
+      "producto": "un collar de proyección «Te amo» «A mi esposa», con presentación premium y un brazalete de cuero Nudo Infinito «A mi hijo» (con la dedicatoria personalizada)",
+      "total": "S/168",
+      "destino": "Shalom · Chanchamayo",
+      "pendiente": "Consulta pendiente",
+      "fecha": "2026-12-13",
+      "courier": "Shalom",
+      "ciclo": "D1/X1",
+      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
+      "origen": "llamada"
+    },
+    {
       "pedido_id": "45550",
       "nombre": "Dina",
       "celular": "51982335919",
@@ -481,6 +539,20 @@
       "origen": "llamada"
     },
     {
+      "pedido_id": "45529",
+      "nombre": "Roberto",
+      "celular": "51965936601",
+      "producto": "un collar de proyección «Te amo» «A mi esposa», con presentación premium",
+      "total": "S/99",
+      "destino": "Shalom · Iquitos",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-13",
+      "courier": "Shalom",
+      "ciclo": "D1/X3",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante. Promete pagar: en unos 20 minutos.",
+      "origen": "llamada"
+    },
+    {
       "pedido_id": "45516",
       "nombre": "Gregorio",
       "celular": "51954019197",
@@ -509,6 +581,20 @@
       "origen": "llamada"
     },
     {
+      "pedido_id": "45474",
+      "nombre": "Manuel",
+      "celular": "51928664165",
+      "producto": "un collar de proyección «Te amo» «A mi esposa», con presentación premium",
+      "total": "S/99",
+      "destino": "Agencia (adelanto) · Bellavista",
+      "pendiente": "Reprogramado",
+      "fecha": "2026-12-13",
+      "courier": "Shalom",
+      "ciclo": "D1/X2",
+      "nota": "Pidió otra fecha: Mañana.",
+      "origen": "llamada"
+    },
+    {
       "pedido_id": "45470",
       "nombre": "Dorita",
       "celular": "51921963890",
@@ -520,6 +606,20 @@
       "courier": "Shalom",
       "ciclo": "D1/X1",
       "nota": "Pidió otra fecha: Mañana lunes. Promete pagar: Mañana lunes.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "45463",
+      "nombre": "Olga",
+      "celular": "51987033022",
+      "producto": "un brazalete de cuero Nudo Infinito «A mi hijo» con grabado del nombre en un brazalete",
+      "total": "S/109",
+      "destino": "Contraentrega · Lima",
+      "pendiente": "Reprogramado",
+      "fecha": "2026-12-13",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X2",
+      "nota": "Pidió otra fecha: miércoles 16 de diciembre. Promete pagar: Ahora.",
       "origen": "llamada"
     },
     {
