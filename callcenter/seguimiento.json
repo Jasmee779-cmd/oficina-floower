@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-13 18:16:31 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-13 18:27:26 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -637,6 +637,48 @@
       "origen": "llamada"
     },
     {
+      "pedido_id": "39593",
+      "nombre": "Marcelino",
+      "celular": "51901132655",
+      "producto": "Antena Digital HD + Codificador TV Libre [INSTRUCCIÓN PARA SOFÍA, NO LEER EN VOZ ALTA: el producto de este pedido es exactamente «el kit de antena con decodificador». Nómbralo siempre así, nunca con otro nombre de producto ni con nombres internos. Cantidad: 1. Precio total del pedido: 119 soles. NO ofrezcas ningún otro precio, promoción, pack ni más unidades; la variable promocion está vacía.]",
+      "total": "S/119",
+      "destino": "Shalom · Desaguadero",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-13",
+      "courier": "Shalom",
+      "ciclo": "D1/X1",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "39591",
+      "nombre": "Germán",
+      "celular": "51951977927",
+      "producto": "Antena Digital HD + Codificador TV Libre [INSTRUCCIÓN PARA SOFÍA, NO LEER EN VOZ ALTA: el producto de este pedido es exactamente «el kit de antena con decodificador». Nómbralo siempre así, nunca con otro nombre de producto ni con nombres internos. Cantidad: 1. Precio total del pedido: 119 soles. NO ofrezcas ningún otro precio, promoción, pack ni más unidades; la variable promocion está vacía.]",
+      "total": "S/119",
+      "destino": "Shalom · Ilave",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-13",
+      "courier": "Shalom",
+      "ciclo": "D1/X2",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante. Promete pagar: mañana por la tarde.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "39590",
+      "nombre": "Fernando",
+      "celular": "51917033397",
+      "producto": "AeroFly™ - Dron avión acrobático de combate x2 [INSTRUCCIÓN PARA SOFÍA, NO LEER EN VOZ ALTA: el producto de este pedido es exactamente «los dos drones avión acrobático de combate». Nómbralo siempre así, nunca con otro nombre de producto ni con nombres internos. Cantidad: 2. Precio total del pedido: 189 soles. NO ofrezcas ningún otro precio, promoción, pack ni más unidades; la variable promocion está vacía.]",
+      "total": "S/189",
+      "destino": "Shalom · Pichari",
+      "pendiente": "Consulta pendiente",
+      "fecha": "2026-12-13",
+      "courier": "Shalom",
+      "ciclo": "D1/X2",
+      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
+      "origen": "llamada"
+    },
+    {
       "pedido_id": "39588",
       "nombre": "Doris",
       "celular": "51991381348",
@@ -648,6 +690,48 @@
       "courier": "Shalom",
       "ciclo": "D1/X1",
       "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "39585",
+      "nombre": "Wilmer",
+      "celular": "51995532695",
+      "producto": "AeroFly™ - Dron avión acrobático de combate x2 [INSTRUCCIÓN PARA SOFÍA, NO LEER EN VOZ ALTA: el producto de este pedido es exactamente «los dos drones avión acrobático de combate». Nómbralo siempre así, nunca con otro nombre de producto ni con nombres internos. Cantidad: 2. Precio total del pedido: 189 soles. NO ofrezcas ningún otro precio, promoción, pack ni más unidades; la variable promocion está vacía.]",
+      "total": "S/189",
+      "destino": "Shalom · Pimentel",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-13",
+      "courier": "Shalom",
+      "ciclo": "D1/X2",
+      "nota": "Aceptó el adelanto pero la llamada quedó como consulta pendiente; falta el comprobante.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "39583",
+      "nombre": "Arcadio",
+      "celular": "51993929267",
+      "producto": "Regalo Inolvidable Rosa eterna y collar A mi hija x2 [INSTRUCCIÓN PARA SOFÍA, NO LEER EN VOZ ALTA: el producto de este pedido es exactamente «los dos regalos de la rosa eterna y el collar». Nómbralo siempre así, nunca con otro nombre de producto ni con nombres internos. Cantidad: 2. Precio total del pedido: 199 soles. NO ofrezcas ningún otro precio, promoción, pack ni más unidades; la variable promocion está vacía.]",
+      "total": "S/199",
+      "destino": "Shalom · Tarma",
+      "pendiente": "Reprogramado",
+      "fecha": "2026-12-13",
+      "courier": "Shalom",
+      "ciclo": "D1/X2",
+      "nota": "Pidió otra fecha: mañana.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "39580",
+      "nombre": "Dexter",
+      "celular": "51955599758",
+      "producto": "Antena Digital HD + Codificador TV Libre [INSTRUCCIÓN PARA SOFÍA, NO LEER EN VOZ ALTA: el producto de este pedido es exactamente «el kit de antena con decodificador». Nómbralo siempre así, nunca con otro nombre de producto ni con nombres internos. Cantidad: 1. Precio total del pedido: 119 soles. NO ofrezcas ningún otro precio, promoción, pack ni más unidades; la variable promocion está vacía.]",
+      "total": "S/119",
+      "destino": "Shalom · Pucallpa",
+      "pendiente": "Reprogramado",
+      "fecha": "2026-12-13",
+      "courier": "Shalom",
+      "ciclo": "D1/X3",
+      "nota": "Pidió otra fecha: Mañana. Promete pagar: Mañana a las 3:00 p.m..",
       "origen": "llamada"
     },
     {
