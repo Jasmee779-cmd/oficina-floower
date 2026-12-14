@@ -1,22 +1,22 @@
 {
-  "generado_lima": "2026-12-14 14:52:31 Lima (UTC-5)",
-  "generado_unix": 1797277951,
+  "generado_lima": "2026-12-14 14:58:39 Lima (UTC-5)",
+  "generado_unix": 1797278319,
   "ultima_llamada": {
-    "id": "conv_9401m9v0tjgqfzctprebnsvg4r5f",
-    "cliente": "Cirilo",
-    "pedido_id": "45648",
-    "fecha_hora_lima": "14/12/2026 2:35:26 pm",
-    "texto": "14/12/2026 2:35:26 pm Lima"
+    "id": "conv_4701m9v21vzde32rnk0mksrswyeq",
+    "cliente": "Meliza",
+    "pedido_id": "45641",
+    "fecha_hora_lima": "14/12/2026 2:56:51 pm",
+    "texto": "14/12/2026 2:56:51 pm Lima"
   },
   "ultima_ronda": {
     "fecha": "14/12/2026",
-    "inicio_lima": "2:34:47 pm",
-    "fin_lima": "2:35:26 pm",
-    "llamadas": 9,
-    "texto": "14/12/2026 2:34–2:35 pm Lima · 9 llamadas"
+    "inicio_lima": "2:56:51 pm",
+    "fin_lima": "2:56:51 pm",
+    "llamadas": 1,
+    "texto": "14/12/2026 2:56–2:56 pm Lima · 1 llamada"
   },
   "conteos": {
-    "llamadas": 1019,
+    "llamadas": 1020,
     "confirmados": 35,
     "seguimiento": 36,
     "cola": 74
@@ -45,47 +45,47 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 21.54,
-    "saldo_nota": "En vivo desde Twilio · saldo al 14/12/2026 2:52 p. m. Lima",
+    "saldo_usd": 21.46,
+    "saldo_nota": "En vivo desde Twilio · saldo al 14/12/2026 2:58 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-14 14:52:11 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-14 14:58:16 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-14",
     "hoy": {
-      "total": 9,
-      "conectables": 9,
-      "confirmadas": 4,
+      "total": 10,
+      "conectables": 10,
+      "confirmadas": 5,
       "reprogramadas": 0,
       "canceladas": 0,
       "no_contesta": 5,
       "errores": 0,
-      "tasa_confirmacion_pct": 44,
-      "monto_confirmado": 584.0
+      "tasa_confirmacion_pct": 50,
+      "monto_confirmado": 752.0
     },
     "semana": {
-      "total": 614,
-      "conectables": 552,
-      "confirmadas": 46,
+      "total": 615,
+      "conectables": 553,
+      "confirmadas": 47,
       "reprogramadas": 8,
       "canceladas": 10,
       "no_contesta": 463,
       "errores": 62,
       "tasa_confirmacion_pct": 8,
-      "monto_confirmado": 7779.5
+      "monto_confirmado": 7947.5
     },
     "total_historico": {
-      "total": 1019,
-      "conectables": 932,
-      "confirmadas": 65,
+      "total": 1020,
+      "conectables": 933,
+      "confirmadas": 66,
       "reprogramadas": 12,
       "canceladas": 18,
       "no_contesta": 798,
       "errores": 87,
       "tasa_confirmacion_pct": 7,
-      "monto_confirmado": 10602.3
+      "monto_confirmado": 10770.3
     }
   },
   "confirmados_extra": {
@@ -1285,6 +1285,125 @@
     }
   ],
   "llamadas": [
+    {
+      "id": "conv_4701m9v21vzde32rnk0mksrswyeq",
+      "fecha_unix": 1797278211,
+      "fecha_iso": "2026-12-14",
+      "fecha_corta": "14/12/2026",
+      "hora_lima": "2:56:51 pm",
+      "fecha_hora_lima": "14/12/2026 2:56:51 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Meliza",
+      "celular": "+51991349530",
+      "celular_digits": "51991349530",
+      "celular_mask": "+51 991 *** 530",
+      "celular_ult4": "9530",
+      "pedido_id": "45641",
+      "producto": "un brazalete de cuero Nudo Infinito «A mi hijo» y una pulsera Corazón Infinito «A mi hija», con grabado del nombre en el brazalete",
+      "monto_num": 168.0,
+      "monto_texto": "S/168",
+      "direccion": "Unidad vecinal del Rímac block 20 chalet 20 F",
+      "fecha_entrega": "mañana martes 15 de diciembre",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 76,
+      "duracion_texto": "1 min 16 s",
+      "resumen": "El agente confirmó un pedido de un brazalete \"A mi hijo\" y una pulsera \"A mi hija\" para Lima. El usuario confirmó el pedido y solicitó añadir el nombre de su hija a la pulsera. El agente verificó el nombre del hijo (Keanu) y solicitó el nombre de la hija para la dedicatoria, que el usuario proporcionó como \"Ma Egan\". El agente confirmó el nombre y le informó al usuario que un motorizado se contactará por WhatsApp para coordinar la entrega para el día siguiente, 15 de diciembre.",
+      "titulo": "Confirmación pedido grabado",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "14/12 D1/X1: CONFIRMÓ contraentrega Rímac S/168. Grabado brazalete: Keanu (K). Quiere grabar también la pulsera de su hija (nombre pendiente, por WhatsApp).",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.1691,
+      "audio_url": "audio/conv_4701m9v21vzde32rnk0mksrswyeq.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 3,
+          "rol": "agente",
+          "texto": "Hola, le saluda..."
+        },
+        {
+          "segundo": 4,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 5,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido del brazalete A mi hijo y la pulsera A mi hija para Lima, ¿correcto?"
+        },
+        {
+          "segundo": 14,
+          "rol": "cliente",
+          "texto": "Sí, quiero hablar de mi hija también con nombre, señorita. Yo hago el pago."
+        },
+        {
+          "segundo": 19,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente. Ya tenemos registrado el grabado del brazalete de su hijo: Keanu, con K. El nombre de su hija va en la dedicatoria de la pulsera A mi hija, ¿me podría indicar el nombre de su hija para esa dedicatoria, por favor?"
+        },
+        {
+          "segundo": 36,
+          "rol": "cliente",
+          "texto": "Ma Egan."
+        },
+        {
+          "segundo": 38,
+          "rol": "agente",
+          "texto": "Perfecto, entonces el nombre de su hija para la dedicatoria es M-a-E-g-a-n, ¿correcto?"
+        },
+        {
+          "segundo": 52,
+          "rol": "cliente",
+          "texto": "Sí, M-A-E-G-A-N."
+        },
+        {
+          "segundo": 59,
+          "rol": "agente",
+          "texto": "Excelente, ya quedó anotado. Esté pendiente a su celular, el motorizado le escribirá por WhatsApp para coordinar la hora de entrega de su pedido para mañana martes quince de diciembre. Muchas gracias, Meliza. Que tenga un excelente día."
+        },
+        {
+          "segundo": 73,
+          "rol": "cliente",
+          "texto": "A usted. Gracias."
+        },
+        {
+          "segundo": 76,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 76,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió y ya pasaron más de cinco segundos de silencio.]"
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 2,
+      "courier": "Contraentrega",
+      "categoria": "CONFIRMADO"
+    },
     {
       "id": "conv_9401m9v0tjgqfzctprebnsvg4r5f",
       "fecha_unix": 1797276926,
