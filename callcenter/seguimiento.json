@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-14 16:16:23 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-14 16:31:38 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -528,6 +528,20 @@
     }
   ],
   "seguimiento": [
+    {
+      "pedido_id": "45644",
+      "nombre": "Elisabeth",
+      "celular": "51993689300",
+      "producto": "un brazalete de cuero Nudo Infinito «A mi hijo», con grabado del nombre",
+      "total": "S/109",
+      "destino": "Shalom · Cusco",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-14",
+      "courier": "Shalom",
+      "ciclo": "D1/X2",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "45584",
       "nombre": "Demetrio",

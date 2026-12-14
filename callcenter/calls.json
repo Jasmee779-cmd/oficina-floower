@@ -1,25 +1,25 @@
 {
-  "generado_lima": "2026-12-14 16:16:23 Lima (UTC-5)",
-  "generado_unix": 1797282983,
+  "generado_lima": "2026-12-14 16:31:38 Lima (UTC-5)",
+  "generado_unix": 1797283898,
   "ultima_llamada": {
-    "id": "conv_1101m9v4vd9hff7afpsfzttas46c",
-    "cliente": "Augusto",
-    "pedido_id": "45649",
-    "fecha_hora_lima": "14/12/2026 3:45:34 pm",
-    "texto": "14/12/2026 3:45:34 pm Lima"
+    "id": "conv_5101m9v72n1te3b9hb96x3k309fc",
+    "cliente": "Elisabeth",
+    "pedido_id": "45644",
+    "fecha_hora_lima": "14/12/2026 4:24:47 pm",
+    "texto": "14/12/2026 4:24:47 pm Lima"
   },
   "ultima_ronda": {
     "fecha": "14/12/2026",
-    "inicio_lima": "3:45:15 pm",
-    "fin_lima": "3:45:34 pm",
-    "llamadas": 4,
-    "texto": "14/12/2026 3:45–3:45 pm Lima · 4 llamadas"
+    "inicio_lima": "4:24:47 pm",
+    "fin_lima": "4:24:47 pm",
+    "llamadas": 1,
+    "texto": "14/12/2026 4:24–4:24 pm Lima · 1 llamada"
   },
   "conteos": {
-    "llamadas": 1028,
+    "llamadas": 1029,
     "confirmados": 35,
-    "seguimiento": 36,
-    "cola": 74
+    "seguimiento": 37,
+    "cola": 73
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
   "agente": {
@@ -46,46 +46,46 @@
   "twilio": {
     "numero_salida": "+51 928 416 727",
     "saldo_usd": 20.29,
-    "saldo_nota": "En vivo desde Twilio · saldo al 14/12/2026 4:16 p. m. Lima",
+    "saldo_nota": "En vivo desde Twilio · saldo al 14/12/2026 4:31 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-14 16:16:00 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-14 16:31:13 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-14",
     "hoy": {
-      "total": 18,
-      "conectables": 18,
-      "confirmadas": 5,
+      "total": 19,
+      "conectables": 19,
+      "confirmadas": 6,
       "reprogramadas": 0,
       "canceladas": 0,
       "no_contesta": 13,
       "errores": 0,
-      "tasa_confirmacion_pct": 28,
-      "monto_confirmado": 752.0
+      "tasa_confirmacion_pct": 32,
+      "monto_confirmado": 861.0
     },
     "semana": {
-      "total": 623,
-      "conectables": 561,
-      "confirmadas": 47,
+      "total": 624,
+      "conectables": 562,
+      "confirmadas": 48,
       "reprogramadas": 8,
       "canceladas": 10,
       "no_contesta": 471,
       "errores": 62,
-      "tasa_confirmacion_pct": 8,
-      "monto_confirmado": 7947.5
+      "tasa_confirmacion_pct": 9,
+      "monto_confirmado": 8056.5
     },
     "total_historico": {
-      "total": 1028,
-      "conectables": 941,
-      "confirmadas": 66,
+      "total": 1029,
+      "conectables": 942,
+      "confirmadas": 67,
       "reprogramadas": 12,
       "canceladas": 18,
       "no_contesta": 806,
       "errores": 87,
       "tasa_confirmacion_pct": 7,
-      "monto_confirmado": 10770.3
+      "monto_confirmado": 10879.3
     }
   },
   "confirmados_extra": {
@@ -1220,22 +1220,6 @@
       "_conv": "conv_7701m9v4tv8mee7s24cwgn3wy6k1"
     },
     {
-      "pedido_id": "45644",
-      "cliente": "Elisabeth",
-      "celular": "+51993689300",
-      "producto": "un brazalete de cuero Nudo Infinito «A mi hijo», con grabado del nombre",
-      "monto_texto": "S/109",
-      "fecha_entrega": "—",
-      "courier": "Shalom",
-      "envio_texto": "Shalom · Cusco",
-      "ciclo": "D1/X1",
-      "proximo": "D1 · Ronda 2",
-      "ultima_llamada": "14/12/2026 2:35:07 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 2",
-      "_conv": "conv_0901m9v0t2czfre9rw89fcet4bw0"
-    },
-    {
       "pedido_id": "45645",
       "cliente": "Jean",
       "celular": "+51989856949",
@@ -1285,6 +1269,135 @@
     }
   ],
   "llamadas": [
+    {
+      "id": "conv_5101m9v72n1te3b9hb96x3k309fc",
+      "fecha_unix": 1797283487,
+      "fecha_iso": "2026-12-14",
+      "fecha_corta": "14/12/2026",
+      "hora_lima": "4:24:47 pm",
+      "fecha_hora_lima": "14/12/2026 4:24:47 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Elisabeth",
+      "celular": "+51993689300",
+      "celular_digits": "51993689300",
+      "celular_mask": "+51 993 *** 300",
+      "celular_ult4": "9300",
+      "pedido_id": "45644",
+      "producto": "un brazalete de cuero Nudo Infinito «A mi hijo», con grabado del nombre",
+      "monto_num": 109.0,
+      "monto_texto": "S/109",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Cusco",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Cusco",
+      "acepta_adelanto": true,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 112,
+      "duracion_texto": "1 min 52 s",
+      "resumen": "El agente confirmó con la usuaria Elisabeth un pedido de un brazalete de cuero \"Nudo Infinito A mi hijo\" con grabado, por S/109. El envío es a Cusco, a la sede Shalom Parque Industrial. La usuaria confirmó el nombre a grabar como \"Ángelo\" y proporcionó el DNI (23951019) para el recojo. Se acordó un adelanto de S/20 y el saldo de S/89 al recoger, y el agente enviará los números de cuenta por WhatsApp.",
+      "titulo": "Confirmación pedido brazalete",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.2237,
+      "audio_url": "audio/conv_5101m9v72n1te3b9hb96x3k309fc.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 3,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "¿Hola? Le llamo para confirmar su pedido de el brazalete A mi hijo con grabado para Cusco, ¿correcto?"
+        },
+        {
+          "segundo": 13,
+          "rol": "cliente",
+          "texto": "Ay, sí, sí, sí he pedido."
+        },
+        {
+          "segundo": 16,
+          "rol": "agente",
+          "texto": "Excelente, Elisabeth. Le comento que este pedido es un brazalete de cuero Nudo Infinito A mi hijo con grabado, por un total de ciento nueve soles. Como el envío es a provincia, lo realizamos por la agencia Shalom, específicamente a la sede Shalom CUSCO PARQUE INDUSTRIAL, ubicada en la avenida Las Américas, manzana E, lote veinte, segunda etapa, urbanización Parque Industrial, Wanchaq, Cusco. ¿Estaría bien?"
+        },
+        {
+          "segundo": 47,
+          "rol": "cliente",
+          "texto": "Correcto."
+        },
+        {
+          "segundo": 48,
+          "rol": "agente",
+          "texto": "Perfecto. Antes de continuar, ¿me indica el nombre que desea grabar en el brazalete, por favor?"
+        },
+        {
+          "segundo": 56,
+          "rol": "cliente",
+          "texto": "Ángelo Coche. Ángelo."
+        },
+        {
+          "segundo": 61,
+          "rol": "agente",
+          "texto": "Entendido, el nombre a grabar es Ángelo. Lo deletreo: A-N-G-E-L-O. ¿Es correcto?"
+        },
+        {
+          "segundo": 70,
+          "rol": "cliente",
+          "texto": "A-N-G-E-L-O. Ángelo."
+        },
+        {
+          "segundo": 76,
+          "rol": "agente",
+          "texto": "Perfecto, queda anotado. Para el envío por Shalom, ¿me podría indicar el número de DNI de la persona que realizará el recojo?"
+        },
+        {
+          "segundo": 87,
+          "rol": "cliente",
+          "texto": "Sí, 23951019."
+        },
+        {
+          "segundo": 92,
+          "rol": "agente",
+          "texto": "Gracias. Le comento que el envío se realiza con un adelanto de veinte soles, y al recoger en la agencia cancela el saldo de ochenta y nueve soles. Le escribiré a su WhatsApp para enviarle los números de cuenta, para que pueda realizar su adelanto. Muchas gracias, Elisabeth. Que tenga un excelente día."
+        },
+        {
+          "segundo": 111,
+          "rol": "cliente",
+          "texto": "Adiós."
+        },
+        {
+          "segundo": 112,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 112,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió, esperé cinco segundos en silencio y procedo a colgar.]"
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 2,
+      "courier": "Shalom",
+      "categoria": "PENDIENTE ADELANTO"
+    },
     {
       "id": "conv_1101m9v4vd9hff7afpsfzttas46c",
       "fecha_unix": 1797281134,
