@@ -1,6 +1,6 @@
 {
-  "generado_lima": "2026-12-14 14:22:43 Lima (UTC-5)",
-  "generado_unix": 1797276163,
+  "generado_lima": "2026-12-14 14:31:11 Lima (UTC-5)",
+  "generado_unix": 1797276671,
   "ultima_llamada": {
     "id": "conv_7901m9rvxkpxfpg9w6n149tpswqd",
     "cliente": "Guillerma",
@@ -45,12 +45,12 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 1.54,
-    "saldo_nota": "En vivo desde Twilio · saldo al 14/12/2026 2:22 p. m. Lima",
+    "saldo_usd": 21.54,
+    "saldo_nota": "En vivo desde Twilio · saldo al 14/12/2026 2:30 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-14 14:22:23 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-14 14:30:51 Lima (UTC-5)",
     "cuenta_estado": "active",
-    "saldo_alerta": true
+    "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-14",
