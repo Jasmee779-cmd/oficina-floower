@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-14 18:39:07 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-14 18:53:49 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -59,6 +59,36 @@
       "fecha": "2026-12-14",
       "courier": "Contraentrega",
       "ciclo": "D1/X2",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "45622",
+      "nombre": "Martha",
+      "celular": "51952884664",
+      "producto": "dos brazaletes de cuero Nudo Infinito «A mi hijo» y una pulsera Corazón Infinito «A mi hija»",
+      "total": "S/217",
+      "destino": "Avenida Elmer Faucett 454",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-14",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X1",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "45608",
+      "nombre": "Eliana",
+      "celular": "51998673152",
+      "producto": "un brazalete de cuero Nudo Infinito «A mi hijo», con grabado del nombre",
+      "total": "S/109",
+      "destino": "Avenida Guardia Civil 979, departamento SS01",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-14",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X1",
       "nota": "Confirmó contraentrega por llamada de Sofía.",
       "origen": "llamada"
     },
@@ -539,6 +569,20 @@
       "fecha": "2026-12-14",
       "courier": "Shalom",
       "ciclo": "D1/X2",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "45607",
+      "nombre": "Robert",
+      "celular": "51983015039",
+      "producto": "un brazalete de cuero Nudo Infinito «A mi hijo» con grabado del nombre y una pulsera Corazón Infinito «A mi hija»",
+      "total": "S/168",
+      "destino": "Shalom · Tarapoto",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-14",
+      "courier": "Shalom",
+      "ciclo": "D1/X1",
       "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
       "origen": "llamada"
     },
