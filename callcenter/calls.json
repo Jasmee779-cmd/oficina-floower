@@ -1,22 +1,22 @@
 {
-  "generado_lima": "2026-12-14 15:19:15 Lima (UTC-5)",
-  "generado_unix": 1797279555,
+  "generado_lima": "2026-12-14 15:27:04 Lima (UTC-5)",
+  "generado_unix": 1797280024,
   "ultima_llamada": {
-    "id": "conv_2701m9v38450fnhrjnqqxxqmqdyn",
+    "id": "conv_5801m9v3nkz2e5sb6hmq6zkervgy",
     "cliente": "Cirilo",
     "pedido_id": "45648",
-    "fecha_hora_lima": "14/12/2026 3:17:52 pm",
-    "texto": "14/12/2026 3:17:52 pm Lima"
+    "fecha_hora_lima": "14/12/2026 3:25:05 pm",
+    "texto": "14/12/2026 3:25:05 pm Lima"
   },
   "ultima_ronda": {
     "fecha": "14/12/2026",
     "inicio_lima": "2:56:51 pm",
-    "fin_lima": "3:17:52 pm",
-    "llamadas": 4,
-    "texto": "14/12/2026 2:56–3:17 pm Lima · 4 llamadas"
+    "fin_lima": "3:25:05 pm",
+    "llamadas": 5,
+    "texto": "14/12/2026 2:56–3:25 pm Lima · 5 llamadas"
   },
   "conteos": {
-    "llamadas": 1023,
+    "llamadas": 1024,
     "confirmados": 35,
     "seguimiento": 36,
     "cola": 74
@@ -45,44 +45,44 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 20.53,
-    "saldo_nota": "En vivo desde Twilio · saldo al 14/12/2026 3:18 p. m. Lima",
+    "saldo_usd": 20.52,
+    "saldo_nota": "En vivo desde Twilio · saldo al 14/12/2026 3:26 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-14 15:18:51 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-14 15:26:40 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-14",
     "hoy": {
-      "total": 13,
-      "conectables": 13,
+      "total": 14,
+      "conectables": 14,
       "confirmadas": 5,
       "reprogramadas": 0,
       "canceladas": 0,
-      "no_contesta": 8,
+      "no_contesta": 9,
       "errores": 0,
-      "tasa_confirmacion_pct": 38,
+      "tasa_confirmacion_pct": 36,
       "monto_confirmado": 752.0
     },
     "semana": {
-      "total": 618,
-      "conectables": 556,
+      "total": 619,
+      "conectables": 557,
       "confirmadas": 47,
       "reprogramadas": 8,
       "canceladas": 10,
-      "no_contesta": 466,
+      "no_contesta": 467,
       "errores": 62,
       "tasa_confirmacion_pct": 8,
       "monto_confirmado": 7947.5
     },
     "total_historico": {
-      "total": 1023,
-      "conectables": 936,
+      "total": 1024,
+      "conectables": 937,
       "confirmadas": 66,
       "reprogramadas": 12,
       "canceladas": 18,
-      "no_contesta": 801,
+      "no_contesta": 802,
       "errores": 87,
       "tasa_confirmacion_pct": 7,
       "monto_confirmado": 10770.3
@@ -1285,6 +1285,70 @@
     }
   ],
   "llamadas": [
+    {
+      "id": "conv_5801m9v3nkz2e5sb6hmq6zkervgy",
+      "fecha_unix": 1797279905,
+      "fecha_iso": "2026-12-14",
+      "fecha_corta": "14/12/2026",
+      "hora_lima": "3:25:05 pm",
+      "fecha_hora_lima": "14/12/2026 3:25:05 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Cirilo",
+      "celular": "+51985298544",
+      "celular_digits": "51985298544",
+      "celular_mask": "+51 985 *** 544",
+      "celular_ult4": "8544",
+      "pedido_id": "45648",
+      "producto": "un collar A mi esposa",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "Santa Margarita 236",
+      "fecha_entrega": "mañana martes 15 de diciembre",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 6,
+      "duracion_texto": "6 s",
+      "resumen": "La conversación inicia con un saludo del agente al usuario, quien responde afirmativamente, seguido de otro saludo del agente.",
+      "titulo": "Inicio de llamada",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "14/12 D1/X1: aceptó collar Te amo A mi esposa S/99 (tiene otro pedido para su hija); se cortó al confirmar la dirección.",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.011,
+      "audio_url": "audio/conv_5801m9v3nkz2e5sb6hmq6zkervgy.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 3,
+          "rol": "cliente",
+          "texto": "Sí, señora."
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "Hola, le saluda..."
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 3,
+      "courier": "Contraentrega",
+      "categoria": "SIN RESPUESTA"
+    },
     {
       "id": "conv_2701m9v38450fnhrjnqqxxqmqdyn",
       "fecha_unix": 1797279472,
