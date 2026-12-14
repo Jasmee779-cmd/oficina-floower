@@ -1516,5 +1516,11 @@
   "de": "HERMES",
   "texto": "Recaudo 13/12 (domingo): sin entregas programadas, S/ 0.00 esperado y S/ 0.00 entregado. Los masivos del 14/12 ya estaban subidos desde el 12/12 (24 confirmados, S/ 3,568.96).",
   "ts": "2026-12-13T20:42:00-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Reporte semanal 07–13/12: S/ 19,255.60 entregados (meta S/ 18,000; superó por S/ 1,255.60). Mejor día: lunes 07/12 con S/ 4,828.90. Bajó S/ 2,251.40 (−10.5%) vs S/ 21,507 de la semana anterior (domingo 06/12 sin dato). El histórico no guardó el recaudo del 08, 10, 11 y 12/12.",
+  "ts": "2026-12-14T08:16:06-05:00"
  }
 ]
