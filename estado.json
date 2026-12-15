@@ -7,9 +7,9 @@
  },
  {
   "id": "ali",
-  "estado": "trabajando",
-  "tarea": "Subida postsubido 15/12 lote 3",
-  "ts": "2026-12-14T22:25:23-05:00"
+  "estado": "bloqueado",
+  "tarea": "Esperando eleccion de producto",
+  "ts": "2026-12-14T22:28:28-05:00"
  },
  {
   "id": "ali2",
