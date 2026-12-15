@@ -1,6 +1,6 @@
 {
-  "generado_lima": "2026-12-14 21:13:31 Lima (UTC-5)",
-  "generado_unix": 1797300811,
+  "generado_lima": "2026-12-14 21:17:03 Lima (UTC-5)",
+  "generado_unix": 1797301023,
   "ultima_llamada": {
     "id": "conv_0101m9vqeqpkfp18ayqxzak686r5",
     "cliente": "Junior",
@@ -45,10 +45,10 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 17.8,
-    "saldo_nota": "En vivo desde Twilio · saldo al 14/12/2026 9:12 p. m. Lima",
+    "saldo_usd": 17.56,
+    "saldo_nota": "En vivo desde Twilio · saldo al 14/12/2026 9:16 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-14 21:12:47 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-14 21:16:42 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
@@ -2111,7 +2111,7 @@
       "duracion_secs": 124,
       "duracion_texto": "2 min 4 s",
       "resumen": "El agente confirmó el pedido de dos cortinas LED NovaLux con el usuario. Tras una aclaración sobre la ubicación, se acordó el envío a Puerto Maldonado, provincia de Tambopata, a la agencia Shalom en Avenida Circunvalación. El agente detalló las condiciones de pago (adelanto de 20 soles, saldo de 449 soles al recoger) y el tiempo de entrega (24-48 horas), lo cual el usuario aceptó. Finalmente, el agente solicitó el nombre y DNI del usuario para el envío, recibiendo el nombre \"Álaman Gaitán Rodríguez\" antes de que la conversación terminara.",
-      "titulo": "Llamada de confirmación",
+      "titulo": "Envío cortinas LED",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
