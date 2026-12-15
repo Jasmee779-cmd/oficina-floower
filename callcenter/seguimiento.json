@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-14 22:00:00 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-15 08:05:49 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -948,48 +948,6 @@
       "courier": "Shalom",
       "ciclo": "D1/X1",
       "nota": "Pidió otra fecha: de mañana, a partir del lunes nomás.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "39575",
-      "nombre": "Faustino",
-      "celular": "51963379407",
-      "producto": "AeroFly™ - Dron avión acrobático de combate",
-      "total": "S/119.90",
-      "destino": "Shalom · Quillabamba",
-      "pendiente": "Consulta pendiente",
-      "fecha": "2026-12-12",
-      "courier": "Shalom",
-      "ciclo": "D1/X1",
-      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "39573",
-      "nombre": "Fidel",
-      "celular": "51958093235",
-      "producto": "Regalo Inolvidable Rosa eterna y collar A mi hija x2",
-      "total": "S/199",
-      "destino": "Shalom · Chala",
-      "pendiente": "Aceptó adelanto · falta pago",
-      "fecha": "2026-12-12",
-      "courier": "Shalom",
-      "ciclo": "D1/X2",
-      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "39571",
-      "nombre": "Juan",
-      "celular": "51994643836",
-      "producto": "Cortina LED Inteligente NovaLux 3x3 metros",
-      "total": "S/249",
-      "destino": "Shalom · Barranca",
-      "pendiente": "Consulta pendiente",
-      "fecha": "2026-12-12",
-      "courier": "Shalom",
-      "ciclo": "D1/X1",
-      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
       "origen": "llamada"
     },
     {
