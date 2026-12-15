@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-14 20:26:35 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-14 20:39:33 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -558,6 +558,34 @@
     }
   ],
   "seguimiento": [
+    {
+      "pedido_id": "45674",
+      "nombre": "Francine",
+      "celular": "51936475524",
+      "producto": "un brazalete de cuero Nudo Infinito «A mi hijo», con grabado del nombre",
+      "total": "S/109",
+      "destino": "Contraentrega · Lima",
+      "pendiente": "Reprogramado",
+      "fecha": "2026-12-14",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X2",
+      "nota": "Pidió otra fecha: miércoles dieciséis de diciembre.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "45657",
+      "nombre": "Fernando",
+      "celular": "51952924535",
+      "producto": "un collar de proyección «Te amo» «A mi esposa» y un brazalete de cuero Nudo Infinito «A mi hijo»",
+      "total": "S/158",
+      "destino": "Contraentrega · Lima",
+      "pendiente": "Consulta pendiente",
+      "fecha": "2026-12-14",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X2",
+      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "45644",
       "nombre": "Elisabeth",
