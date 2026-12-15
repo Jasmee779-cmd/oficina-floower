@@ -1,22 +1,22 @@
 {
-  "generado_lima": "2026-12-15 18:30:27 Lima (UTC-5)",
-  "generado_unix": 1797377427,
+  "generado_lima": "2026-12-15 18:36:52 Lima (UTC-5)",
+  "generado_unix": 1797377812,
   "ultima_llamada": {
-    "id": "conv_5001m9y03pq4e2eavz0vbkz1a833",
-    "cliente": "Dina",
-    "pedido_id": "39618",
-    "fecha_hora_lima": "15/12/2026 6:20:26 pm",
-    "texto": "15/12/2026 6:20:26 pm Lima"
+    "id": "conv_9301m9y0pgwfec2v2te2ahaeq64p",
+    "cliente": "Ever",
+    "pedido_id": "39609",
+    "fecha_hora_lima": "15/12/2026 6:30:52 pm",
+    "texto": "15/12/2026 6:30:52 pm Lima"
   },
   "ultima_ronda": {
     "fecha": "15/12/2026",
     "inicio_lima": "6:13:55 pm",
-    "fin_lima": "6:20:26 pm",
-    "llamadas": 13,
-    "texto": "15/12/2026 6:13–6:20 pm Lima · 13 llamadas"
+    "fin_lima": "6:30:52 pm",
+    "llamadas": 14,
+    "texto": "15/12/2026 6:13–6:30 pm Lima · 14 llamadas"
   },
   "conteos": {
-    "llamadas": 1121,
+    "llamadas": 1122,
     "confirmados": 37,
     "seguimiento": 39,
     "cola": 59
@@ -45,44 +45,44 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 16.85,
-    "saldo_nota": "En vivo desde Twilio · saldo al 15/12/2026 6:30 p. m. Lima",
+    "saldo_usd": 16.77,
+    "saldo_nota": "En vivo desde Twilio · saldo al 15/12/2026 6:36 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-15 18:30:06 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-15 18:36:31 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-15",
     "hoy": {
-      "total": 15,
-      "conectables": 15,
+      "total": 16,
+      "conectables": 16,
       "confirmadas": 1,
       "reprogramadas": 0,
       "canceladas": 0,
-      "no_contesta": 14,
+      "no_contesta": 15,
       "errores": 0,
-      "tasa_confirmacion_pct": 7,
+      "tasa_confirmacion_pct": 6,
       "monto_confirmado": 469.0
     },
     "semana": {
-      "total": 663,
-      "conectables": 596,
+      "total": 664,
+      "conectables": 597,
       "confirmadas": 51,
       "reprogramadas": 9,
       "canceladas": 10,
-      "no_contesta": 500,
+      "no_contesta": 501,
       "errores": 67,
       "tasa_confirmacion_pct": 9,
       "monto_confirmado": 8550.5
     },
     "total_historico": {
-      "total": 1121,
-      "conectables": 1025,
+      "total": 1122,
+      "conectables": 1026,
       "confirmadas": 73,
       "reprogramadas": 13,
       "canceladas": 18,
-      "no_contesta": 881,
+      "no_contesta": 882,
       "errores": 96,
       "tasa_confirmacion_pct": 7,
       "monto_confirmado": 12430.3
@@ -311,17 +311,17 @@
       "pedido_id": "39609",
       "cliente": "Ever",
       "celular": "+51981126706",
-      "producto": "una cortina LED inteligente NovaLux de 3 por 3 metros",
+      "producto": "Cortina LED Inteligente NovaLux de 3 por 3 metros",
       "monto_texto": "S/249",
-      "fecha_entrega": "mañana martes 15 de diciembre",
+      "fecha_entrega": "mañana miércoles 16 de diciembre",
       "courier": "Contraentrega",
       "envio_texto": "Contraentrega · Callao",
-      "ciclo": "D1/X1",
-      "proximo": "D2 · Ronda 1",
-      "ultima_llamada": "14/12/2026 9:10:51 pm",
+      "ciclo": "D2/X2",
+      "proximo": "D2 · Ronda 2",
+      "ultima_llamada": "15/12/2026 6:30:52 pm",
       "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D2 · Ronda 1",
-      "_conv": "conv_6101m9vqf0ypfdnsrvrrp4axjfw1"
+      "estado": "Pendiente · D2 · Ronda 2",
+      "_conv": "conv_9301m9y0pgwfec2v2te2ahaeq64p"
     },
     {
       "pedido_id": "39610",
@@ -1045,6 +1045,65 @@
     }
   ],
   "llamadas": [
+    {
+      "id": "conv_9301m9y0pgwfec2v2te2ahaeq64p",
+      "fecha_unix": 1797377452,
+      "fecha_iso": "2026-12-15",
+      "fecha_corta": "15/12/2026",
+      "hora_lima": "6:30:52 pm",
+      "fecha_hora_lima": "15/12/2026 6:30:52 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Ever",
+      "celular": "+51981126706",
+      "celular_digits": "51981126706",
+      "celular_mask": "+51 981 *** 706",
+      "celular_ult4": "6706",
+      "pedido_id": "39609",
+      "producto": "Cortina LED Inteligente NovaLux de 3 por 3 metros",
+      "monto_num": 249.0,
+      "monto_texto": "S/249",
+      "direccion": "Municipalidad Provincial del Callao",
+      "fecha_entrega": "mañana miércoles 16 de diciembre",
+      "ciudad": "Callao",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Callao",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 4,
+      "duracion_texto": "4 s",
+      "resumen": "El agente inició la conversación y el usuario informó que la llamada fue al buzón de voz del número marcado.",
+      "titulo": "Buzón de voz",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0056,
+      "audio_url": "audio/conv_9301m9y0pgwfec2v2te2ahaeq64p.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "El buzón de voz del número al que está llam"
+        }
+      ],
+      "ciclo_dia": 2,
+      "ciclo_x": 2,
+      "courier": "Contraentrega",
+      "categoria": "BUZÓN DE VOZ"
+    },
     {
       "id": "conv_5001m9y03pq4e2eavz0vbkz1a833",
       "fecha_unix": 1797376826,
