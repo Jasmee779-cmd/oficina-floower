@@ -7,9 +7,9 @@
  },
  {
   "id": "ali",
-  "estado": "trabajando",
-  "tarea": "Recaudo Aliclik 14/12",
-  "ts": "2026-12-14T20:36:19-05:00"
+  "estado": "bloqueado",
+  "tarea": "Esperando eleccion de producto",
+  "ts": "2026-12-14T20:38:59-05:00"
  },
  {
   "id": "ali2",
