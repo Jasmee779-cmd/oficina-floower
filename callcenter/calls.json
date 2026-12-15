@@ -1,6 +1,6 @@
 {
-  "generado_lima": "2026-12-15 18:21:13 Lima (UTC-5)",
-  "generado_unix": 1797376873,
+  "generado_lima": "2026-12-15 18:30:27 Lima (UTC-5)",
+  "generado_unix": 1797377427,
   "ultima_llamada": {
     "id": "conv_5001m9y03pq4e2eavz0vbkz1a833",
     "cliente": "Dina",
@@ -46,9 +46,9 @@
   "twilio": {
     "numero_salida": "+51 928 416 727",
     "saldo_usd": 16.85,
-    "saldo_nota": "En vivo desde Twilio · saldo al 15/12/2026 6:20 p. m. Lima",
+    "saldo_nota": "En vivo desde Twilio · saldo al 15/12/2026 6:30 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-15 18:20:33 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-15 18:30:06 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
