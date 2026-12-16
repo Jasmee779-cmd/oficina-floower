@@ -1,23 +1,23 @@
 {
-  "generado_lima": "2026-12-15 20:37:04 Lima (UTC-5)",
-  "generado_unix": 1797385024,
+  "generado_lima": "2026-12-15 20:46:41 Lima (UTC-5)",
+  "generado_unix": 1797385601,
   "ultima_llamada": {
-    "id": "conv_2601m9y4rzzgf38r6qemzz1np776",
-    "cliente": "Ever",
-    "pedido_id": "39609",
-    "fecha_hora_lima": "15/12/2026 7:41:58 pm",
-    "texto": "15/12/2026 7:41:58 pm Lima"
+    "id": "conv_1801m9y89wpmfv7s5wsr36x32x5v",
+    "cliente": "Eliseo",
+    "pedido_id": "39619",
+    "fecha_hora_lima": "15/12/2026 8:43:51 pm",
+    "texto": "15/12/2026 8:43:51 pm Lima"
   },
   "ultima_ronda": {
     "fecha": "15/12/2026",
-    "inicio_lima": "7:40:41 pm",
-    "fin_lima": "7:41:58 pm",
-    "llamadas": 12,
-    "texto": "15/12/2026 7:40–7:41 pm Lima · 12 llamadas"
+    "inicio_lima": "8:43:51 pm",
+    "fin_lima": "8:43:51 pm",
+    "llamadas": 1,
+    "texto": "15/12/2026 8:43–8:43 pm Lima · 1 llamada"
   },
   "conteos": {
-    "llamadas": 1147,
-    "confirmados": 37,
+    "llamadas": 1148,
+    "confirmados": 38,
     "seguimiento": 39,
     "cola": 59
   },
@@ -45,47 +45,47 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 15.52,
-    "saldo_nota": "En vivo desde Twilio · saldo al 15/12/2026 8:36 p. m. Lima",
+    "saldo_usd": 15.36,
+    "saldo_nota": "En vivo desde Twilio · saldo al 15/12/2026 8:46 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-15 20:36:45 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-15 20:46:16 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-15",
     "hoy": {
-      "total": 41,
-      "conectables": 41,
-      "confirmadas": 1,
+      "total": 42,
+      "conectables": 42,
+      "confirmadas": 2,
       "reprogramadas": 0,
       "canceladas": 0,
       "no_contesta": 40,
       "errores": 0,
-      "tasa_confirmacion_pct": 2,
-      "monto_confirmado": 469.0
+      "tasa_confirmacion_pct": 5,
+      "monto_confirmado": 938.0
     },
     "semana": {
-      "total": 689,
-      "conectables": 622,
-      "confirmadas": 51,
+      "total": 690,
+      "conectables": 623,
+      "confirmadas": 52,
       "reprogramadas": 9,
       "canceladas": 10,
       "no_contesta": 526,
       "errores": 67,
       "tasa_confirmacion_pct": 8,
-      "monto_confirmado": 8550.5
+      "monto_confirmado": 9019.5
     },
     "total_historico": {
-      "total": 1147,
-      "conectables": 1051,
-      "confirmadas": 73,
+      "total": 1148,
+      "conectables": 1052,
+      "confirmadas": 74,
       "reprogramadas": 13,
       "canceladas": 18,
       "no_contesta": 907,
       "errores": 96,
       "tasa_confirmacion_pct": 7,
-      "monto_confirmado": 12430.3
+      "monto_confirmado": 12899.3
     }
   },
   "confirmados_extra": {
@@ -1045,6 +1045,170 @@
     }
   ],
   "llamadas": [
+    {
+      "id": "conv_1801m9y89wpmfv7s5wsr36x32x5v",
+      "fecha_unix": 1797385431,
+      "fecha_iso": "2026-12-15",
+      "fecha_corta": "15/12/2026",
+      "hora_lima": "8:43:51 pm",
+      "fecha_hora_lima": "15/12/2026 8:43:51 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Eliseo",
+      "celular": "+51973314195",
+      "celular_digits": "51973314195",
+      "celular_mask": "+51 973 *** 195",
+      "celular_ult4": "4195",
+      "pedido_id": "39619",
+      "producto": "dos Cortinas LED Inteligentes NovaLux de 3 por 3 metros",
+      "monto_num": 469.0,
+      "monto_texto": "S/469",
+      "direccion": "Avenida Arequipa, esquina con la clínica Ricso, Lince",
+      "fecha_entrega": "mañana miércoles 16 de diciembre",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 80,
+      "duracion_texto": "1 min 20 s",
+      "resumen": "El agente llamó para confirmar un pedido de dos Cortinas LED Inteligentes NovaLux de 3x3 metros para Lima. El usuario confirmó el pedido y el precio de 469 soles. El agente detalló los beneficios del producto y confirmó la dirección de entrega en Avenida Arequipa, Lince. El usuario validó los datos y el agente indicó que el motorizado se contactaría por WhatsApp para coordinar la entrega. La conversación concluyó con despedidas mutuas.",
+      "titulo": "Confirmar pedido cortinas LED",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.1482,
+      "audio_url": "audio/conv_1801m9y89wpmfv7s5wsr36x32x5v.mp3",
+      "transcripcion": [
+        {
+          "segundo": 1,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 6,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 8,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido de las dos Cortinas LED Inteligentes NovaLux de 3 por 3 metros para Lima, ¿correcto?"
+        },
+        {
+          "segundo": 17,
+          "rol": "cliente",
+          "texto": "Sí. ¿Cuánto están rehábilitas las cortinas?"
+        },
+        {
+          "segundo": 21,
+          "rol": "agente",
+          "texto": "El total por las dos cortinas es de cuatrocientos sesenta y nueve soles. Beneficios si preguntan: trae un control y una aplicación con la que se configuran hasta 100 figuras distintas. ¿Me confirma si los datos de entrega son correctos? La dirección es Avenida Arequipa, esquina con la clínica Ricso, Lince, y la referencia es Antes del Plaza Vea de Lince, en el distrito de Lince."
+        },
+        {
+          "segundo": 50,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 51,
+          "rol": "agente",
+          "texto": "Perfecto. Esté pendiente a su celular, el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias, Eliseo. Que tenga un..."
+        },
+        {
+          "segundo": 59,
+          "rol": "cliente",
+          "texto": "Gracias. Bye."
+        },
+        {
+          "segundo": 61,
+          "rol": "agente",
+          "texto": "Que tenga un excelente día.\n\n(Espero cinco segundos..."
+        },
+        {
+          "segundo": 61,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 65,
+          "rol": "sistema",
+          "texto": "[end_call: Llamada finalizada]"
+        },
+        {
+          "segundo": 64,
+          "rol": "cliente",
+          "texto": "Gracias."
+        },
+        {
+          "segundo": 65,
+          "rol": "agente",
+          "texto": "De nada. Que tenga un excelente día.\n\n(Espero cinco segundos...)"
+        },
+        {
+          "segundo": 65,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 71,
+          "rol": "sistema",
+          "texto": "[end_call: Llamada finalizada]"
+        },
+        {
+          "segundo": 70,
+          "rol": "cliente",
+          "texto": "Gracias."
+        },
+        {
+          "segundo": 71,
+          "rol": "agente",
+          "texto": "De nada..."
+        },
+        {
+          "segundo": 72,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 76,
+          "rol": "sistema",
+          "texto": "[end_call: Llamada finalizada]"
+        },
+        {
+          "segundo": 72,
+          "rol": "cliente",
+          "texto": "De nada."
+        },
+        {
+          "segundo": 73,
+          "rol": "agente",
+          "texto": "Que tenga un excelente día.\n\n(Espero cinco segundos...)"
+        },
+        {
+          "segundo": 73,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 79,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió y esperé más de cinco segundos en silencio.]"
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 1,
+      "courier": "Contraentrega",
+      "categoria": "CONFIRMADO"
+    },
     {
       "id": "conv_2601m9y4rzzgf38r6qemzz1np776",
       "fecha_unix": 1797381718,

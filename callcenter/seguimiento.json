@@ -1,7 +1,22 @@
 {
-  "actualizado_lima": "2026-12-15 20:37:04 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-15 20:46:41 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
+    {
+      "pedido_id": "39619",
+      "nombre": "Eliseo",
+      "celular": "51973314195",
+      "producto": "dos Cortinas LED Inteligentes NovaLux de 3 por 3 metros",
+      "total": "S/469",
+      "destino": "Avenida Arequipa, esquina con la clínica Ricso, Lince",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-15",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X1",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "45648",
       "nombre": "Cirilo",
