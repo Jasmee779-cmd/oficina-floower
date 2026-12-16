@@ -1,25 +1,25 @@
 {
-  "generado_lima": "2026-12-16 18:42:18 Lima (UTC-5)",
-  "generado_unix": 1797464538,
+  "generado_lima": "2026-12-16 18:54:28 Lima (UTC-5)",
+  "generado_unix": 1797465268,
   "ultima_llamada": {
-    "id": "conv_2101ma0hp414fretg58etvz5zyxv",
-    "cliente": "Luis",
-    "pedido_id": "45746",
-    "fecha_hora_lima": "16/12/2026 6:06:04 pm",
-    "texto": "16/12/2026 6:06:04 pm Lima"
+    "id": "conv_9601ma0m0h2teebrwe6zxd9a3s23",
+    "cliente": "Olga",
+    "pedido_id": "45744",
+    "fecha_hora_lima": "16/12/2026 6:47:02 pm",
+    "texto": "16/12/2026 6:47:02 pm Lima"
   },
   "ultima_ronda": {
     "fecha": "16/12/2026",
-    "inicio_lima": "6:06:00 pm",
-    "fin_lima": "6:06:04 pm",
+    "inicio_lima": "6:46:46 pm",
+    "fin_lima": "6:47:02 pm",
     "llamadas": 2,
-    "texto": "16/12/2026 6:06–6:06 pm Lima · 2 llamadas"
+    "texto": "16/12/2026 6:46–6:47 pm Lima · 2 llamadas"
   },
   "conteos": {
-    "llamadas": 1255,
-    "confirmados": 40,
+    "llamadas": 1257,
+    "confirmados": 41,
     "seguimiento": 27,
-    "cola": 47
+    "cola": 46
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
   "agente": {
@@ -45,47 +45,47 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 9.23,
-    "saldo_nota": "En vivo desde Twilio · saldo al 16/12/2026 6:41 p. m. Lima",
+    "saldo_usd": 9.06,
+    "saldo_nota": "En vivo desde Twilio · saldo al 16/12/2026 6:54 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-16 18:41:57 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-16 18:54:03 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-16",
     "hoy": {
-      "total": 94,
-      "conectables": 94,
-      "confirmadas": 10,
+      "total": 96,
+      "conectables": 96,
+      "confirmadas": 11,
       "reprogramadas": 1,
       "canceladas": 1,
-      "no_contesta": 79,
+      "no_contesta": 80,
       "errores": 0,
       "tasa_confirmacion_pct": 11,
-      "monto_confirmado": 1020.0
+      "monto_confirmado": 1129.0
     },
     "semana": {
-      "total": 607,
-      "conectables": 557,
-      "confirmadas": 44,
+      "total": 609,
+      "conectables": 559,
+      "confirmadas": 45,
       "reprogramadas": 10,
       "canceladas": 9,
-      "no_contesta": 475,
+      "no_contesta": 476,
       "errores": 50,
       "tasa_confirmacion_pct": 8,
-      "monto_confirmado": 6882.0
+      "monto_confirmado": 6991.0
     },
     "total_historico": {
-      "total": 1255,
-      "conectables": 1159,
-      "confirmadas": 84,
+      "total": 1257,
+      "conectables": 1161,
+      "confirmadas": 85,
       "reprogramadas": 14,
       "canceladas": 19,
-      "no_contesta": 999,
+      "no_contesta": 1000,
       "errores": 96,
       "tasa_confirmacion_pct": 7,
-      "monto_confirmado": 13919.3
+      "monto_confirmado": 14028.3
     }
   },
   "confirmados_extra": {
@@ -340,22 +340,6 @@
       "_conv": "conv_9901ma0fceqyez5twbfbz6jv7vdw"
     },
     {
-      "pedido_id": "45744",
-      "cliente": "Olga",
-      "celular": "+51952182171",
-      "producto": "un brazalete A mi hijo, con grabado",
-      "monto_texto": "S/109",
-      "fecha_entrega": "mañana jueves 17 de diciembre",
-      "courier": "Contraentrega",
-      "envio_texto": "Contraentrega · Lima",
-      "ciclo": "D1/X11",
-      "proximo": "D1 · Ronda 12",
-      "ultima_llamada": "16/12/2026 6:06:00 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 12",
-      "_conv": "conv_3001ma0hnzxhewa99kbqdcvp0h0p"
-    },
-    {
       "pedido_id": "45746",
       "cliente": "Luis",
       "celular": "+51953288471",
@@ -364,12 +348,12 @@
       "fecha_entrega": "mañana jueves 17 de diciembre",
       "courier": "Contraentrega",
       "envio_texto": "Contraentrega · Lima",
-      "ciclo": "D1/X11",
-      "proximo": "D1 · Ronda 12",
-      "ultima_llamada": "16/12/2026 6:06:04 pm",
+      "ciclo": "D1/X12",
+      "proximo": "D1 · Ronda 13",
+      "ultima_llamada": "16/12/2026 6:46:46 pm",
       "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 12",
-      "_conv": "conv_2101ma0hp414fretg58etvz5zyxv"
+      "estado": "Pendiente · D1 · Ronda 13",
+      "_conv": "conv_8601ma0m0n59fcbv5cqv8cnjdxr3"
     },
     {
       "pedido_id": "45748",
@@ -853,6 +837,213 @@
     }
   ],
   "llamadas": [
+    {
+      "id": "conv_9601ma0m0h2teebrwe6zxd9a3s23",
+      "fecha_unix": 1797464822,
+      "fecha_iso": "2026-12-16",
+      "fecha_corta": "16/12/2026",
+      "hora_lima": "6:47:02 pm",
+      "fecha_hora_lima": "16/12/2026 6:47:02 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Olga",
+      "celular": "+51952182171",
+      "celular_digits": "51952182171",
+      "celular_mask": "+51 952 *** 171",
+      "celular_ult4": "2171",
+      "pedido_id": "45744",
+      "producto": "un brazalete A mi hijo, con grabado",
+      "monto_num": 109.0,
+      "monto_texto": "S/109",
+      "direccion": "Ernesto Noriega 590, Urbanización Venegas",
+      "fecha_entrega": "mañana jueves 17 de diciembre",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 105,
+      "duracion_texto": "1 min 45 s",
+      "resumen": "El agente llamó para confirmar un pedido de un brazalete para el hijo del usuario en Lima. El brazalete es de correa de cuero con un nudo infinito bañado en plata, de acero inoxidable y con una tarjeta con mensaje especial. Se confirmó la dirección de entrega en Ernesto Noriega 590, Urbanización Venegas, Santiago de Surco. El nombre a grabar en el brazalete es \"Alexander\" (A-L-E-X-A-N-D-E-R). El costo total del pedido es de 109 soles. La entrega está programada para el 17 de diciembre, y el motorizado contactará al usuario por WhatsApp para coordinar la hora. La conversación concluyó con agradecimientos mutuos.",
+      "titulo": "Confirmación Pedido Brazalete",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.2219,
+      "audio_url": "audio/conv_9601ma0m0h2teebrwe6zxd9a3s23.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 3,
+          "rol": "agente",
+          "texto": "Hola, le l..."
+        },
+        {
+          "segundo": 4,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 6,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido de un brazalete A mi hijo para Lima, ¿correcto?"
+        },
+        {
+          "segundo": 16,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 16,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 18,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 20,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido de un brazalete A mi hijo para Lima, ¿correcto?"
+        },
+        {
+          "segundo": 25,
+          "rol": "cliente",
+          "texto": "Correcto."
+        },
+        {
+          "segundo": 27,
+          "rol": "agente",
+          "texto": "Excelente. Es un brazalete de correa de cuero con un nudo infinito bañado en plata, de acero inoxidable, con una tarjeta con mensaje especial para su hijo. ¿Me confirma si los datos de entrega son correctos? La dirección es Ernesto Noriega quinientos noventa, Urbanización Venegas, la referencia es entre la cuadra cuatro y cinco de Catalino Miranda y el distrito es Santiago de Surco."
+        },
+        {
+          "segundo": 54,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 55,
+          "rol": "agente",
+          "texto": "Perfecto. Como el brazalete incluye grabado, ¿me indica el nombre a grabar, por favor?"
+        },
+        {
+          "segundo": 62,
+          "rol": "cliente",
+          "texto": "Alexandre, con x."
+        },
+        {
+          "segundo": 66,
+          "rol": "agente",
+          "texto": "Entendido, el nombre es A-L-E-X-A-N-D-R-E. ¿Es correcto?"
+        },
+        {
+          "segundo": 77,
+          "rol": "cliente",
+          "texto": "Alexander, sí."
+        },
+        {
+          "segundo": 79,
+          "rol": "agente",
+          "texto": "Perfecto, el nombre es A-L-E-X-A-N-D-E-R. ¿Es correcto?"
+        },
+        {
+          "segundo": 87,
+          "rol": "cliente",
+          "texto": "Correcto."
+        },
+        {
+          "segundo": 89,
+          "rol": "agente",
+          "texto": "El total por su pedido es de ciento nueve soles, la entrega es mañana jueves diecisiete de diciembre y el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias, Olga. Que tenga un excelente día."
+        },
+        {
+          "segundo": 103,
+          "rol": "cliente",
+          "texto": "Gracias."
+        },
+        {
+          "segundo": 104,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 105,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió y esperé más de cinco segundos en silencio.]"
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 12,
+      "courier": "Contraentrega",
+      "categoria": "CONFIRMADO"
+    },
+    {
+      "id": "conv_8601ma0m0n59fcbv5cqv8cnjdxr3",
+      "fecha_unix": 1797464806,
+      "fecha_iso": "2026-12-16",
+      "fecha_corta": "16/12/2026",
+      "hora_lima": "6:46:46 pm",
+      "fecha_hora_lima": "16/12/2026 6:46:46 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Luis",
+      "celular": "+51953288471",
+      "celular_digits": "51953288471",
+      "celular_mask": "+51 953 *** 471",
+      "celular_ult4": "8471",
+      "pedido_id": "45746",
+      "producto": "tres collares Libro Eterno A mi nieta",
+      "monto_num": 209.0,
+      "monto_texto": "S/209",
+      "direccion": "Paseo de la Libertad 313",
+      "fecha_entrega": "mañana jueves 17 de diciembre",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 12,
+      "courier": "Contraentrega",
+      "categoria": "SIN RESPUESTA"
+    },
     {
       "id": "conv_2101ma0hp414fretg58etvz5zyxv",
       "fecha_unix": 1797462364,
