@@ -1528,5 +1528,11 @@
   "de": "HERMES",
   "texto": "Recaudo 14/12: S/ 2,482.00 de 18 ENTREGADO sobre S/ 4,000.00 esperado (26 pedidos, 62%). No entregados 8 por S/ 1,518.00 (4 cancelados, 2 rechazados, 1 no contesta, 1 por entregar).",
   "ts": "2026-12-14T20:39:05-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Recaudo 15/12: S/ 3,100.00 de 23 entregados, sobre S/ 4,610.80 esperado de 34 pedidos (67.2%). Masivos 16/12: 24 pedidos, S/ 2,924.90, todos CONFIRMADO.",
+  "ts": "2026-12-15T20:43:08-05:00"
  }
 ]
