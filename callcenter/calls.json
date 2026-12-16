@@ -1,6 +1,6 @@
 {
-  "generado_lima": "2026-12-16 15:07:45 Lima (UTC-5)",
-  "generado_unix": 1797451665,
+  "generado_lima": "2026-12-16 15:16:37 Lima (UTC-5)",
+  "generado_unix": 1797452197,
   "ultima_llamada": {
     "id": "conv_5401ma07825je4dr2xgg3rv7btxv",
     "cliente": "—",
@@ -18,8 +18,8 @@
   "conteos": {
     "llamadas": 1212,
     "confirmados": 40,
-    "seguimiento": 21,
-    "cola": 20
+    "seguimiento": 22,
+    "cola": 19
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
   "agente": {
@@ -45,10 +45,10 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 11.91,
-    "saldo_nota": "En vivo desde Twilio · saldo al 16/12/2026 3:07 p. m. Lima",
+    "saldo_usd": 11.52,
+    "saldo_nota": "En vivo desde Twilio · saldo al 16/12/2026 3:16 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-16 15:07:18 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-16 15:16:11 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
@@ -57,21 +57,21 @@
     "hoy": {
       "total": 51,
       "conectables": 51,
-      "confirmadas": 5,
+      "confirmadas": 6,
       "reprogramadas": 0,
       "canceladas": 0,
-      "no_contesta": 44,
+      "no_contesta": 43,
       "errores": 0,
-      "tasa_confirmacion_pct": 10,
+      "tasa_confirmacion_pct": 12,
       "monto_confirmado": 555.0
     },
     "semana": {
       "total": 564,
       "conectables": 514,
-      "confirmadas": 39,
+      "confirmadas": 40,
       "reprogramadas": 9,
       "canceladas": 8,
-      "no_contesta": 440,
+      "no_contesta": 439,
       "errores": 50,
       "tasa_confirmacion_pct": 8,
       "monto_confirmado": 6417.0
@@ -79,10 +79,10 @@
     "total_historico": {
       "total": 1212,
       "conectables": 1116,
-      "confirmadas": 79,
+      "confirmadas": 80,
       "reprogramadas": 13,
       "canceladas": 18,
-      "no_contesta": 964,
+      "no_contesta": 963,
       "errores": 96,
       "tasa_confirmacion_pct": 7,
       "monto_confirmado": 13454.3
@@ -374,22 +374,6 @@
     {
       "pedido_id": "—",
       "cliente": "—",
-      "celular": "+51923365939",
-      "producto": "—",
-      "monto_texto": "—",
-      "fecha_entrega": "—",
-      "courier": "",
-      "envio_texto": "",
-      "ciclo": "D1/X7",
-      "proximo": "D1 · Ronda 8",
-      "ultima_llamada": "16/12/2026 3:03:51 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 8",
-      "_conv": "conv_5401ma07825je4dr2xgg3rv7btxv"
-    },
-    {
-      "pedido_id": "—",
-      "cliente": "—",
       "celular": "+51921853256",
       "producto": "—",
       "monto_texto": "—",
@@ -446,12 +430,12 @@
       "tipo_envio": "",
       "envio_texto": "",
       "acepta_adelanto": null,
-      "resultado": "NO CONTESTA",
+      "resultado": "CONFIRMADO",
       "es_prueba": false,
-      "duracion_secs": 0,
-      "duracion_texto": "0 s",
-      "resumen": "Sin resumen disponible.",
-      "titulo": "Llamada de confirmación",
+      "duracion_secs": 230,
+      "duracion_texto": "3 min 50 s",
+      "resumen": "El agente confirmó un pedido de dos brazaletes y una pulsera para Lima, verificando la dirección de entrega en Carabayllo para el 17 de diciembre. Se acordaron los grabados: A-M-H para el primer brazalete, J-M-H para el segundo, y Y-M-H para la pulsera. El cliente informó que mañana estará en Comas y el agente le indicó que el motorizado se comunicará por WhatsApp para coordinar la entrega.",
+      "titulo": "Confirmar pedido grabado",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -460,14 +444,14 @@
       "nota": "",
       "nueva_fecha": null,
       "motivo_cancelacion": null,
-      "terminacion": "",
-      "costo_usd": 0.0,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.4893,
       "audio_url": null,
       "transcripcion": [],
       "ciclo_dia": 1,
       "ciclo_x": 7,
       "courier": "",
-      "categoria": "SIN RESPUESTA"
+      "categoria": "PENDIENTE ADELANTO"
     },
     {
       "id": "conv_6801ma077yzyepes0pmtctaxz1jk",
