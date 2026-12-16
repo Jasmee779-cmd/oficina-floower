@@ -1,6 +1,6 @@
 {
-  "generado_lima": "2026-12-15 20:46:41 Lima (UTC-5)",
-  "generado_unix": 1797385601,
+  "generado_lima": "2026-12-15 20:59:31 Lima (UTC-5)",
+  "generado_unix": 1797386371,
   "ultima_llamada": {
     "id": "conv_1801m9y89wpmfv7s5wsr36x32x5v",
     "cliente": "Eliseo",
@@ -46,9 +46,9 @@
   "twilio": {
     "numero_salida": "+51 928 416 727",
     "saldo_usd": 15.36,
-    "saldo_nota": "En vivo desde Twilio · saldo al 15/12/2026 8:46 p. m. Lima",
+    "saldo_nota": "En vivo desde Twilio · saldo al 15/12/2026 8:59 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-15 20:46:16 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-15 20:59:06 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
