@@ -7,9 +7,9 @@
  },
  {
   "id": "ali",
-  "estado": "trabajando",
-  "tarea": "Pedido casa James 6 AeroFly",
-  "ts": "2026-12-16T23:42:23-05:00"
+  "estado": "libre",
+  "tarea": "",
+  "ts": "2026-12-16T23:46:37-05:00"
  },
  {
   "id": "ali2",
