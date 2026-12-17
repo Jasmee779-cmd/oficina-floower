@@ -1,6 +1,6 @@
 {
-  "generado_lima": "2026-12-17 15:17:00 Lima (UTC-5)",
-  "generado_unix": 1797538620,
+  "generado_lima": "2026-12-17 15:31:11 Lima (UTC-5)",
+  "generado_unix": 1797539471,
   "ultima_llamada": {
     "id": "conv_7101ma2t6gyjfq9aj8d0rqw961y6",
     "cliente": "Pedro",
@@ -45,10 +45,10 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 5.6,
-    "saldo_nota": "En vivo desde Twilio · saldo al 17/12/2026 3:16 p. m. Lima",
+    "saldo_usd": 5.36,
+    "saldo_nota": "En vivo desde Twilio · saldo al 17/12/2026 3:30 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-17 15:16:20 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-17 15:30:47 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
@@ -787,7 +787,7 @@
       "duracion_secs": 163,
       "duracion_texto": "2 min 43 s",
       "resumen": "El agente contactó al usuario para confirmar un pedido de un collar \"Libro Eterno A mi nieta\" para Lima. Se aclaró que era un solo collar, no dos, y se confirmó la dirección de entrega en A.H. Virgen de Fátima, manzana U, lote 14, Los Olivos, con referencia entre Los Alisos y Universitaria, cuadra diez de Los Alisos. La entrega está programada para el 18 de diciembre durante el día. Hubo una confusión con el precio, el usuario indicó 99 soles en lugar de los 169 soles mencionados por el agente. El agente se comprometió a verificar el precio correcto y contactar al usuario por WhatsApp para coordinar los detalles finales.",
-      "titulo": "Llamada de confirmación",
+      "titulo": "Confirmación Pedido Collar",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
