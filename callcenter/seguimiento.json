@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-16 21:58:43 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-17 08:15:01 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -770,90 +770,6 @@
       "courier": "Shalom",
       "ciclo": "D2/X2",
       "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "45674",
-      "nombre": "Francine",
-      "celular": "51936475524",
-      "producto": "un brazalete de cuero Nudo Infinito «A mi hijo», con grabado del nombre",
-      "total": "S/109",
-      "destino": "Contraentrega · Lima",
-      "pendiente": "Reprogramado",
-      "fecha": "2026-12-14",
-      "courier": "Contraentrega",
-      "ciclo": "D1/X2",
-      "nota": "Pidió otra fecha: miércoles dieciséis de diciembre.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "45657",
-      "nombre": "Fernando",
-      "celular": "51952924535",
-      "producto": "un collar de proyección «Te amo» «A mi esposa» y un brazalete de cuero Nudo Infinito «A mi hijo»",
-      "total": "S/158",
-      "destino": "Contraentrega · Lima",
-      "pendiente": "Consulta pendiente",
-      "fecha": "2026-12-14",
-      "courier": "Contraentrega",
-      "ciclo": "D1/X2",
-      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "45644",
-      "nombre": "Elisabeth",
-      "celular": "51993689300",
-      "producto": "un brazalete de cuero Nudo Infinito «A mi hijo», con grabado del nombre",
-      "total": "S/109",
-      "destino": "Shalom · Cusco",
-      "pendiente": "Aceptó adelanto · falta pago",
-      "fecha": "2026-12-14",
-      "courier": "Shalom",
-      "ciclo": "D1/X2",
-      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "45607",
-      "nombre": "Robert",
-      "celular": "51983015039",
-      "producto": "un brazalete de cuero Nudo Infinito «A mi hijo» con grabado del nombre y una pulsera Corazón Infinito «A mi hija»",
-      "total": "S/168",
-      "destino": "Shalom · Tarapoto",
-      "pendiente": "Aceptó adelanto · falta pago",
-      "fecha": "2026-12-14",
-      "courier": "Shalom",
-      "ciclo": "D1/X1",
-      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "39598",
-      "nombre": "Bernardo",
-      "celular": "51957134829",
-      "producto": "dos cortinas LED inteligentes NovaLux de 3 por 3 metros",
-      "total": "S/469",
-      "destino": "Shalom",
-      "pendiente": "Aceptó adelanto · falta pago",
-      "fecha": "2026-12-14",
-      "courier": "Shalom",
-      "ciclo": "D1/X1",
-      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "39593",
-      "nombre": "Marcelino",
-      "celular": "51901132655",
-      "producto": "un kit de antena digital HD con decodificador TV Libre",
-      "total": "S/119",
-      "destino": "Agencia (adelanto) · Desaguadero",
-      "pendiente": "Aceptó adelanto · falta pago",
-      "fecha": "2026-12-14",
-      "courier": "Shalom",
-      "ciclo": "D2/X2",
-      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante. Promete pagar: mañana.",
       "origen": "llamada"
     },
     {
