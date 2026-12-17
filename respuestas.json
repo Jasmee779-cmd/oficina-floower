@@ -1534,5 +1534,11 @@
   "de": "HERMES",
   "texto": "Recaudo 15/12: S/ 3,100.00 de 23 entregados, sobre S/ 4,610.80 esperado de 34 pedidos (67.2%). Masivos 16/12: 24 pedidos, S/ 2,924.90, todos CONFIRMADO.",
   "ts": "2026-12-15T20:43:08-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Recaudo 16/12: S/ 3,352.00 de S/ 3,620.00 (92.6%). Entregados 25 de 28; 2 cancelados (S/ 199) y 1 no contesta (S/ 69).",
+  "ts": "2026-12-16T20:40:17-05:00"
  }
 ]
