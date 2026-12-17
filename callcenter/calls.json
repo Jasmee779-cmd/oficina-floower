@@ -1,6 +1,6 @@
 {
-  "generado_lima": "2026-12-17 09:13:56 Lima (UTC-5)",
-  "generado_unix": 1797516836,
+  "generado_lima": "2026-12-17 09:21:13 Lima (UTC-5)",
+  "generado_unix": 1797517273,
   "ultima_llamada": {
     "id": "conv_2601ma25ey9jeyrbdaxcrdmdja0w",
     "cliente": "Brígida",
@@ -45,10 +45,10 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 8.73,
-    "saldo_nota": "En vivo desde Twilio · saldo al 17/12/2026 9:13 a. m. Lima",
+    "saldo_usd": 8.49,
+    "saldo_nota": "En vivo desde Twilio · saldo al 17/12/2026 9:20 a. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-17 09:13:20 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-17 09:20:50 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
@@ -739,7 +739,7 @@
       "duracion_secs": 133,
       "duracion_texto": "2 min 13 s",
       "resumen": "El agente contactó a Brígida Quispe Huiz (DNI 02429221) para confirmar un pedido de tres brazaletes para su hijo en Juliaca. Los brazaletes son de correa de cuero con nudo infinito bañado en plata, acero inoxidable y una tarjeta con mensaje especial. La usuaria solicitó que el envío, a través de la agencia Shalom, se dirija a la sucursal cercana a la Avenida Huancané, lo cual el agente confirmará por WhatsApp. El pago requiere un adelanto de veinte soles, con el saldo restante al recoger el pedido. El agente enviará los números de cuenta por WhatsApp para el adelanto, y la entrega se estima en 24 a 48 horas.",
-      "titulo": "Llamada de confirmación",
+      "titulo": "Confirmación Pedido Brazaletes",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
