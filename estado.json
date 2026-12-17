@@ -7,9 +7,9 @@
  },
  {
   "id": "ali",
-  "estado": "trabajando",
-  "tarea": "Pedido Aliclik Katty Gonzales",
-  "ts": "2026-12-17T00:01:09-05:00"
+  "estado": "libre",
+  "tarea": "",
+  "ts": "2026-12-17T00:05:38-05:00"
  },
  {
   "id": "ali2",
