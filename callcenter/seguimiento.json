@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-17 08:58:32 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-17 09:13:56 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -618,6 +618,20 @@
     }
   ],
   "seguimiento": [
+    {
+      "pedido_id": "45830",
+      "nombre": "Brígida",
+      "celular": "51951623550",
+      "producto": "tres brazaletes A mi hijo",
+      "total": "S/199",
+      "destino": "Shalom · Juliaca",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-17",
+      "courier": "Shalom",
+      "ciclo": "D1/X1",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "45783",
       "nombre": "Dalila",
