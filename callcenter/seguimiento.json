@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-18 17:32:11 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-18 17:44:16 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -14,6 +14,21 @@
       "fecha": "2026-12-18",
       "courier": "Contraentrega",
       "ciclo": "D1/X4",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "45827",
+      "nombre": "Héctor",
+      "celular": "51996340412",
+      "producto": "un collar Libro Eterno A mi nieta",
+      "total": "S/99",
+      "destino": "Calle Augusto Durand 2502",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-18",
+      "courier": "Contraentrega",
+      "ciclo": "D2/X3",
       "nota": "Confirmó contraentrega por llamada de Sofía.",
       "origen": "llamada"
     },
