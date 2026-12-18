@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-17 22:01:54 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-18 08:11:44 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -797,20 +797,6 @@
       "fecha": "2026-12-16",
       "courier": "",
       "ciclo": "D1/X7",
-      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "39601",
-      "nombre": "Luis",
-      "celular": "51961875128",
-      "producto": "dos cortinas LED inteligentes NovaLux de 3 por 3 metros",
-      "total": "S/469",
-      "destino": "Shalom · Arequipa",
-      "pendiente": "Aceptó adelanto · falta pago",
-      "fecha": "2026-12-15",
-      "courier": "Shalom",
-      "ciclo": "D2/X2",
       "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
       "origen": "llamada"
     },
