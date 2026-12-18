@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-18 11:28:21 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-18 11:42:11 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -619,6 +619,20 @@
   ],
   "seguimiento": [
     {
+      "pedido_id": "45916",
+      "nombre": "Eiser",
+      "celular": "51996172939",
+      "producto": "un collar Corazón Grabado Para mi esposa, con dedicatoria personalizada",
+      "total": "S/109",
+      "destino": "Contraentrega · Lima",
+      "pendiente": "Reprogramado",
+      "fecha": "2026-12-18",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X7",
+      "nota": "Pidió otra fecha: lunes veintiuno de diciembre.",
+      "origen": "llamada"
+    },
+    {
       "pedido_id": "45912",
       "nombre": "Leslie",
       "celular": "51969183110",
@@ -656,8 +670,22 @@
       "pendiente": "Consulta pendiente",
       "fecha": "2026-12-18",
       "courier": "Shalom",
-      "ciclo": "D1/X6",
+      "ciclo": "D1/X7",
       "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "",
+      "nombre": "—",
+      "celular": "51999457139",
+      "producto": "—",
+      "total": "—",
+      "destino": "—",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-18",
+      "courier": "",
+      "ciclo": "D1/X4",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
       "origen": "llamada"
     },
     {
