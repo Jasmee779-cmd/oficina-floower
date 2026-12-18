@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-18 10:35:09 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-18 10:45:38 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -618,6 +618,34 @@
     }
   ],
   "seguimiento": [
+    {
+      "pedido_id": "45912",
+      "nombre": "Leslie",
+      "celular": "51969183110",
+      "producto": "un brazalete A mi hijo",
+      "total": "S/99",
+      "destino": "Contraentrega · Lima",
+      "pendiente": "Reprogramado",
+      "fecha": "2026-12-18",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X2",
+      "nota": "Pidió otra fecha: dentro de una horita.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "45910",
+      "nombre": "Natalia",
+      "celular": "51959173091",
+      "producto": "un brazalete A mi hijo y una pulsera A mi hija, con grabado en el brazalete",
+      "total": "S/168",
+      "destino": "Shalom · Camaná",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-18",
+      "courier": "Shalom",
+      "ciclo": "D1/X2",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "45855",
       "nombre": "Anabel",
