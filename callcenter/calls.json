@@ -1,6 +1,6 @@
 {
-  "generado_lima": "2026-12-18 09:24:32 Lima (UTC-5)",
-  "generado_unix": 1797603872,
+  "generado_lima": "2026-12-18 09:30:48 Lima (UTC-5)",
+  "generado_unix": 1797604248,
   "ultima_llamada": {
     "id": "conv_7801ma3ey98bejvb8an98r9nz6mw",
     "cliente": "Lourdes",
@@ -46,9 +46,9 @@
   "twilio": {
     "numero_salida": "+51 928 416 727",
     "saldo_usd": 4.13,
-    "saldo_nota": "En vivo desde Twilio · saldo al 18/12/2026 9:24 a. m. Lima",
+    "saldo_nota": "En vivo desde Twilio · saldo al 18/12/2026 9:30 a. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-18 09:24:07 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-18 09:30:21 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
