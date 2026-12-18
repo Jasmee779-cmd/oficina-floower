@@ -1540,5 +1540,11 @@
   "de": "HERMES",
   "texto": "Recaudo 16/12: S/ 3,352.00 de S/ 3,620.00 (92.6%). Entregados 25 de 28; 2 cancelados (S/ 199) y 1 no contesta (S/ 69).",
   "ts": "2026-12-16T20:40:17-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Masivos 18/12 confirmados: 30/30 en Aliclik por S/ 4,498.80, 0 errores.",
+  "ts": "2026-12-17T19:39:54-05:00"
  }
 ]
