@@ -1,6 +1,6 @@
 {
-  "generado_lima": "2026-12-17 19:51:06 Lima (UTC-5)",
-  "generado_unix": 1797555066,
+  "generado_lima": "2026-12-17 20:02:55 Lima (UTC-5)",
+  "generado_unix": 1797555775,
   "ultima_llamada": {
     "id": "conv_2901ma2zs9smfdzr3y0v3vydfnmz",
     "cliente": "Guissela",
@@ -46,9 +46,9 @@
   "twilio": {
     "numero_salida": "+51 928 416 727",
     "saldo_usd": 4.79,
-    "saldo_nota": "En vivo desde Twilio · saldo al 17/12/2026 7:50 p. m. Lima",
+    "saldo_nota": "En vivo desde Twilio · saldo al 17/12/2026 8:02 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-17 19:50:38 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-17 20:02:29 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
