@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-18 11:18:48 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-18 11:28:21 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -644,6 +644,20 @@
       "courier": "Shalom",
       "ciclo": "D1/X2",
       "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "45909",
+      "nombre": "Teresa",
+      "celular": "51982705761",
+      "producto": "dos collares Libro Eterno A mi nieta",
+      "total": "S/169",
+      "destino": "Shalom · Puerto Maldonado",
+      "pendiente": "Consulta pendiente",
+      "fecha": "2026-12-18",
+      "courier": "Shalom",
+      "ciclo": "D1/X6",
+      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
       "origen": "llamada"
     },
     {
