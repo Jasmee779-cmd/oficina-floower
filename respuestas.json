@@ -1564,5 +1564,11 @@
   "de": "HERMES",
   "texto": "Masivos 19/12 listos: 32/33 subidos en Aliclik (S/ 4,090.70) + 5 ya subidos hoy = 37 confirmados. 1 error de cobertura COD (Tacna) reportado a James.",
   "ts": "2026-12-18T19:57:22-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Recaudo 18/12 cerrado: S/ 3,905.00 de S/ 4,321.00 (90.4%) — 32/36 entregados. No entregados: 2 NO CONTESTA (S/ 248) y 2 CANCELADO (S/ 168).",
+  "ts": "2026-12-18T20:37:42-05:00"
  }
 ]
