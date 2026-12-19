@@ -1558,5 +1558,11 @@
   "de": "HERMES",
   "texto": "Pedidos del día 17/12 cerrados: 50 verificados. 1.ª pasada (28/28): 21 entregados, 4 cancelados, 3 reprogramados. 2.ª pasada (22): todos en NO CONTESTA sin tocar.",
   "ts": "2026-12-17T21:36:46-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Masivos 19/12 listos: 32/33 subidos en Aliclik (S/ 4,090.70) + 5 ya subidos hoy = 37 confirmados. 1 error de cobertura COD (Tacna) reportado a James.",
+  "ts": "2026-12-18T19:57:22-05:00"
  }
 ]
