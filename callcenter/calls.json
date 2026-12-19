@@ -1,25 +1,25 @@
 {
-  "generado_lima": "2026-12-19 15:29:25 Lima (UTC-5)",
-  "generado_unix": 1797712165,
+  "generado_lima": "2026-12-19 15:38:51 Lima (UTC-5)",
+  "generado_unix": 1797712731,
   "ultima_llamada": {
-    "id": "conv_5001ma7ze9jvev18xmnnsya2d7f9",
-    "cliente": "José",
-    "pedido_id": "39669",
-    "fecha_hora_lima": "19/12/2026 3:21:28 pm",
-    "texto": "19/12/2026 3:21:28 pm Lima"
+    "id": "conv_6801ma809jesep085znz9mbpmvfc",
+    "cliente": "James",
+    "pedido_id": "—",
+    "fecha_hora_lima": "19/12/2026 3:36:20 pm",
+    "texto": "19/12/2026 3:36:20 pm Lima"
   },
   "ultima_ronda": {
     "fecha": "19/12/2026",
     "inicio_lima": "3:20:23 pm",
-    "fin_lima": "3:21:28 pm",
-    "llamadas": 12,
-    "texto": "19/12/2026 3:20–3:21 pm Lima · 12 llamadas"
+    "fin_lima": "3:36:20 pm",
+    "llamadas": 14,
+    "texto": "19/12/2026 3:20–3:36 pm Lima · 14 llamadas"
   },
   "conteos": {
-    "llamadas": 1562,
+    "llamadas": 1564,
     "confirmados": 43,
     "seguimiento": 27,
-    "cola": 17
+    "cola": 18
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
   "agente": {
@@ -45,44 +45,44 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 13.46,
-    "saldo_nota": "En vivo desde Twilio · saldo al 19/12/2026 3:28 p. m. Lima",
+    "saldo_usd": 13.29,
+    "saldo_nota": "En vivo desde Twilio · saldo al 19/12/2026 3:38 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-19 15:28:58 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-19 15:38:20 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-19",
     "hoy": {
-      "total": 12,
-      "conectables": 12,
+      "total": 14,
+      "conectables": 14,
       "confirmadas": 1,
       "reprogramadas": 0,
       "canceladas": 0,
-      "no_contesta": 11,
+      "no_contesta": 13,
       "errores": 0,
-      "tasa_confirmacion_pct": 8,
+      "tasa_confirmacion_pct": 7,
       "monto_confirmado": 119.0
     },
     "semana": {
-      "total": 831,
-      "conectables": 777,
+      "total": 833,
+      "conectables": 779,
       "confirmadas": 50,
       "reprogramadas": 13,
       "canceladas": 8,
-      "no_contesta": 686,
+      "no_contesta": 688,
       "errores": 54,
       "tasa_confirmacion_pct": 6,
       "monto_confirmado": 6909.0
     },
     "total_historico": {
-      "total": 1562,
-      "conectables": 1461,
+      "total": 1564,
+      "conectables": 1463,
       "confirmadas": 97,
       "reprogramadas": 17,
       "canceladas": 21,
-      "no_contesta": 1275,
+      "no_contesta": 1277,
       "errores": 101,
       "tasa_confirmacion_pct": 7,
       "monto_confirmado": 15099.3
@@ -357,6 +357,22 @@
     },
     {
       "pedido_id": "—",
+      "cliente": "James",
+      "celular": "+51925296971",
+      "producto": "—",
+      "monto_texto": "—",
+      "fecha_entrega": "—",
+      "courier": "Contraentrega",
+      "envio_texto": "Contraentrega",
+      "ciclo": "D3/X4",
+      "proximo": "D3 · solo mensaje (Confirmaciones / Supervisor)",
+      "ultima_llamada": "19/12/2026 3:36:20 pm",
+      "ultimo_resultado": "NO CONTESTA",
+      "estado": "Pendiente · D3 · solo mensaje (Confirmaciones / Supervisor)",
+      "_conv": "conv_6801ma809jesep085znz9mbpmvfc"
+    },
+    {
+      "pedido_id": "—",
       "cliente": "—",
       "celular": "+51998098766",
       "producto": "—",
@@ -373,6 +389,149 @@
     }
   ],
   "llamadas": [
+    {
+      "id": "conv_6801ma809jesep085znz9mbpmvfc",
+      "fecha_unix": 1797712580,
+      "fecha_iso": "2026-12-19",
+      "fecha_corta": "19/12/2026",
+      "hora_lima": "3:36:20 pm",
+      "fecha_hora_lima": "19/12/2026 3:36:20 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "James",
+      "celular": "+51925296971",
+      "celular_digits": "51925296971",
+      "celular_mask": "+51 925 *** 971",
+      "celular_ult4": "6971",
+      "pedido_id": "—",
+      "producto": "—",
+      "monto_num": null,
+      "monto_texto": "—",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 37,
+      "duracion_texto": "37 s",
+      "resumen": "El agente de soporte de entregas contactó al usuario para informarle que el motorizado con su pedido del \"collar proyección Te Amo\" estaba en su zona y no había logrado comunicarse. El agente solicitó al usuario que estuviera atento a su celular, ya que avisaría al motorizado para que lo llamara directamente. La conversación concluyó con el agente despidiéndose y el usuario sin responder tras la despedida.",
+      "titulo": "Entrega collar \"Te Amo\"",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.0529,
+      "audio_url": "audio/conv_6801ma809jesep085znz9mbpmvfc.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "Hola, buenas tardes."
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Hola."
+        },
+        {
+          "segundo": 3,
+          "rol": "agente",
+          "texto": "Le llamo del área de soporte de entregas para avisarle que el motorizado ya está por su zona para entregar su pedido del collar proyección Te Amo y no logró comunicarse con usted. Ahora mismo le aviso para que lo llame directamente; por favor esté atento a su celular en estos minutos."
+        },
+        {
+          "segundo": 23,
+          "rol": "cliente",
+          "texto": "Sí, hola."
+        },
+        {
+          "segundo": 25,
+          "rol": "agente",
+          "texto": "Perfecto, ya le aviso al motorizado para que lo llame en seguida. ¡Que tenga buena tarde!"
+        },
+        {
+          "segundo": 35,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 35,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 36,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente no respondió tras la despedida y el tiempo de espera reglamentario.]"
+        }
+      ],
+      "ciclo_dia": 3,
+      "ciclo_x": 4,
+      "courier": "Contraentrega",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_7601ma804ezxf34axvpa50zz6cc4",
+      "fecha_unix": 1797712413,
+      "fecha_iso": "2026-12-19",
+      "fecha_corta": "19/12/2026",
+      "hora_lima": "3:33:33 pm",
+      "fecha_hora_lima": "19/12/2026 3:33:33 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "James",
+      "celular": "+51925296971",
+      "celular_digits": "51925296971",
+      "celular_mask": "+51 925 *** 971",
+      "celular_ult4": "6971",
+      "pedido_id": "—",
+      "producto": "—",
+      "monto_num": null,
+      "monto_texto": "—",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "",
+      "agencia": "",
+      "tipo_envio": "",
+      "envio_texto": "",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 6,
+      "duracion_texto": "6 s",
+      "resumen": "El agente, del área de soporte de entregas, inicia la conversación saludando al usuario y declarando el propósito de la llamada: informarle sobre algo.",
+      "titulo": "Llamada Soporte Entregas",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0077,
+      "audio_url": "audio/conv_7601ma804ezxf34axvpa50zz6cc4.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "Hola, buenas tardes. Le llamo del área de soporte de entregas para avisarle que el..."
+        }
+      ],
+      "ciclo_dia": 3,
+      "ciclo_x": 3,
+      "courier": "",
+      "categoria": "SIN RESPUESTA"
+    },
     {
       "id": "conv_5001ma7ze9jvev18xmnnsya2d7f9",
       "fecha_unix": 1797711688,
