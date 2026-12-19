@@ -1,24 +1,24 @@
 {
-  "generado_lima": "2026-12-19 16:33:05 Lima (UTC-5)",
-  "generado_unix": 1797715985,
+  "generado_lima": "2026-12-19 16:42:19 Lima (UTC-5)",
+  "generado_unix": 1797716539,
   "ultima_llamada": {
-    "id": "conv_0201ma83f83aeks8g0agd43m66qg",
-    "cliente": "José",
-    "pedido_id": "39669",
-    "fecha_hora_lima": "19/12/2026 4:31:51 pm",
-    "texto": "19/12/2026 4:31:51 pm Lima"
+    "id": "conv_1001ma83ngdwfcxsbfty04fgzwkv",
+    "cliente": "—",
+    "pedido_id": "—",
+    "fecha_hora_lima": "19/12/2026 4:35:11 pm",
+    "texto": "19/12/2026 4:35:11 pm Lima"
   },
   "ultima_ronda": {
     "fecha": "19/12/2026",
     "inicio_lima": "4:31:13 pm",
-    "fin_lima": "4:31:51 pm",
-    "llamadas": 8,
-    "texto": "19/12/2026 4:31–4:31 pm Lima · 8 llamadas"
+    "fin_lima": "4:35:11 pm",
+    "llamadas": 10,
+    "texto": "19/12/2026 4:31–4:35 pm Lima · 10 llamadas"
   },
   "conteos": {
-    "llamadas": 1582,
+    "llamadas": 1584,
     "confirmados": 43,
-    "seguimiento": 27,
+    "seguimiento": 28,
     "cola": 17
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
@@ -45,44 +45,44 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 12.13,
-    "saldo_nota": "En vivo desde Twilio · saldo al 19/12/2026 4:32 p. m. Lima",
+    "saldo_usd": 11.97,
+    "saldo_nota": "En vivo desde Twilio · saldo al 19/12/2026 4:41 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-19 16:32:25 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-19 16:41:50 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-19",
     "hoy": {
-      "total": 32,
-      "conectables": 32,
+      "total": 34,
+      "conectables": 34,
       "confirmadas": 1,
-      "reprogramadas": 0,
+      "reprogramadas": 1,
       "canceladas": 0,
-      "no_contesta": 30,
+      "no_contesta": 31,
       "errores": 0,
       "tasa_confirmacion_pct": 3,
       "monto_confirmado": 119.0
     },
     "semana": {
-      "total": 851,
-      "conectables": 797,
+      "total": 853,
+      "conectables": 799,
       "confirmadas": 50,
-      "reprogramadas": 13,
+      "reprogramadas": 14,
       "canceladas": 8,
-      "no_contesta": 705,
+      "no_contesta": 706,
       "errores": 54,
       "tasa_confirmacion_pct": 6,
       "monto_confirmado": 6909.0
     },
     "total_historico": {
-      "total": 1582,
-      "conectables": 1481,
+      "total": 1584,
+      "conectables": 1483,
       "confirmadas": 97,
-      "reprogramadas": 17,
+      "reprogramadas": 18,
       "canceladas": 21,
-      "no_contesta": 1294,
+      "no_contesta": 1295,
       "errores": 101,
       "tasa_confirmacion_pct": 7,
       "monto_confirmado": 15099.3
@@ -373,6 +373,263 @@
     }
   ],
   "llamadas": [
+    {
+      "id": "conv_1001ma83ngdwfcxsbfty04fgzwkv",
+      "fecha_unix": 1797716111,
+      "fecha_iso": "2026-12-19",
+      "fecha_corta": "19/12/2026",
+      "hora_lima": "4:35:11 pm",
+      "fecha_hora_lima": "19/12/2026 4:35:11 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "—",
+      "celular": "+51994059730",
+      "celular_digits": "51994059730",
+      "celular_mask": "+51 994 *** 730",
+      "celular_ult4": "9730",
+      "pedido_id": "—",
+      "producto": "—",
+      "monto_num": null,
+      "monto_texto": "—",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega",
+      "acepta_adelanto": null,
+      "resultado": "REPROGRAMADO",
+      "es_prueba": false,
+      "duracion_secs": 115,
+      "duracion_texto": "1 min 55 s",
+      "resumen": "La conversación inicia con el agente de soporte informando sobre la entrega de un brazalete de 109 soles. El motorizado no pudo acceder al domicilio de la usuaria debido a las restricciones de seguridad de la urbanización. La agente solicitó a la usuaria que se acercara a la entrada para recibir el pedido. Sin embargo, la usuaria explicó que no podía dejar su negocio desatendido, ya que tenía congeladores afuera. Ante esta situación, la usuaria solicitó reprogramar la entrega para otro día. El agente procedió a cancelar la entrega actual y coordinará una nueva fecha.",
+      "titulo": "Reprogramación entrega brazalete",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": "otro día",
+      "motivo_cancelacion": "No puedo dejar cerrado el negocio",
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.1962,
+      "audio_url": "audio/conv_1001ma83ngdwfcxsbfty04fgzwkv.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "Hola, buenas tardes."
+        },
+        {
+          "segundo": 3,
+          "rol": "cliente",
+          "texto": "Sí, buenas."
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "Le llamo del área de soporte de..."
+        },
+        {
+          "segundo": 5,
+          "rol": "cliente",
+          "texto": "Ya, cuatro- ¿Cuánto es? Cuatro soles."
+        },
+        {
+          "segundo": 10,
+          "rol": "agente",
+          "texto": "El monto a cobrar por el brazalete es de ciento nueve soles contraentrega..."
+        },
+        {
+          "segundo": 14,
+          "rol": "cliente",
+          "texto": "Afuera."
+        },
+        {
+          "segundo": 15,
+          "rol": "agente",
+          "texto": "Entendido, me acerco a la entrada. ¿En cuántos minutos podría salir para recibirlo? Así le aviso de inmediato al motorizado para que la espere y la llame directamente."
+        },
+        {
+          "segundo": 28,
+          "rol": "cliente",
+          "texto": "Yo estoy en mismo domicilio, señorita."
+        },
+        {
+          "segundo": 31,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente, pero el motorizado me comenta que los oficiales de seguridad no le permiten ingresar hasta su domicilio en la urbanización. Por eso le pedía si podría acercarse a la entrada para realizar la..."
+        },
+        {
+          "segundo": 44,
+          "rol": "cliente",
+          "texto": "Para tres soles."
+        },
+        {
+          "segundo": 46,
+          "rol": "agente",
+          "texto": "Entiendo, pero como le..."
+        },
+        {
+          "segundo": 47,
+          "rol": "cliente",
+          "texto": "Y pue-- ya."
+        },
+        {
+          "segundo": 50,
+          "rol": "agente",
+          "texto": "Entiendo. ¿Podría..."
+        },
+        {
+          "segundo": 51,
+          "rol": "cliente",
+          "texto": "Sí, pe-- mm. Es que lo que pasa es que también tengo un negocio, no puedo dejar cerrado el negocio."
+        },
+        {
+          "segundo": 58,
+          "rol": "agente",
+          "texto": "Comprendo..."
+        },
+        {
+          "segundo": 59,
+          "rol": "cliente",
+          "texto": "No pensaba que es que-- es que no pensaba que, cómo se llama, este, que iban a ser ese problema. Por eso no puedo dejar el negocito, tengo congeladores afuera."
+        },
+        {
+          "segundo": 69,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente su situación y le agradezco que me lo explique. Como no puede dejar su negocio, ¿habría alguna otra persona de su confianza que pueda recibir el pedido en la entrada por usted, o prefiere que coordinemos..."
+        },
+        {
+          "segundo": 83,
+          "rol": "cliente",
+          "texto": "No, no he comprado. Quería que me recoordinara para otro día."
+        },
+        {
+          "segundo": 89,
+          "rol": "agente",
+          "texto": "Entiendo perfect..."
+        },
+        {
+          "segundo": 89,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 103,
+          "rol": "sistema",
+          "texto": "[end_call: Llamada finalizada]"
+        },
+        {
+          "segundo": 90,
+          "rol": "cliente",
+          "texto": "Para yo misma."
+        },
+        {
+          "segundo": 92,
+          "rol": "agente",
+          "texto": "Entiendo, no se preocupe. Entonces, voy a proceder a cancelar la entrega de hoy y solicitaremos que se reprograme para otro momento en el que usted pueda recibirlo..."
+        },
+        {
+          "segundo": 94,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 94,
+          "rol": "cliente",
+          "texto": "Mmm."
+        },
+        {
+          "segundo": 94,
+          "rol": "cliente",
+          "texto": "De nada."
+        },
+        {
+          "segundo": 103,
+          "rol": "agente",
+          "texto": "Muchas gracias..."
+        },
+        {
+          "segundo": 103,
+          "rol": "cliente",
+          "texto": "Sí, pues ajá. Hasta luego."
+        },
+        {
+          "segundo": 106,
+          "rol": "agente",
+          "texto": "Hasta luego, que tenga una buena tarde."
+        },
+        {
+          "segundo": 113,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 113,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 114,
+          "rol": "sistema",
+          "texto": "[end_call: La cliente se despidió, hubo más de cinco segundos de silencio y se finaliza la llamada.]"
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 2,
+      "courier": "Contraentrega",
+      "categoria": "REPROGRAMADO"
+    },
+    {
+      "id": "conv_3401ma83j55bery82h3txrqdxtzf",
+      "fecha_unix": 1797715989,
+      "fecha_iso": "2026-12-19",
+      "fecha_corta": "19/12/2026",
+      "hora_lima": "4:33:09 pm",
+      "fecha_hora_lima": "19/12/2026 4:33:09 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "—",
+      "celular": "+51994059730",
+      "celular_digits": "51994059730",
+      "celular_mask": "+51 994 *** 730",
+      "celular_ult4": "9730",
+      "pedido_id": "—",
+      "producto": "—",
+      "monto_num": null,
+      "monto_texto": "—",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "",
+      "agencia": "",
+      "tipo_envio": "",
+      "envio_texto": "",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 1,
+      "courier": "",
+      "categoria": "SIN RESPUESTA"
+    },
     {
       "id": "conv_0201ma83f83aeks8g0agd43m66qg",
       "fecha_unix": 1797715911,
