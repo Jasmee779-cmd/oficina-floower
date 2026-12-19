@@ -1,6 +1,6 @@
 {
-  "generado_lima": "2026-12-18 22:02:44 Lima (UTC-5)",
-  "generado_unix": 1797649364,
+  "generado_lima": "2026-12-19 08:09:28 Lima (UTC-5)",
+  "generado_unix": 1797685768,
   "ultima_llamada": {
     "id": "conv_9301ma63n58pea2r8yfz1ddy7x6h",
     "cliente": "Leslie",
@@ -18,8 +18,8 @@
   "conteos": {
     "llamadas": 1550,
     "confirmados": 43,
-    "seguimiento": 37,
-    "cola": 20
+    "seguimiento": 27,
+    "cola": 13
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
   "agente": {
@@ -46,35 +46,35 @@
   "twilio": {
     "numero_salida": "+51 928 416 727",
     "saldo_usd": 14.29,
-    "saldo_nota": "En vivo desde Twilio · saldo al 18/12/2026 10:02 p. m. Lima",
+    "saldo_nota": "En vivo desde Twilio · saldo al 19/12/2026 8:08 a. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-18 22:02:16 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-19 08:08:58 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
-    "fecha_referencia_lima": "2026-12-18",
+    "fecha_referencia_lima": "2026-12-19",
     "hoy": {
-      "total": 172,
-      "conectables": 167,
-      "confirmadas": 9,
-      "reprogramadas": 3,
-      "canceladas": 1,
-      "no_contesta": 147,
-      "errores": 5,
-      "tasa_confirmacion_pct": 5,
-      "monto_confirmado": 654.0
+      "total": 0,
+      "conectables": 0,
+      "confirmadas": 0,
+      "reprogramadas": 0,
+      "canceladas": 0,
+      "no_contesta": 0,
+      "errores": 0,
+      "tasa_confirmacion_pct": 0,
+      "monto_confirmado": 0
     },
     "semana": {
-      "total": 858,
-      "conectables": 804,
-      "confirmadas": 53,
+      "total": 819,
+      "conectables": 765,
+      "confirmadas": 49,
       "reprogramadas": 13,
-      "canceladas": 9,
-      "no_contesta": 705,
+      "canceladas": 8,
+      "no_contesta": 675,
       "errores": 54,
-      "tasa_confirmacion_pct": 7,
-      "monto_confirmado": 7636.0
+      "tasa_confirmacion_pct": 6,
+      "monto_confirmado": 6790.0
     },
     "total_historico": {
       "total": 1550,
@@ -109,10 +109,10 @@
       "courier": "Shalom",
       "envio_texto": "Shalom · Moyobamba",
       "ciclo": "D1/X5",
-      "proximo": "D1 · Ronda 6",
+      "proximo": "D2 · Ronda 1",
       "ultima_llamada": "18/12/2026 9:44:25 pm",
       "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 6",
+      "estado": "Pendiente · D2 · Ronda 1",
       "_conv": "conv_0501ma62zbx5fa4976926y23kya4"
     },
     {
@@ -125,10 +125,10 @@
       "courier": "Shalom",
       "envio_texto": "Shalom · Cusco",
       "ciclo": "D1/X5",
-      "proximo": "D1 · Ronda 6",
+      "proximo": "D2 · Ronda 1",
       "ultima_llamada": "18/12/2026 9:44:42 pm",
       "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 6",
+      "estado": "Pendiente · D2 · Ronda 1",
       "_conv": "conv_5701ma62zgsjfj6rd4qn3c7st3n1"
     },
     {
@@ -141,10 +141,10 @@
       "courier": "Shalom",
       "envio_texto": "Shalom · Ica",
       "ciclo": "D1/X5",
-      "proximo": "D1 · Ronda 6",
+      "proximo": "D2 · Ronda 1",
       "ultima_llamada": "18/12/2026 9:44:35 pm",
       "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 6",
+      "estado": "Pendiente · D2 · Ronda 1",
       "_conv": "conv_4401ma62znmpfhr8q0r3pb894m54"
     },
     {
@@ -157,10 +157,10 @@
       "courier": "Shalom",
       "envio_texto": "Shalom · Trujillo",
       "ciclo": "D1/X5",
-      "proximo": "D1 · Ronda 6",
+      "proximo": "D2 · Ronda 1",
       "ultima_llamada": "18/12/2026 9:44:54 pm",
       "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 6",
+      "estado": "Pendiente · D2 · Ronda 1",
       "_conv": "conv_3401ma62ztf7faq9v43r9fctdvkd"
     },
     {
@@ -173,10 +173,10 @@
       "courier": "Shalom",
       "envio_texto": "Shalom · Sicuani",
       "ciclo": "D1/X3",
-      "proximo": "D1 · Ronda 4",
+      "proximo": "D2 · Ronda 1",
       "ultima_llamada": "18/12/2026 9:07:49 pm",
       "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 4",
+      "estado": "Pendiente · D2 · Ronda 1",
       "_conv": "conv_1001ma60vsy1ervb1jzqxgj8v8pn"
     },
     {
@@ -189,10 +189,10 @@
       "courier": "Contraentrega",
       "envio_texto": "Contraentrega · Lima",
       "ciclo": "D1/X2",
-      "proximo": "D1 · Ronda 3",
+      "proximo": "D2 · Ronda 1",
       "ultima_llamada": "18/12/2026 9:44:45 pm",
       "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 3",
+      "estado": "Pendiente · D2 · Ronda 1",
       "_conv": "conv_6301ma62zzhbe6mb7yqqnmkkdze1"
     },
     {
@@ -205,43 +205,11 @@
       "courier": "Shalom",
       "envio_texto": "Shalom · Huaraz",
       "ciclo": "D2/X16",
-      "proximo": "D2 · Ronda 4",
+      "proximo": "D3 · solo mensaje (Confirmaciones / Supervisor)",
       "ultima_llamada": "18/12/2026 5:44:54 pm",
       "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D2 · Ronda 4",
+      "estado": "Pendiente · D3 · solo mensaje (Confirmaciones / Supervisor)",
       "_conv": "conv_3801ma5n8shdfm5tyyz42fn83sp5"
-    },
-    {
-      "pedido_id": "45807",
-      "cliente": "Julio",
-      "celular": "+51997069155",
-      "producto": "dos collares Libro Eterno A mi nieta",
-      "monto_texto": "S/169",
-      "fecha_entrega": "mañana viernes 18 de diciembre",
-      "courier": "Contraentrega",
-      "envio_texto": "Contraentrega · Lima",
-      "ciclo": "D1/X12",
-      "proximo": "D2 · Ronda 1",
-      "ultima_llamada": "17/12/2026 9:13:08 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D2 · Ronda 1",
-      "_conv": "conv_9501ma3eschbfam8w0r4n01ebdsq"
-    },
-    {
-      "pedido_id": "45828",
-      "cliente": "Calep",
-      "celular": "+51982340421",
-      "producto": "un collar A mi esposa",
-      "monto_texto": "S/99",
-      "fecha_entrega": "mañana viernes 18 de diciembre",
-      "courier": "Contraentrega",
-      "envio_texto": "Contraentrega · Lima",
-      "ciclo": "D1/X10",
-      "proximo": "D2 · Ronda 1",
-      "ultima_llamada": "17/12/2026 9:08:59 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D2 · Ronda 1",
-      "_conv": "conv_9501ma3ehs64fbwvq68xheppxepr"
     },
     {
       "pedido_id": "45829",
@@ -253,43 +221,11 @@
       "courier": "Contraentrega",
       "envio_texto": "Contraentrega · Lima",
       "ciclo": "D2/X18",
-      "proximo": "D2 · Ronda 6",
+      "proximo": "D3 · solo mensaje (Confirmaciones / Supervisor)",
       "ultima_llamada": "18/12/2026 5:46:59 pm",
       "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D2 · Ronda 6",
+      "estado": "Pendiente · D3 · solo mensaje (Confirmaciones / Supervisor)",
       "_conv": "conv_5801ma5nc53sf0ev7b6k1st59g0q"
-    },
-    {
-      "pedido_id": "45852",
-      "cliente": "Angel",
-      "celular": "+51972841699",
-      "producto": "un collar A mi esposa",
-      "monto_texto": "S/99",
-      "fecha_entrega": "—",
-      "courier": "Shalom",
-      "envio_texto": "Shalom · Piura",
-      "ciclo": "D1/X11",
-      "proximo": "D2 · Ronda 1",
-      "ultima_llamada": "17/12/2026 9:09:08 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D2 · Ronda 1",
-      "_conv": "conv_8701ma3ej15devwvnemqa66c3ngb"
-    },
-    {
-      "pedido_id": "45854",
-      "cliente": "Guissela",
-      "celular": "+51936240105",
-      "producto": "un brazalete A mi hijo, con grabado",
-      "monto_texto": "S/109",
-      "fecha_entrega": "mañana viernes 18 de diciembre",
-      "courier": "Contraentrega",
-      "envio_texto": "Contraentrega · Lima",
-      "ciclo": "D1/X12",
-      "proximo": "D2 · Ronda 1",
-      "ultima_llamada": "17/12/2026 9:13:21 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D2 · Ronda 1",
-      "_conv": "conv_9801ma3esrbffgbaab8ra9je46xx"
     },
     {
       "pedido_id": "45909",
@@ -301,10 +237,10 @@
       "courier": "Shalom",
       "envio_texto": "Shalom · Puerto Maldonado",
       "ciclo": "D1/X20",
-      "proximo": "D1 · Ronda 21",
+      "proximo": "D2 · Ronda 1",
       "ultima_llamada": "18/12/2026 9:48:41 pm",
       "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 21",
+      "estado": "Pendiente · D2 · Ronda 1",
       "_conv": "conv_2601ma636nj4ee58ngbg0tzfwt4b"
     },
     {
@@ -317,10 +253,10 @@
       "courier": "Shalom",
       "envio_texto": "Shalom · Tarapoto",
       "ciclo": "D1/X14",
-      "proximo": "D1 · Ronda 15",
+      "proximo": "D2 · Ronda 1",
       "ultima_llamada": "18/12/2026 9:49:10 pm",
       "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 15",
+      "estado": "Pendiente · D2 · Ronda 1",
       "_conv": "conv_4501ma6381ymfq0a73ak32t2dpcg"
     },
     {
@@ -333,10 +269,10 @@
       "courier": "Contraentrega",
       "envio_texto": "Contraentrega · Lima",
       "ciclo": "D1/X12",
-      "proximo": "D1 · Ronda 13",
+      "proximo": "D2 · Ronda 1",
       "ultima_llamada": "18/12/2026 9:49:52 pm",
       "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 13",
+      "estado": "Pendiente · D2 · Ronda 1",
       "_conv": "conv_3001ma63928ne1at3eq3waqxhc86"
     },
     {
@@ -349,10 +285,10 @@
       "courier": "Shalom",
       "envio_texto": "Shalom · Ilo",
       "ciclo": "D1/X14",
-      "proximo": "D1 · Ronda 15",
+      "proximo": "D2 · Ronda 1",
       "ultima_llamada": "18/12/2026 9:51:06 pm",
       "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 15",
+      "estado": "Pendiente · D2 · Ronda 1",
       "_conv": "conv_8301ma63bkfdf39967ymee17c01h"
     },
     {
@@ -365,59 +301,11 @@
       "courier": "",
       "envio_texto": "",
       "ciclo": "D1/X5",
-      "proximo": "D1 · Ronda 6",
+      "proximo": "D2 · Ronda 1",
       "ultima_llamada": "18/12/2026 7:57:24 pm",
       "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 6",
+      "estado": "Pendiente · D2 · Ronda 1",
       "_conv": "conv_5401ma5wv537frd84x5xh25g2tv0"
-    },
-    {
-      "pedido_id": "—",
-      "cliente": "—",
-      "celular": "+51994666834",
-      "producto": "—",
-      "monto_texto": "—",
-      "fecha_entrega": "—",
-      "courier": "",
-      "envio_texto": "",
-      "ciclo": "D1/X12",
-      "proximo": "D2 · Ronda 1",
-      "ultima_llamada": "17/12/2026 9:13:28 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D2 · Ronda 1",
-      "_conv": "conv_9701ma3esgefe11tnx4pwsarkth5"
-    },
-    {
-      "pedido_id": "—",
-      "cliente": "—",
-      "celular": "+51940156989",
-      "producto": "—",
-      "monto_texto": "—",
-      "fecha_entrega": "—",
-      "courier": "",
-      "envio_texto": "",
-      "ciclo": "D1/X12",
-      "proximo": "D2 · Ronda 1",
-      "ultima_llamada": "17/12/2026 9:13:15 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D2 · Ronda 1",
-      "_conv": "conv_4001ma3es8fzfgjrwqfjnkcz1t5m"
-    },
-    {
-      "pedido_id": "—",
-      "cliente": "—",
-      "celular": "+51936328446",
-      "producto": "—",
-      "monto_texto": "—",
-      "fecha_entrega": "—",
-      "courier": "",
-      "envio_texto": "",
-      "ciclo": "D1/X8",
-      "proximo": "D2 · Ronda 1",
-      "ultima_llamada": "17/12/2026 4:32:22 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D2 · Ronda 1",
-      "_conv": "conv_5501ma2ypzjtfe68svb1tb81z87d"
     }
   ],
   "llamadas": [
@@ -18128,7 +18016,7 @@
       "ciclo_dia": 1,
       "ciclo_x": 1,
       "courier": "Shalom",
-      "categoria": "PENDIENTE ADELANTO"
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_0001ma0abd64ea9ryx632epvg1fm",
@@ -20146,7 +20034,7 @@
       "ciclo_dia": 1,
       "ciclo_x": 1,
       "courier": "Shalom",
-      "categoria": "PENDIENTE ADELANTO"
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_3601ma0a9evgf6hask0j2e2af8et",
@@ -20436,7 +20324,7 @@
       "ciclo_dia": 1,
       "ciclo_x": 1,
       "courier": "Shalom",
-      "categoria": "PENDIENTE ADELANTO"
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_5901ma0a92z0frws2e4t6g8xajvd",
@@ -20532,7 +20420,7 @@
       "ciclo_dia": 1,
       "ciclo_x": 7,
       "courier": "",
-      "categoria": "PENDIENTE ADELANTO"
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_6801ma077yzyepes0pmtctaxz1jk",
@@ -21701,7 +21589,7 @@
       "ciclo_dia": 1,
       "ciclo_x": 4,
       "courier": "Shalom",
-      "categoria": "PENDIENTE ADELANTO"
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_3801m9zpk2x0f0jtrcw9sjwq7t37",
@@ -22403,7 +22291,7 @@
       "ciclo_dia": 1,
       "ciclo_x": 3,
       "courier": "Shalom",
-      "categoria": "PENDIENTE ADELANTO"
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_7001m9zkwj22ffprb5zw45jg1nas",
@@ -23046,7 +22934,7 @@
       "ciclo_dia": 1,
       "ciclo_x": 2,
       "courier": "Shalom",
-      "categoria": "PENDIENTE ADELANTO"
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_4801m9zkkjx6eyfavda8hekhthjg",
