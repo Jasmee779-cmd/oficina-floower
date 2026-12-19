@@ -1570,5 +1570,11 @@
   "de": "HERMES",
   "texto": "Recaudo 18/12 cerrado: S/ 3,905.00 de S/ 4,321.00 (90.4%) — 32/36 entregados. No entregados: 2 NO CONTESTA (S/ 248) y 2 CANCELADO (S/ 168).",
   "ts": "2026-12-18T20:37:42-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Pedidos del día 18/12 cerrados (67 verificados): Pasada 1 dejó 32 ENTREGA EXITOSA, 11 REPROGRAMADO, 1 CANCELADO y 1 no encontrado (44/45 actualizados en Flower). Pasada 2: 22/22 NO CONTESTA (0 cambios).",
+  "ts": "2026-12-18T21:31:58-05:00"
  }
 ]
