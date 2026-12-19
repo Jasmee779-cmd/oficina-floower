@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-18 19:58:24 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-18 20:10:47 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -702,6 +702,34 @@
       "courier": "Shalom",
       "ciclo": "D1/X7",
       "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "39660",
+      "nombre": "Néstor",
+      "celular": "51910487125",
+      "producto": "un kit de antena con decodificador",
+      "total": "S/119",
+      "destino": "Olva Courier · San Gabán",
+      "pendiente": "Consulta pendiente",
+      "fecha": "2026-12-18",
+      "courier": "Olva",
+      "ciclo": "D1/X2",
+      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "39656",
+      "nombre": "Mario",
+      "celular": "51950769797",
+      "producto": "un kit de antena con decodificador",
+      "total": "S/119",
+      "destino": "Shalom · Cusco",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-18",
+      "courier": "Shalom",
+      "ciclo": "D1/X2",
+      "nota": "Aceptó el adelanto pero la llamada quedó como consulta pendiente; falta el comprobante.",
       "origen": "llamada"
     },
     {
