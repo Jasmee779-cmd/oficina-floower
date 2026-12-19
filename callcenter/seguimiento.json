@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-18 20:10:47 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-18 20:18:54 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -744,6 +744,20 @@
       "courier": "Contraentrega",
       "ciclo": "D1/X1",
       "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "",
+      "nombre": "—",
+      "celular": "51953631553",
+      "producto": "—",
+      "total": "—",
+      "destino": "—",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-18",
+      "courier": "",
+      "ciclo": "D1/X2",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
       "origen": "llamada"
     },
     {

@@ -1,6 +1,6 @@
 {
-  "generado_lima": "2026-12-18 20:10:47 Lima (UTC-5)",
-  "generado_unix": 1797642647,
+  "generado_lima": "2026-12-18 20:18:54 Lima (UTC-5)",
+  "generado_unix": 1797643134,
   "ultima_llamada": {
     "id": "conv_6201ma5xgs1few2925eb25x6nhvq",
     "cliente": "Franz",
@@ -18,8 +18,8 @@
   "conteos": {
     "llamadas": 1500,
     "confirmados": 43,
-    "seguimiento": 33,
-    "cola": 22
+    "seguimiento": 34,
+    "cola": 21
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
   "agente": {
@@ -45,10 +45,10 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 17.74,
-    "saldo_nota": "En vivo desde Twilio · saldo al 18/12/2026 8:09 p. m. Lima",
+    "saldo_usd": 17.42,
+    "saldo_nota": "En vivo desde Twilio · saldo al 18/12/2026 8:18 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-18 20:09:40 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-18 20:18:29 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
@@ -57,21 +57,21 @@
     "hoy": {
       "total": 122,
       "conectables": 117,
-      "confirmadas": 6,
+      "confirmadas": 7,
       "reprogramadas": 2,
       "canceladas": 0,
-      "no_contesta": 104,
+      "no_contesta": 103,
       "errores": 5,
-      "tasa_confirmacion_pct": 5,
+      "tasa_confirmacion_pct": 6,
       "monto_confirmado": 416.0
     },
     "semana": {
       "total": 808,
       "conectables": 754,
-      "confirmadas": 50,
+      "confirmadas": 51,
       "reprogramadas": 12,
       "canceladas": 8,
-      "no_contesta": 662,
+      "no_contesta": 661,
       "errores": 54,
       "tasa_confirmacion_pct": 7,
       "monto_confirmado": 7398.0
@@ -79,10 +79,10 @@
     "total_historico": {
       "total": 1500,
       "conectables": 1399,
-      "confirmadas": 93,
+      "confirmadas": 94,
       "reprogramadas": 16,
       "canceladas": 20,
-      "no_contesta": 1221,
+      "no_contesta": 1220,
       "errores": 101,
       "tasa_confirmacion_pct": 7,
       "monto_confirmado": 14742.3
@@ -370,22 +370,6 @@
       "ultimo_resultado": "NO CONTESTA",
       "estado": "Pendiente · D1 · Ronda 9",
       "_conv": "conv_8501ma5x686nea0bbdtvh940x1ba"
-    },
-    {
-      "pedido_id": "—",
-      "cliente": "—",
-      "celular": "+51953631553",
-      "producto": "—",
-      "monto_texto": "—",
-      "fecha_entrega": "—",
-      "courier": "",
-      "envio_texto": "",
-      "ciclo": "D1/X2",
-      "proximo": "D1 · Ronda 3",
-      "ultima_llamada": "18/12/2026 8:08:52 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 3",
-      "_conv": "conv_1801ma5xg1c9f31s2wv77fbvhscz"
     },
     {
       "pedido_id": "—",
@@ -714,7 +698,7 @@
       "duracion_secs": 46,
       "duracion_texto": "46 s",
       "resumen": "El agente contactó al usuario para confirmar un pedido de un kit de antena con decodificador para San Gabán. El precio inicial cotizado por el agente fue de 119 soles, con un adelanto de 20 soles para el envío por Olva Courier. Sin embargo, el usuario afirmó que le habían informado un precio de 69 soles. El agente se comprometió a consultar con la tienda para ofrecer un precio más bajo y a dar seguimiento al pedido a través de WhatsApp.",
-      "titulo": "Llamada de confirmación",
+      "titulo": "Confirmación pedido antena",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -936,12 +920,12 @@
       "tipo_envio": "",
       "envio_texto": "",
       "acepta_adelanto": null,
-      "resultado": "NO CONTESTA",
+      "resultado": "CONFIRMADO",
       "es_prueba": false,
-      "duracion_secs": 0,
-      "duracion_texto": "0 s",
-      "resumen": "Sin resumen disponible.",
-      "titulo": "Llamada de confirmación",
+      "duracion_secs": 145,
+      "duracion_texto": "2 min 25 s",
+      "resumen": "El agente llamó para confirmar un pedido de una Cortina LED Inteligente NovaLux de 3x3 metros para Gerber Valdez Valdivia. La entrega se realizará en la oficina de Shalom en el distrito de Pacocha, Ilo, Moquegua. El costo total es de 249 soles, con un adelanto de 20 soles y el resto al recoger el producto, que llegará en 24 a 48 horas. El usuario confirmó los detalles y proporcionó su nombre y número de DNI. El agente enviará los números de cuenta por WhatsApp para el adelanto.",
+      "titulo": "Confirmación Pedido Cortina LED",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -950,14 +934,14 @@
       "nota": "",
       "nueva_fecha": null,
       "motivo_cancelacion": null,
-      "terminacion": "",
-      "costo_usd": 0.0,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.3338,
       "audio_url": null,
       "transcripcion": [],
       "ciclo_dia": 1,
       "ciclo_x": 2,
       "courier": "",
-      "categoria": "SIN RESPUESTA"
+      "categoria": "PENDIENTE ADELANTO"
     },
     {
       "id": "conv_6701ma5xga27f25agk9w9j2yw5gf",
