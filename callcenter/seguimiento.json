@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-18 21:39:03 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-18 21:55:18 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -648,6 +648,20 @@
     }
   ],
   "seguimiento": [
+    {
+      "pedido_id": "45938",
+      "nombre": "Teodolinda",
+      "celular": "51942923649",
+      "producto": "un brazalete A mi hijo",
+      "total": "S/99",
+      "destino": "Contraentrega · Lima",
+      "pendiente": "Reprogramado",
+      "fecha": "2026-12-18",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X11",
+      "nota": "Pidió otra fecha: el día lunes.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "45916",
       "nombre": "Eiser",
