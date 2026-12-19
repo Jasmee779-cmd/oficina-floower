@@ -7,9 +7,9 @@
  },
  {
   "id": "ali",
-  "estado": "trabajando",
-  "tarea": "Pedido manual Aliclik Cesar Chonlon 19/12",
-  "ts": "2026-12-18T23:11:54-05:00"
+  "estado": "libre",
+  "tarea": "",
+  "ts": "2026-12-18T23:14:09-05:00"
  },
  {
   "id": "ali2",
