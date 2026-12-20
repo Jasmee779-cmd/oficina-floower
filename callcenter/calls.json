@@ -1,25 +1,25 @@
 {
-  "generado_lima": "2026-12-19 21:38:56 Lima (UTC-5)",
-  "generado_unix": 1797734336,
+  "generado_lima": "2026-12-19 21:55:04 Lima (UTC-5)",
+  "generado_unix": 1797735304,
   "ultima_llamada": {
-    "id": "conv_4401ma8my1m7ejga1573tq1b9n65",
-    "cliente": "Angela",
-    "pedido_id": "46064",
-    "fecha_hora_lima": "19/12/2026 9:37:00 pm",
-    "texto": "19/12/2026 9:37:00 pm Lima"
+    "id": "conv_6201ma8nx7z0fapbz1zsb2ewv54v",
+    "cliente": "Elard",
+    "pedido_id": "46067",
+    "fecha_hora_lima": "19/12/2026 9:54:04 pm",
+    "texto": "19/12/2026 9:54:04 pm Lima"
   },
   "ultima_ronda": {
     "fecha": "19/12/2026",
     "inicio_lima": "9:08:45 pm",
-    "fin_lima": "9:37:00 pm",
-    "llamadas": 20,
-    "texto": "19/12/2026 9:08–9:37 pm Lima · 20 llamadas"
+    "fin_lima": "9:54:04 pm",
+    "llamadas": 24,
+    "texto": "19/12/2026 9:08–9:54 pm Lima · 24 llamadas"
   },
   "conteos": {
-    "llamadas": 1649,
-    "confirmados": 49,
+    "llamadas": 1653,
+    "confirmados": 50,
     "seguimiento": 33,
-    "cola": 28
+    "cola": 29
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
   "agente": {
@@ -45,47 +45,47 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 7.51,
-    "saldo_nota": "En vivo desde Twilio · saldo al 19/12/2026 9:38 p. m. Lima",
+    "saldo_usd": 7.19,
+    "saldo_nota": "En vivo desde Twilio · saldo al 19/12/2026 9:54 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-19 21:38:24 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-19 21:54:31 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-19",
     "hoy": {
-      "total": 99,
-      "conectables": 99,
-      "confirmadas": 9,
+      "total": 103,
+      "conectables": 103,
+      "confirmadas": 10,
       "reprogramadas": 2,
       "canceladas": 1,
-      "no_contesta": 83,
+      "no_contesta": 86,
       "errores": 0,
-      "tasa_confirmacion_pct": 9,
-      "monto_confirmado": 1371.7
+      "tasa_confirmacion_pct": 10,
+      "monto_confirmado": 1471.6
     },
     "semana": {
-      "total": 918,
-      "conectables": 864,
-      "confirmadas": 58,
+      "total": 922,
+      "conectables": 868,
+      "confirmadas": 59,
       "reprogramadas": 15,
       "canceladas": 9,
-      "no_contesta": 758,
+      "no_contesta": 761,
       "errores": 54,
       "tasa_confirmacion_pct": 7,
-      "monto_confirmado": 8161.7
+      "monto_confirmado": 8261.6
     },
     "total_historico": {
-      "total": 1649,
-      "conectables": 1548,
-      "confirmadas": 105,
+      "total": 1653,
+      "conectables": 1552,
+      "confirmadas": 106,
       "reprogramadas": 19,
       "canceladas": 22,
-      "no_contesta": 1347,
+      "no_contesta": 1350,
       "errores": 101,
       "tasa_confirmacion_pct": 7,
-      "monto_confirmado": 16352.0
+      "monto_confirmado": 16451.9
     }
   },
   "confirmados_extra": {
@@ -484,6 +484,22 @@
       "_conv": "conv_4401ma8my1m7ejga1573tq1b9n65"
     },
     {
+      "pedido_id": "46067",
+      "cliente": "Elard",
+      "celular": "+51951634887",
+      "producto": "un collar A mi esposa con proyección Te amo",
+      "monto_texto": "S/99",
+      "fecha_entrega": "el lunes 21 de diciembre (si el cliente prefiere mañana domingo 20 de diciembre, dile que se puede coordinar)",
+      "courier": "Contraentrega",
+      "envio_texto": "Contraentrega · Lima",
+      "ciclo": "D1/X2",
+      "proximo": "D1 · Ronda 3",
+      "ultima_llamada": "19/12/2026 9:54:04 pm",
+      "ultimo_resultado": "NO CONTESTA",
+      "estado": "Pendiente · D1 · Ronda 3",
+      "_conv": "conv_6201ma8nx7z0fapbz1zsb2ewv54v"
+    },
+    {
       "pedido_id": "—",
       "cliente": "—",
       "celular": "+51968700792",
@@ -549,6 +565,504 @@
     }
   ],
   "llamadas": [
+    {
+      "id": "conv_6201ma8nx7z0fapbz1zsb2ewv54v",
+      "fecha_unix": 1797735244,
+      "fecha_iso": "2026-12-19",
+      "fecha_corta": "19/12/2026",
+      "hora_lima": "9:54:04 pm",
+      "fecha_hora_lima": "19/12/2026 9:54:04 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Elard",
+      "celular": "+51951634887",
+      "celular_digits": "51951634887",
+      "celular_mask": "+51 951 *** 887",
+      "celular_ult4": "4887",
+      "pedido_id": "46067",
+      "producto": "un collar A mi esposa con proyección Te amo",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "Los Geranios con la Colectora, Ate",
+      "fecha_entrega": "el lunes 21 de diciembre (si el cliente prefiere mañana domingo 20 de diciembre, dile que se puede coordinar)",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 30,
+      "duracion_texto": "30 s",
+      "resumen": "Sin transcripción ni audio útil (llamada no conectada o sin respuesta).",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0403,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 2,
+      "courier": "Contraentrega",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_2801ma8ntrs5fvh9d9p9h7qrrdnk",
+      "fecha_unix": 1797735146,
+      "fecha_iso": "2026-12-19",
+      "fecha_corta": "19/12/2026",
+      "hora_lima": "9:52:26 pm",
+      "fecha_hora_lima": "19/12/2026 9:52:26 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Elard",
+      "celular": "+51951634887",
+      "celular_digits": "51951634887",
+      "celular_mask": "+51 951 *** 887",
+      "celular_ult4": "4887",
+      "pedido_id": "46067",
+      "producto": "un collar A mi esposa con proyección Te amo",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "Los Geranios con la Colectora, Ate",
+      "fecha_entrega": "el lunes 21 de diciembre (si el cliente prefiere mañana domingo 20 de diciembre, dile que se puede coordinar)",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 1,
+      "courier": "Contraentrega",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_2201ma8njyaqewwrcwt8sh5wj633",
+      "fecha_unix": 1797734909,
+      "fecha_iso": "2026-12-19",
+      "fecha_corta": "19/12/2026",
+      "hora_lima": "9:48:29 pm",
+      "fecha_hora_lima": "19/12/2026 9:48:29 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Marta",
+      "celular": "+51991251277",
+      "celular_digits": "51991251277",
+      "celular_mask": "+51 991 *** 277",
+      "celular_ult4": "1277",
+      "pedido_id": "46066",
+      "producto": "un collar Libro Eterno A mi nieta",
+      "monto_num": 99.9,
+      "monto_texto": "S/99.90",
+      "direccion": "Calle 21, manzana K2, lote 4, paralela a la calle C, Pachacámac cuarta etapa, Villa El Salvador",
+      "fecha_entrega": "el lunes 21 de diciembre (si el cliente prefiere mañana domingo 20 de diciembre, dile que se puede coordinar)",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 171,
+      "duracion_texto": "2 min 51 s",
+      "resumen": "El agente contactó a la usuaria, Marta, para confirmar un pedido de un collar \"Libro Eterno A mi nieta\" para Lima. Se detalló que el collar es de acero inoxidable color plateado, incluye una pulsera, caja premium y tarjeta con mensaje. La conversación se centró en verificar la dirección de entrega en Villa El Salvador, donde la usuaria añadió la referencia \"frente al Mercado Rosa de América\". Finalmente, se confirmó que la entrega será el 21 de diciembre por 99.90 soles, y el motorizado coordinará por WhatsApp. La usuaria preguntó sobre el color del collar, confirmando que es plateado.",
+      "titulo": "Confirmación Pedido Collar",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.3789,
+      "audio_url": "audio/conv_2201ma8njyaqewwrcwt8sh5wj633.mp3",
+      "transcripcion": [
+        {
+          "segundo": 1,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 3,
+          "rol": "cliente",
+          "texto": "Aló. Sí, buenas noches."
+        },
+        {
+          "segundo": 7,
+          "rol": "agente",
+          "texto": "Buenas noches. Le llamo para confirmar su pedido de un collar Libro Eterno A mi nieta para Lima, ¿correcto?"
+        },
+        {
+          "segundo": 15,
+          "rol": "cliente",
+          "texto": "Correcto."
+        },
+        {
+          "segundo": 16,
+          "rol": "agente",
+          "texto": "Excelente. Es un collar de acero inoxidable en forma de libro que guarda un mensaje especial en su interior para su nieta; incluye una pulsera, una caja premium y una tarjeta con mensaje. ¿Me confirma si los datos de entrega son correctos? La dirección es..."
+        },
+        {
+          "segundo": 32,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 34,
+          "rol": "agente",
+          "texto": "La dirección es Calle veintiuno, manzana K dos, lote..."
+        },
+        {
+          "segundo": 37,
+          "rol": "cliente",
+          "texto": "Mhm. Sí."
+        },
+        {
+          "segundo": 41,
+          "rol": "agente",
+          "texto": "Calle veintiuno, manzana..."
+        },
+        {
+          "segundo": 43,
+          "rol": "cliente",
+          "texto": "Mhm. Lote cuatro. Mhm."
+        },
+        {
+          "segundo": 48,
+          "rol": "agente",
+          "texto": "Entendido..."
+        },
+        {
+          "segundo": 49,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 50,
+          "rol": "agente",
+          "texto": "Disculpe, se cortó un momento. Le decía, la dirección es Calle veintiuno, manzana K dos, lote cuatro, paralela a la calle..."
+        },
+        {
+          "segundo": 59,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 60,
+          "rol": "agente",
+          "texto": "Paralela a la calle C, Pachacámac cuarta..."
+        },
+        {
+          "segundo": 63,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 64,
+          "rol": "agente",
+          "texto": "Pachacámac..."
+        },
+        {
+          "segundo": 64,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 66,
+          "rol": "agente",
+          "texto": "Pachacámac cuarta..."
+        },
+        {
+          "segundo": 67,
+          "rol": "cliente",
+          "texto": "Sí, es un-- sí, me faltó poner referencia."
+        },
+        {
+          "segundo": 71,
+          "rol": "agente",
+          "texto": "Entiendo, Marta. ¿Me indica una referencia..."
+        },
+        {
+          "segundo": 73,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 75,
+          "rol": "agente",
+          "texto": "¿Me indica una referencia real,..."
+        },
+        {
+          "segundo": 76,
+          "rol": "cliente",
+          "texto": "Sí, está, este, por el-- este, frente al, al mercado Rosa de América."
+        },
+        {
+          "segundo": 87,
+          "rol": "agente",
+          "texto": "Perfecto, entonces queda en Calle..."
+        },
+        {
+          "segundo": 88,
+          "rol": "cliente",
+          "texto": "Bien."
+        },
+        {
+          "segundo": 90,
+          "rol": "agente",
+          "texto": "Entonces queda en C..."
+        },
+        {
+          "segundo": 90,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 92,
+          "rol": "agente",
+          "texto": "Entonces queda en Calle..."
+        },
+        {
+          "segundo": 93,
+          "rol": "cliente",
+          "texto": "Calma."
+        },
+        {
+          "segundo": 95,
+          "rol": "agente",
+          "texto": "Entonces qued..."
+        },
+        {
+          "segundo": 96,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 97,
+          "rol": "agente",
+          "texto": "Entonces queda en Calle veintiuno, manzana K dos,..."
+        },
+        {
+          "segundo": 101,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 102,
+          "rol": "agente",
+          "texto": "Lote cuatro,..."
+        },
+        {
+          "segundo": 103,
+          "rol": "cliente",
+          "texto": "Sí. Mhm."
+        },
+        {
+          "segundo": 105,
+          "rol": "agente",
+          "texto": "Paralela a la calle C, Pachacámac cuarta..."
+        },
+        {
+          "segundo": 108,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 109,
+          "rol": "agente",
+          "texto": "Etapa,..."
+        },
+        {
+          "segundo": 110,
+          "rol": "cliente",
+          "texto": "Sí. Sí. Mhm."
+        },
+        {
+          "segundo": 113,
+          "rol": "agente",
+          "texto": "Villa El Salvador, referencia frente al mercado..."
+        },
+        {
+          "segundo": 117,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 118,
+          "rol": "agente",
+          "texto": "Rosa de América..."
+        },
+        {
+          "segundo": 119,
+          "rol": "cliente",
+          "texto": "Rosa de América. Sí, sí. Mhm."
+        },
+        {
+          "segundo": 122,
+          "rol": "agente",
+          "texto": "¿Es correcto?"
+        },
+        {
+          "segundo": 124,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 125,
+          "rol": "agente",
+          "texto": "Esté pendiente a su celular, el motorizado le escribirá por WhatsApp para coordinar la hora. El total es de noventa..."
+        },
+        {
+          "segundo": 132,
+          "rol": "cliente",
+          "texto": "Ya, discul--"
+        },
+        {
+          "segundo": 133,
+          "rol": "agente",
+          "texto": "Disculpe, ¿desea consultar..."
+        },
+        {
+          "segundo": 134,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 134,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 136,
+          "rol": "agente",
+          "texto": "Dígame,..."
+        },
+        {
+          "segundo": 136,
+          "rol": "cliente",
+          "texto": "Sí, el, el-- la, la \"hit\" esa de librito, ese es de, ¿de qué? ¿Es dorado o es, este, plateado?"
+        },
+        {
+          "segundo": 146,
+          "rol": "agente",
+          "texto": "Es un collar de acero inoxidable, el color es plateado. El total es de noventa y..."
+        },
+        {
+          "segundo": 151,
+          "rol": "cliente",
+          "texto": "Gracias."
+        },
+        {
+          "segundo": 153,
+          "rol": "agente",
+          "texto": "El total es de noventa y nueve soles con noventa céntimos, la entrega es el lunes veintiuno de diciembre y el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias, Marta. Que tenga un excelente..."
+        },
+        {
+          "segundo": 153,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 153,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 153,
+          "rol": "cliente",
+          "texto": "Ya. Gracias. Hasta luego."
+        },
+        {
+          "segundo": 170,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 170,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió y esperé más de cinco segundos.]"
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 2,
+      "courier": "Contraentrega",
+      "categoria": "CONFIRMADO"
+    },
+    {
+      "id": "conv_7401ma8nbqd3ecx9qhvxtjb72m15",
+      "fecha_unix": 1797734669,
+      "fecha_iso": "2026-12-19",
+      "fecha_corta": "19/12/2026",
+      "hora_lima": "9:44:29 pm",
+      "fecha_hora_lima": "19/12/2026 9:44:29 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Marta",
+      "celular": "+51991251277",
+      "celular_digits": "51991251277",
+      "celular_mask": "+51 991 *** 277",
+      "celular_ult4": "1277",
+      "pedido_id": "46066",
+      "producto": "un collar Libro Eterno A mi nieta",
+      "monto_num": 99.9,
+      "monto_texto": "S/99.90",
+      "direccion": "Calle 21, manzana K2, lote 4, paralela a la calle C, Pachacámac cuarta etapa, Villa El Salvador",
+      "fecha_entrega": "el lunes 21 de diciembre (si el cliente prefiere mañana domingo 20 de diciembre, dile que se puede coordinar)",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 31,
+      "duracion_texto": "31 s",
+      "resumen": "Sin transcripción ni audio útil (llamada no conectada o sin respuesta).",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0401,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 1,
+      "courier": "Contraentrega",
+      "categoria": "SIN RESPUESTA"
+    },
     {
       "id": "conv_4401ma8my1m7ejga1573tq1b9n65",
       "fecha_unix": 1797734220,

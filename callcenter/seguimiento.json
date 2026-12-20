@@ -1,7 +1,22 @@
 {
-  "actualizado_lima": "2026-12-19 21:38:56 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-19 21:55:04 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
+    {
+      "pedido_id": "46066",
+      "nombre": "Marta",
+      "celular": "51991251277",
+      "producto": "un collar Libro Eterno A mi nieta",
+      "total": "S/99.90",
+      "destino": "Calle 21, manzana K2, lote 4, paralela a la calle C, Pachacámac cuarta etapa, Villa El Salvador",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-19",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X2",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "46059",
       "nombre": "Cesar",
