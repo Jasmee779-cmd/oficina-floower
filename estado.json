@@ -31,9 +31,9 @@
  },
  {
   "id": "marketing",
-  "estado": "trabajando",
-  "tarea": "organico dias 11 al 15",
-  "ts": "2026-12-20T00:11:59-05:00"
+  "estado": "bloqueado",
+  "tarea": "limite ChatGPT hasta 4:04 am",
+  "ts": "2026-12-20T00:13:49-05:00"
  },
  {
   "id": "contable",
