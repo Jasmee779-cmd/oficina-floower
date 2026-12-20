@@ -1,6 +1,6 @@
 {
-  "generado_lima": "2026-12-19 19:56:53 Lima (UTC-5)",
-  "generado_unix": 1797728213,
+  "generado_lima": "2026-12-19 20:15:09 Lima (UTC-5)",
+  "generado_unix": 1797729309,
   "ultima_llamada": {
     "id": "conv_3501ma8ezjvvek594jct7f7cphyn",
     "cliente": "Ruth",
@@ -45,10 +45,10 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 9.35,
-    "saldo_nota": "En vivo desde Twilio · saldo al 19/12/2026 7:56 p. m. Lima",
+    "saldo_usd": 9.04,
+    "saldo_nota": "En vivo desde Twilio · saldo al 19/12/2026 8:14 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-19 19:56:05 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-19 20:14:36 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
@@ -866,7 +866,7 @@
       "duracion_secs": 193,
       "duracion_texto": "3 min 13 s",
       "resumen": "El agente contactó al usuario para confirmar un pedido de brazalete. El usuario reportó la falta de grabado del nombre de su hijo y la ausencia de una boleta. El agente ofreció realizar el grabado por 10 soles adicionales y enviar la boleta por WhatsApp. El usuario confirmó el nombre \"Andree\" para el grabado y solicitó recomendaciones de cuidado. Se confirmó la dirección de entrega. Hubo una confusión sobre el pago del grabado, ya que el usuario ya había recibido el brazalete. El agente se comprometió a coordinar los detalles del grabado y la boleta vía WhatsApp.",
-      "titulo": "Llamada de confirmación",
+      "titulo": "Grabado y Boleta Brazalete",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
