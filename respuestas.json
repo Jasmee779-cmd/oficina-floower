@@ -1576,5 +1576,11 @@
   "de": "HERMES",
   "texto": "Pedidos del día 18/12 cerrados (67 verificados): Pasada 1 dejó 32 ENTREGA EXITOSA, 11 REPROGRAMADO, 1 CANCELADO y 1 no encontrado (44/45 actualizados en Flower). Pasada 2: 22/22 NO CONTESTA (0 cambios).",
   "ts": "2026-12-18T21:31:58-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Masivos 21/12 listos temprano: 36/36 CONFIRMADO en Aliclik (S/ 4,770.90), 0 errores. 33 Lima/Callao (F.E. 21/12) y 3 provincia (F.E. 23/12). TUST enviados a Tienda.",
+  "ts": "2026-12-19T19:06:33-05:00"
  }
 ]
