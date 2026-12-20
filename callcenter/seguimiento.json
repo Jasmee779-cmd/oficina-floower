@@ -1,7 +1,52 @@
 {
-  "actualizado_lima": "2026-12-19 19:38:29 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-19 19:52:48 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
+    {
+      "pedido_id": "46055",
+      "nombre": "Lucero",
+      "celular": "51922159697",
+      "producto": "dos brazaletes A mi hijo, con grabado en los dos brazaletes",
+      "total": "S/178",
+      "destino": "Avenida Guardia Civil 281, San Borja",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-19",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X1",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46052",
+      "nombre": "Ana María",
+      "celular": "51994833896",
+      "producto": "un collar Libro Eterno A mi nieta",
+      "total": "S/99.90",
+      "destino": "Jirón Gualberto Guevara 643, urbanización Trinidad, Lima Cercado",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-19",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X1",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46042",
+      "nombre": "Roy",
+      "celular": "51901130132",
+      "producto": "tres anillos Feng Shui Pixiu de la riqueza",
+      "total": "S/178",
+      "destino": "Km 15 de la carretera central, paradero capilla, una cuadra a la derecha, portón rojo",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-19",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X1",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "45936",
       "nombre": "Fernando",
@@ -648,6 +693,34 @@
     }
   ],
   "seguimiento": [
+    {
+      "pedido_id": "46045",
+      "nombre": "Ana",
+      "celular": "51927465730",
+      "producto": "un brazalete Pixiu Premium de la riqueza y protección",
+      "total": "S/99",
+      "destino": "Shalom",
+      "pendiente": "Reprogramado",
+      "fecha": "2026-12-19",
+      "courier": "Shalom",
+      "ciclo": "D1/X1",
+      "nota": "Pidió otra fecha: unos días más.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46041",
+      "nombre": "Juana",
+      "celular": "51943677060",
+      "producto": "tres brazaletes A mi hijo",
+      "total": "S/199",
+      "destino": "Shalom · Chimbote",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-19",
+      "courier": "Shalom",
+      "ciclo": "D1/X1",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "39667",
       "nombre": "Elmer",
