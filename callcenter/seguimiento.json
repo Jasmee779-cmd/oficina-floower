@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-19 19:52:48 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-19 19:56:53 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -18,6 +18,21 @@
       "origen": "llamada"
     },
     {
+      "pedido_id": "46053",
+      "nombre": "Ruth",
+      "celular": "51977219438",
+      "producto": "tres collares Libro Eterno A mi nieta",
+      "total": "S/209.90",
+      "destino": "Urbanización Santa Beatriz de Surco, Villa El Salvador",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-19",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X2",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
       "pedido_id": "46052",
       "nombre": "Ana María",
       "celular": "51994833896",
@@ -29,6 +44,21 @@
       "fecha": "2026-12-19",
       "courier": "Contraentrega",
       "ciclo": "D1/X1",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46043",
+      "nombre": "Victoria",
+      "celular": "51948943574",
+      "producto": "dos collares Libro Eterno A mi nieta",
+      "total": "S/169.90",
+      "destino": "Avenida Sol Naciente, manzana A, lote 6",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-19",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X2",
       "nota": "Confirmó contraentrega por llamada de Sofía.",
       "origen": "llamada"
     },
@@ -705,6 +735,20 @@
       "courier": "Shalom",
       "ciclo": "D1/X1",
       "nota": "Pidió otra fecha: unos días más.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46044",
+      "nombre": "Martinez",
+      "celular": "51996671144",
+      "producto": "un brazalete A mi hijo",
+      "total": "S/99",
+      "destino": "Contraentrega · Lima",
+      "pendiente": "Consulta pendiente",
+      "fecha": "2026-12-19",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X2",
+      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
       "origen": "llamada"
     },
     {
