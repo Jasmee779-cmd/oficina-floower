@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-20 19:37:51 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-20 19:55:57 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -14,6 +14,51 @@
       "fecha": "2026-12-20",
       "courier": "Contraentrega",
       "ciclo": "D1/X1",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46085",
+      "nombre": "Ally",
+      "celular": "51947259551",
+      "producto": "un brazalete A mi hijo con grabado personalizado y una pulsera Corazón Infinito A mi hija",
+      "total": "S/168.40",
+      "destino": "Mariscal Cáceres 345, Surquillo",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-20",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X3",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46074",
+      "nombre": "Henry",
+      "celular": "51986478627",
+      "producto": "un collar A mi esposa con proyección Te amo, con dedicatoria personalizada",
+      "total": "S/109",
+      "destino": "Jirón Doña Ana, Surco",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-20",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X3",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "",
+      "nombre": "—",
+      "celular": "51947401283",
+      "producto": "—",
+      "total": "—",
+      "destino": "Contraentrega",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-20",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X3",
       "nota": "Confirmó contraentrega por llamada de Sofía.",
       "origen": "llamada"
     },
@@ -780,6 +825,20 @@
       "courier": "Shalom",
       "ciclo": "D2/X3",
       "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46051",
+      "nombre": "Arturo",
+      "celular": "51994609735",
+      "producto": "cuatro anillos Feng Shui Pixiu de la riqueza y una pulsera Feng Shui Premium",
+      "total": "S/261",
+      "destino": "Contraentrega · Lima",
+      "pendiente": "Consulta pendiente",
+      "fecha": "2026-12-20",
+      "courier": "Contraentrega",
+      "ciclo": "D2/X6",
+      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
       "origen": "llamada"
     },
     {
