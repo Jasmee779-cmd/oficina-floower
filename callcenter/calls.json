@@ -1,22 +1,22 @@
 {
-  "generado_lima": "2026-12-21 12:44:44 Lima (UTC-5)",
-  "generado_unix": 1797875084,
+  "generado_lima": "2026-12-21 12:45:26 Lima (UTC-5)",
+  "generado_unix": 1797875126,
   "ultima_llamada": {
-    "id": "conv_8101macs5nhqfhyrs7qwx6cwzag4",
-    "cliente": "Leonel",
-    "pedido_id": "46061",
-    "fecha_hora_lima": "21/12/2026 12:07:47 pm",
-    "texto": "21/12/2026 12:07:47 pm Lima"
+    "id": "conv_3701macv8h5sfsb9awszgmy1nddw",
+    "cliente": "Marco",
+    "pedido_id": "46062",
+    "fecha_hora_lima": "21/12/2026 12:44:17 pm",
+    "texto": "21/12/2026 12:44:17 pm Lima"
   },
   "ultima_ronda": {
     "fecha": "21/12/2026",
-    "inicio_lima": "12:07:47 pm",
-    "fin_lima": "12:07:47 pm",
+    "inicio_lima": "12:44:17 pm",
+    "fin_lima": "12:44:17 pm",
     "llamadas": 1,
-    "texto": "21/12/2026 12:07–12:07 pm Lima · 1 llamada"
+    "texto": "21/12/2026 12:44–12:44 pm Lima · 1 llamada"
   },
   "conteos": {
-    "llamadas": 1907,
+    "llamadas": 1908,
     "confirmados": 59,
     "seguimiento": 25,
     "cola": 50
@@ -55,35 +55,35 @@
   "kpis": {
     "fecha_referencia_lima": "2026-12-21",
     "hoy": {
-      "total": 53,
+      "total": 54,
       "conectables": 52,
       "confirmadas": 3,
       "reprogramadas": 0,
       "canceladas": 0,
       "no_contesta": 48,
-      "errores": 1,
+      "errores": 2,
       "tasa_confirmacion_pct": 6,
       "monto_confirmado": 416.4
     },
     "semana": {
-      "total": 801,
+      "total": 802,
       "conectables": 775,
       "confirmadas": 46,
       "reprogramadas": 7,
       "canceladas": 5,
       "no_contesta": 699,
-      "errores": 26,
+      "errores": 27,
       "tasa_confirmacion_pct": 6,
       "monto_confirmado": 5740.3
     },
     "total_historico": {
-      "total": 1907,
+      "total": 1908,
       "conectables": 1785,
       "confirmadas": 118,
       "reprogramadas": 20,
       "canceladas": 23,
       "no_contesta": 1566,
-      "errores": 122,
+      "errores": 123,
       "tasa_confirmacion_pct": 7,
       "monto_confirmado": 17701.6
     }
@@ -204,12 +204,12 @@
       "fecha_entrega": "el martes 22 de diciembre",
       "courier": "Contraentrega",
       "envio_texto": "Contraentrega · Lima",
-      "ciclo": "D3/X10",
+      "ciclo": "D3/X11",
       "proximo": "D3 · solo mensaje (Confirmaciones / Supervisor)",
-      "ultima_llamada": "21/12/2026 11:15:15 am",
-      "ultimo_resultado": "NO CONTESTA",
+      "ultima_llamada": "21/12/2026 12:44:17 pm",
+      "ultimo_resultado": "ERROR",
       "estado": "Pendiente · D3 · solo mensaje (Confirmaciones / Supervisor)",
-      "_conv": "conv_4701macp5fhvegz8tvardvczdzts"
+      "_conv": "conv_3701macv8h5sfsb9awszgmy1nddw"
     },
     {
       "pedido_id": "46063",
@@ -901,6 +901,54 @@
     }
   ],
   "llamadas": [
+    {
+      "id": "conv_3701macv8h5sfsb9awszgmy1nddw",
+      "fecha_unix": 1797875057,
+      "fecha_iso": "2026-12-21",
+      "fecha_corta": "21/12/2026",
+      "hora_lima": "12:44:17 pm",
+      "fecha_hora_lima": "21/12/2026 12:44:17 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Marco",
+      "celular": "+51957930201",
+      "celular_digits": "51957930201",
+      "celular_mask": "+51 957 *** 201",
+      "celular_ult4": "0201",
+      "pedido_id": "46062",
+      "producto": "un collar A mi esposa con proyección Te amo, con dedicatoria personalizada",
+      "monto_num": 109.0,
+      "monto_texto": "S/109",
+      "direccion": "Chorrillos",
+      "fecha_entrega": "el martes 22 de diciembre",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "ERROR",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 3,
+      "ciclo_x": 11,
+      "courier": "Contraentrega",
+      "categoria": "ERROR"
+    },
     {
       "id": "conv_8101macs5nhqfhyrs7qwx6cwzag4",
       "fecha_unix": 1797872867,
