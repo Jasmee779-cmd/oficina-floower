@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-20 20:07:30 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-20 20:20:28 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -44,6 +44,21 @@
       "fecha": "2026-12-20",
       "courier": "Contraentrega",
       "ciclo": "D1/X3",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46068",
+      "nombre": "Elmer",
+      "celular": "51931885437",
+      "producto": "un collar Corazón Grabado Para mi esposa, con presentación premium",
+      "total": "S/99",
+      "destino": "Mz N, Lt 9, AA.HH. Enrique Montenegro, San Juan de Lurigancho",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-20",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X4",
       "nota": "Confirmó contraentrega por llamada de Sofía.",
       "origen": "llamada"
     },
@@ -813,6 +828,20 @@
     }
   ],
   "seguimiento": [
+    {
+      "pedido_id": "46114",
+      "nombre": "Dora",
+      "celular": "51997971545",
+      "producto": "un brazalete A mi hijo, con grabado personalizado",
+      "total": "S/109",
+      "destino": "Contraentrega · Lima",
+      "pendiente": "Consulta pendiente",
+      "fecha": "2026-12-20",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X3",
+      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "46072",
       "nombre": "Saúl",
