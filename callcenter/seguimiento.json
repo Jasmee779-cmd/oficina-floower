@@ -1,7 +1,37 @@
 {
-  "actualizado_lima": "2026-12-21 11:09:38 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-21 11:21:54 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
+    {
+      "pedido_id": "46134",
+      "nombre": "Enrique",
+      "celular": "51995894804",
+      "producto": "un regalo especial: rosa eterna con collar A mi hija",
+      "total": "S/149",
+      "destino": "Malecón de la Marina 260, Miraflores",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-21",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X2",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46103",
+      "nombre": "Fryda",
+      "celular": "51957648929",
+      "producto": "un brazalete A mi hijo con grabado personalizado y una pulsera Corazón Infinito A mi hija",
+      "total": "S/168.40",
+      "destino": "Alfa y Omega, manzana Ñ, lote 6, Ate",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-21",
+      "courier": "Contraentrega",
+      "ciclo": "D2/X8",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "46124",
       "nombre": "Luis",
@@ -859,6 +889,34 @@
   ],
   "seguimiento": [
     {
+      "pedido_id": "46065",
+      "nombre": "Dalila",
+      "celular": "51954118449",
+      "producto": "un collar Libro Eterno A mi nieta",
+      "total": "S/99.90",
+      "destino": "Agencia (adelanto) · Arequipa",
+      "pendiente": "Consulta pendiente",
+      "fecha": "2026-12-21",
+      "courier": "Shalom",
+      "ciclo": "D3/X3",
+      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46060",
+      "nombre": "Eduardo",
+      "celular": "51930276664",
+      "producto": "un collar A mi esposa con proyección Te amo",
+      "total": "S/99",
+      "destino": "Olva Courier · Mazamari",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-21",
+      "courier": "Olva",
+      "ciclo": "D3/X6",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
+    },
+    {
       "pedido_id": "46120",
       "nombre": "Máximo",
       "celular": "51964381481",
@@ -926,20 +984,6 @@
       "courier": "",
       "ciclo": "D1/X5",
       "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "46065",
-      "nombre": "Dalila",
-      "celular": "51954118449",
-      "producto": "un collar Libro Eterno A mi nieta",
-      "total": "S/99.90",
-      "destino": "Shalom · Arequipa",
-      "pendiente": "Consulta pendiente",
-      "fecha": "2026-12-19",
-      "courier": "Shalom",
-      "ciclo": "D2/X2",
-      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
       "origen": "llamada"
     },
     {
