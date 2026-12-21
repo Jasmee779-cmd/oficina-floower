@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-21 13:58:11 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-21 14:09:35 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -899,6 +899,20 @@
       "fecha": "2026-12-21",
       "courier": "Shalom",
       "ciclo": "D1/X4",
+      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46097",
+      "nombre": "Jenny",
+      "celular": "51948566560",
+      "producto": "un brazalete A mi hijo, con grabado personalizado",
+      "total": "S/109",
+      "destino": "Shalom · Huánuco",
+      "pendiente": "Consulta pendiente",
+      "fecha": "2026-12-21",
+      "courier": "Shalom",
+      "ciclo": "D2/X6",
       "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
       "origen": "llamada"
     },
