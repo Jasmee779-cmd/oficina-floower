@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-21 16:10:14 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-21 16:25:36 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -59,6 +59,21 @@
       "fecha": "2026-12-21",
       "courier": "Contraentrega",
       "ciclo": "D2/X8",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46101",
+      "nombre": "Raquel",
+      "celular": "51994336024",
+      "producto": "un brazalete A mi hijo, con grabado personalizado",
+      "total": "S/109",
+      "destino": "Jirón Bello Horizonte 1852, San Martín de Porres",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-21",
+      "courier": "Contraentrega",
+      "ciclo": "D2/X10",
       "nota": "Confirmó contraentrega por llamada de Sofía.",
       "origen": "llamada"
     },
@@ -918,6 +933,20 @@
     }
   ],
   "seguimiento": [
+    {
+      "pedido_id": "46143",
+      "nombre": "Lidio",
+      "celular": "51964474363",
+      "producto": "un anillo Feng Shui Pixiu de la riqueza",
+      "total": "S/89",
+      "destino": "Olva Courier · Huancayo",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-21",
+      "courier": "Olva",
+      "ciclo": "D1/X7",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "46138",
       "nombre": "Alfonso",
