@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-21 14:09:35 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-21 14:25:20 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -888,6 +888,20 @@
     }
   ],
   "seguimiento": [
+    {
+      "pedido_id": "46138",
+      "nombre": "Alfonso",
+      "celular": "51904617159",
+      "producto": "un collar A mi esposa con proyección Te amo",
+      "total": "S/99",
+      "destino": "Shalom · Pisco",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-21",
+      "courier": "Shalom",
+      "ciclo": "D1/X5",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "46135",
       "nombre": "Silvia",
