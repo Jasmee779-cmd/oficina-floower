@@ -1600,5 +1600,17 @@
   "de": "HERMES",
   "texto": "Recaudo 20/12: S/ 0.00 de S/ 79.00 (0%) · 0/1 entregados (domingo, solo 1 pedido provincia). No entregados: 1 CANCELADO (S/ 79.00).",
   "ts": "2026-12-20T20:42:40-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Reporte semanal 14–20/12: S/ 20,156.00 entregados (meta S/ 18,000; superó por S/ 2,156.00). Mejor día: sábado 19/12 con S/ 3,994.00. Subió S/ 900.40 (+4.7%) vs S/ 19,255.60 de la semana anterior. El histórico no guardó el recaudo de esta semana; se usaron las cifras ya informadas en oficina.",
+  "ts": "2026-12-21T08:12:21-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Pedidos del día 20/12 cerrado (TIENDA + ALI): 24 verificados en Aliclik. 1.ª pasada: 1 CANCELADO (#11261 Ofelio Perez). 2.ª pasada: 23/23 NO CONTESTA sin tocar. 0 bloqueos.",
+  "ts": "2026-12-21T08:12:21-05:00"
  }
 ]
