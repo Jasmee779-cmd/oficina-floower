@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-21 18:05:10 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-21 18:15:04 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -89,6 +89,21 @@
       "fecha": "2026-12-21",
       "courier": "Contraentrega",
       "ciclo": "D2/X10",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46062",
+      "nombre": "Marco",
+      "celular": "51957930201",
+      "producto": "un collar A mi esposa con proyección Te amo, con dedicatoria personalizada",
+      "total": "S/109",
+      "destino": "Chorrillos",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-21",
+      "courier": "Contraentrega",
+      "ciclo": "D3/X20",
       "nota": "Confirmó contraentrega por llamada de Sofía.",
       "origen": "llamada"
     },
@@ -992,6 +1007,20 @@
       "origen": "llamada"
     },
     {
+      "pedido_id": "46137",
+      "nombre": "Eduardo",
+      "celular": "51982156222",
+      "producto": "un regalo inolvidable: rosa eterna con collar A mi hija",
+      "total": "S/139",
+      "destino": "Agencia (adelanto) · Cusco",
+      "pendiente": "Consulta pendiente",
+      "fecha": "2026-12-21",
+      "courier": "Shalom",
+      "ciclo": "D1/X10",
+      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
+      "origen": "llamada"
+    },
+    {
       "pedido_id": "46135",
       "nombre": "Silvia",
       "celular": "51958721598",
@@ -1003,6 +1032,20 @@
       "courier": "Shalom",
       "ciclo": "D1/X4",
       "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46098",
+      "nombre": "Cesar",
+      "celular": "51913630136",
+      "producto": "un regalo especial: rosa eterna con collar A mi hija",
+      "total": "S/149",
+      "destino": "Shalom · Supe",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-21",
+      "courier": "Shalom",
+      "ciclo": "D2/X13",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
       "origen": "llamada"
     },
     {
