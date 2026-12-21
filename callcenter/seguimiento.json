@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-20 21:42:12 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-20 21:55:10 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -14,6 +14,21 @@
       "fecha": "2026-12-20",
       "courier": "Contraentrega",
       "ciclo": "D1/X4",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46121",
+      "nombre": "Norma",
+      "celular": "51966699632",
+      "producto": "un brazalete A mi hijo, con grabado personalizado",
+      "total": "S/109",
+      "destino": "Avenida Manuel Cipriano Dulanto 1414, Pueblo Libre",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-20",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X6",
       "nota": "Confirmó contraentrega por llamada de Sofía.",
       "origen": "llamada"
     },

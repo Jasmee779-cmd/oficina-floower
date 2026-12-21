@@ -1,25 +1,25 @@
 {
-  "generado_lima": "2026-12-20 21:42:12 Lima (UTC-5)",
-  "generado_unix": 1797820932,
+  "generado_lima": "2026-12-20 21:55:10 Lima (UTC-5)",
+  "generado_unix": 1797821710,
   "ultima_llamada": {
-    "id": "conv_1601mab7h38tewj8nmq50mj4j0p6",
+    "id": "conv_0201mab7ss7xf05teq1z2adeks5a",
     "cliente": "Norma",
     "pedido_id": "46121",
-    "fecha_hora_lima": "20/12/2026 9:40:31 pm",
-    "texto": "20/12/2026 9:40:31 pm Lima"
+    "fecha_hora_lima": "20/12/2026 9:45:15 pm",
+    "texto": "20/12/2026 9:45:15 pm Lima"
   },
   "ultima_ronda": {
     "fecha": "20/12/2026",
     "inicio_lima": "9:40:17 pm",
-    "fin_lima": "9:40:31 pm",
-    "llamadas": 2,
-    "texto": "20/12/2026 9:40–9:40 pm Lima · 2 llamadas"
+    "fin_lima": "9:45:15 pm",
+    "llamadas": 4,
+    "texto": "20/12/2026 9:40–9:45 pm Lima · 4 llamadas"
   },
   "conteos": {
-    "llamadas": 1852,
-    "confirmados": 56,
+    "llamadas": 1854,
+    "confirmados": 57,
     "seguimiento": 35,
-    "cola": 53
+    "cola": 52
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
   "agente": {
@@ -45,47 +45,47 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 1.11,
-    "saldo_nota": "En vivo desde Twilio · saldo al 20/12/2026 9:41 p. m. Lima",
+    "saldo_usd": 0.87,
+    "saldo_nota": "En vivo desde Twilio · saldo al 20/12/2026 9:54 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-20 21:41:36 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-20 21:54:33 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": true
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-20",
     "hoy": {
-      "total": 198,
-      "conectables": 178,
-      "confirmadas": 8,
+      "total": 200,
+      "conectables": 180,
+      "confirmadas": 9,
       "reprogramadas": 1,
       "canceladas": 1,
-      "no_contesta": 166,
+      "no_contesta": 167,
       "errores": 20,
-      "tasa_confirmacion_pct": 4,
-      "monto_confirmado": 724.3
+      "tasa_confirmacion_pct": 5,
+      "monto_confirmado": 833.3
     },
     "semana": {
-      "total": 842,
-      "conectables": 808,
-      "confirmadas": 53,
+      "total": 844,
+      "conectables": 810,
+      "confirmadas": 54,
       "reprogramadas": 8,
       "canceladas": 5,
-      "no_contesta": 724,
+      "no_contesta": 725,
       "errores": 34,
       "tasa_confirmacion_pct": 7,
-      "monto_confirmado": 7157.9
+      "monto_confirmado": 7266.9
     },
     "total_historico": {
-      "total": 1852,
-      "conectables": 1731,
-      "confirmadas": 114,
+      "total": 1854,
+      "conectables": 1733,
+      "confirmadas": 115,
       "reprogramadas": 20,
       "canceladas": 23,
-      "no_contesta": 1517,
+      "no_contesta": 1518,
       "errores": 121,
       "tasa_confirmacion_pct": 7,
-      "monto_confirmado": 17176.2
+      "monto_confirmado": 17285.2
     }
   },
   "confirmados_extra": {
@@ -836,22 +836,6 @@
       "_conv": "conv_0201mab5tv31f50amkkws4jgfdnz"
     },
     {
-      "pedido_id": "46121",
-      "cliente": "Norma",
-      "celular": "+51966699632",
-      "producto": "un brazalete A mi hijo, con grabado personalizado",
-      "monto_texto": "S/109",
-      "fecha_entrega": "el lunes 21 de diciembre",
-      "courier": "Contraentrega",
-      "envio_texto": "Contraentrega · Lima",
-      "ciclo": "D1/X5",
-      "proximo": "D1 · Ronda 6",
-      "ultima_llamada": "20/12/2026 9:40:31 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 6",
-      "_conv": "conv_1601mab7h38tewj8nmq50mj4j0p6"
-    },
-    {
       "pedido_id": "46127",
       "cliente": "Nely",
       "celular": "+51942684707",
@@ -860,12 +844,12 @@
       "fecha_entrega": "el lunes 21 de diciembre",
       "courier": "Contraentrega",
       "envio_texto": "Contraentrega · Lima",
-      "ciclo": "D1/X1",
-      "proximo": "D1 · Ronda 2",
-      "ultima_llamada": "20/12/2026 9:40:17 pm",
+      "ciclo": "D1/X2",
+      "proximo": "D1 · Ronda 3",
+      "ultima_llamada": "20/12/2026 9:44:58 pm",
       "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 2",
-      "_conv": "conv_3301mab7h827e60ry6pa6qfa7tyk"
+      "estado": "Pendiente · D1 · Ronda 3",
+      "_conv": "conv_9101mab7st9bffm8ft0bhhbbn8c0"
     },
     {
       "pedido_id": "—",
@@ -949,6 +933,223 @@
     }
   ],
   "llamadas": [
+    {
+      "id": "conv_0201mab7ss7xf05teq1z2adeks5a",
+      "fecha_unix": 1797821115,
+      "fecha_iso": "2026-12-20",
+      "fecha_corta": "20/12/2026",
+      "hora_lima": "9:45:15 pm",
+      "fecha_hora_lima": "20/12/2026 9:45:15 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Norma",
+      "celular": "+51966699632",
+      "celular_digits": "51966699632",
+      "celular_mask": "+51 966 *** 632",
+      "celular_ult4": "9632",
+      "pedido_id": "46121",
+      "producto": "un brazalete A mi hijo, con grabado personalizado",
+      "monto_num": 109.0,
+      "monto_texto": "S/109",
+      "direccion": "Avenida Manuel Cipriano Dulanto 1414, Pueblo Libre",
+      "fecha_entrega": "el lunes 21 de diciembre",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 151,
+      "duracion_texto": "2 min 31 s",
+      "resumen": "La conversación se centró en la confirmación de un pedido de un brazalete para Lima. La usuaria solicitó grabar el nombre de su hijo, \"Óscar Hugo\", en el brazalete. El agente eximió el costo adicional de 10 soles por el grabado como una excepción por ser la primera compra. Se confirmaron los datos de entrega en Avenida Manuel Cipriano Dulanto 1414, Pueblo Libre, y el total de 109 soles. Finalmente, la usuaria pidió que el motorizado la contacte por WhatsApp para coordinar la entrega, a lo que el agente accedió.",
+      "titulo": "Confirmación Pedido Brazalete",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.2573,
+      "audio_url": "audio/conv_0201mab7ss7xf05teq1z2adeks5a.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 4,
+          "rol": "cliente",
+          "texto": "Diga."
+        },
+        {
+          "segundo": 6,
+          "rol": "agente",
+          "texto": "Hola, le llamo para confirmar su pedido del brazalete A mi hijo para Lima, ¿correcto?"
+        },
+        {
+          "segundo": 15,
+          "rol": "cliente",
+          "texto": "Correcto, pero, este, no soltero ni el nombre de mi hijo. No sé qué nombre le van a poner, porque ya, ya también deseo que le coloquen eso."
+        },
+        {
+          "segundo": 22,
+          "rol": "agente",
+          "texto": "Entiendo, no se preocupe. Como es un brazalete de cuero con un nudo infinito bañado en plata, sí podemos realizar el grabado en el broche metálico por diez soles adicionales. ¿Desea que le grabe el nombre de su hijo en el brazalete por esos diez soles, o prefiere que solo lleve la tarjeta con el mensaje especial?"
+        },
+        {
+          "segundo": 43,
+          "rol": "cliente",
+          "texto": "No, quiero su nombre, que le pongan su nombre."
+        },
+        {
+          "segundo": 47,
+          "rol": "agente",
+          "texto": "Está bien, por ser su primera compra le haré la excepción y no le cobraré los diez soles adicionales por el grabado. Por favor, dígame el nombre que desea grabar para anotarlo correctamente."
+        },
+        {
+          "segundo": 59,
+          "rol": "cliente",
+          "texto": "Óscar Hugo."
+        },
+        {
+          "segundo": 61,
+          "rol": "agente",
+          "texto": "Entonces sería..."
+        },
+        {
+          "segundo": 61,
+          "rol": "cliente",
+          "texto": "Óscar."
+        },
+        {
+          "segundo": 63,
+          "rol": "agente",
+          "texto": "Entonces sería Ós..."
+        },
+        {
+          "segundo": 64,
+          "rol": "cliente",
+          "texto": "Ajá. No. Ah, mayormente es el completo, pero se escribe por separado."
+        },
+        {
+          "segundo": 71,
+          "rol": "agente",
+          "texto": "Entiendo, entonces sería Óscar Hugo, ¿correcto?"
+        },
+        {
+          "segundo": 74,
+          "rol": "cliente",
+          "texto": "Así-- correcto. Así es, muy amable."
+        },
+        {
+          "segundo": 79,
+          "rol": "agente",
+          "texto": "Muchas gracias. ¿Me confirma si los datos de entrega son correctos? La dirección es Avenida Manuel Cipriano Dulanto mil cuatrocientos catorce, en Pueblo Libre, referencia altura de Daniel Hernández."
+        },
+        {
+          "segundo": 92,
+          "rol": "cliente",
+          "texto": "Correcto."
+        },
+        {
+          "segundo": 94,
+          "rol": "agente",
+          "texto": "..."
+        },
+        {
+          "segundo": 94,
+          "rol": "cliente",
+          "texto": "Me dice la hora y el día, por favor, para estar atenta, porque ."
+        },
+        {
+          "segundo": 101,
+          "rol": "agente",
+          "texto": "Su pedido está siendo alistado hoy para entregarse mañana lunes veintiuno de diciembre. El total es de ciento nueve soles y el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias, Norma. Que tenga un excelente día."
+        },
+        {
+          "segundo": 116,
+          "rol": "cliente",
+          "texto": "Por favor. Y así le decía que a la hora de que-- en vez de llamar, que me mand-- me envíen un mensaje, porque, mire, yo casi no le iba a responder, pero como no la tengo agendada, o sí, por eso que a veces corto, digo sí y después corto, ¿no? Pero he visto nuev-nuevamente el momento, si le hubiera podido contestar. El motorizado o la empresa que venga, por favor, mándeme un mensaje y yo voy a estar atenta a ese mensaje."
+        },
+        {
+          "segundo": 141,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente, Norma. Le indicaré al motorizado que le escriba un mensaje por WhatsApp para coordinar la entrega y así pueda estar..."
+        },
+        {
+          "segundo": 149,
+          "rol": "cliente",
+          "texto": "Perfecto."
+        },
+        {
+          "segundo": 150,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 150,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió y aceptó la coordinación por WhatsApp. Esperé más de cinco segundos en silencio.]"
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 6,
+      "courier": "Contraentrega",
+      "categoria": "CONFIRMADO"
+    },
+    {
+      "id": "conv_9101mab7st9bffm8ft0bhhbbn8c0",
+      "fecha_unix": 1797821098,
+      "fecha_iso": "2026-12-20",
+      "fecha_corta": "20/12/2026",
+      "hora_lima": "9:44:58 pm",
+      "fecha_hora_lima": "20/12/2026 9:44:58 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Nely",
+      "celular": "+51942684707",
+      "celular_digits": "51942684707",
+      "celular_mask": "+51 942 *** 707",
+      "celular_ult4": "4707",
+      "pedido_id": "46127",
+      "producto": "cuatro anillos Feng Shui Pixiu de la riqueza y una pulsera Feng Shui Premium",
+      "monto_num": 261.0,
+      "monto_texto": "S/261",
+      "direccion": "Fray Angélico 459, San Borja",
+      "fecha_entrega": "el lunes 21 de diciembre",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 2,
+      "courier": "Contraentrega",
+      "categoria": "SIN RESPUESTA"
+    },
     {
       "id": "conv_1601mab7h38tewj8nmq50mj4j0p6",
       "fecha_unix": 1797820831,
