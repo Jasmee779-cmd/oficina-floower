@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-21 17:51:57 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-21 18:05:10 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -89,6 +89,21 @@
       "fecha": "2026-12-21",
       "courier": "Contraentrega",
       "ciclo": "D2/X10",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "39686",
+      "nombre": "Karen",
+      "celular": "51939369726",
+      "producto": "Cortina LED Inteligente NovaLux de 3 por 3 metros",
+      "total": "S/249",
+      "destino": "Condominio Ciudad Nueva, puerta 2, calle Pisac 285, Callao",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-21",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X1",
       "nota": "Confirmó contraentrega por llamada de Sofía.",
       "origen": "llamada"
     },
@@ -1029,6 +1044,20 @@
       "fecha": "2026-12-21",
       "courier": "Olva",
       "ciclo": "D3/X6",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "39682",
+      "nombre": "Pedro",
+      "celular": "51959867447",
+      "producto": "tres kits de antena con decodificador",
+      "total": "S/250",
+      "destino": "Shalom · Tacna",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-21",
+      "courier": "Shalom",
+      "ciclo": "D1/X2",
       "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
       "origen": "llamada"
     },
