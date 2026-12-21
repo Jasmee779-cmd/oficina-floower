@@ -1,7 +1,22 @@
 {
-  "actualizado_lima": "2026-12-20 19:29:23 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-20 19:37:51 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
+    {
+      "pedido_id": "46118",
+      "nombre": "Betsy",
+      "celular": "51912652071",
+      "producto": "un brazalete A mi hijo",
+      "total": "S/99",
+      "destino": "Calle Los Laureles, manzana W, lote 1-2-3A-1B, urbanización Huertos de Lurín",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-20",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X1",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "46066",
       "nombre": "Marta",
@@ -753,6 +768,20 @@
     }
   ],
   "seguimiento": [
+    {
+      "pedido_id": "46072",
+      "nombre": "Saúl",
+      "celular": "51991325577",
+      "producto": "un collar Libro Eterno A mi nieta",
+      "total": "S/99.90",
+      "destino": "Shalom · Ilo",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-20",
+      "courier": "Shalom",
+      "ciclo": "D2/X3",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "46065",
       "nombre": "Dalila",
