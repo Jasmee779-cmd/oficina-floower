@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-20 20:26:22 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-20 20:38:21 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -829,6 +829,20 @@
   ],
   "seguimiento": [
     {
+      "pedido_id": "46120",
+      "nombre": "Máximo",
+      "celular": "51964381481",
+      "producto": "dos anillos Feng Shui Pixiu de la riqueza y una pulsera Feng Shui Premium",
+      "total": "S/172",
+      "destino": "Contraentrega · Lima",
+      "pendiente": "Reprogramado",
+      "fecha": "2026-12-20",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X5",
+      "nota": "Pidió otra fecha: jueves o viernes de la siguiente semana.",
+      "origen": "llamada"
+    },
+    {
       "pedido_id": "46114",
       "nombre": "Dora",
       "celular": "51997971545",
@@ -868,6 +882,20 @@
       "courier": "Contraentrega",
       "ciclo": "D2/X6",
       "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "",
+      "nombre": "—",
+      "celular": "51993690131",
+      "producto": "—",
+      "total": "—",
+      "destino": "—",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-20",
+      "courier": "",
+      "ciclo": "D1/X5",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
       "origen": "llamada"
     },
     {
