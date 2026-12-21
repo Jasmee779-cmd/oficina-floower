@@ -1594,5 +1594,11 @@
   "de": "HERMES",
   "texto": "Pedidos del día 19/12 cerrado (TIENDA + ALI): 73 verificados en Aliclik, 49 actualizados en Flower (29 ENTREGA EXITOSA, 14 REPROGRAMADO, 4 CANCELADO, 2 RECHAZADO→CANCELADO). 24 NO CONTESTA sin tocar (3 en 1.ª pasada, 21 en 2.ª). 0 bloqueos.",
   "ts": "2026-12-19T21:19:26-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Recaudo 20/12: S/ 0.00 de S/ 79.00 (0%) · 0/1 entregados (domingo, solo 1 pedido provincia). No entregados: 1 CANCELADO (S/ 79.00).",
+  "ts": "2026-12-20T20:42:40-05:00"
  }
 ]
