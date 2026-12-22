@@ -1,25 +1,25 @@
 {
-  "generado_lima": "2026-12-22 18:02:44 Lima (UTC-5)",
-  "generado_unix": 1797980564,
+  "generado_lima": "2026-12-22 18:03:38 Lima (UTC-5)",
+  "generado_unix": 1797980618,
   "ultima_llamada": {
-    "id": "conv_7001mafzv1rse0esmf178w7ysbjd",
+    "id": "conv_8701mafzvvave16a7rxcgxwy1mf7",
     "cliente": "Sandra",
     "pedido_id": "46259",
-    "fecha_hora_lima": "22/12/2026 6:02:08 pm",
-    "texto": "22/12/2026 6:02:08 pm Lima"
+    "fecha_hora_lima": "22/12/2026 6:02:39 pm",
+    "texto": "22/12/2026 6:02:39 pm Lima"
   },
   "ultima_ronda": {
     "fecha": "22/12/2026",
     "inicio_lima": "6:01:42 pm",
-    "fin_lima": "6:02:08 pm",
-    "llamadas": 2,
-    "texto": "22/12/2026 6:01–6:02 pm Lima · 2 llamadas"
+    "fin_lima": "6:02:39 pm",
+    "llamadas": 3,
+    "texto": "22/12/2026 6:01–6:02 pm Lima · 3 llamadas"
   },
   "conteos": {
-    "llamadas": 2312,
+    "llamadas": 2313,
     "confirmados": 68,
     "seguimiento": 38,
-    "cola": 46
+    "cola": 45
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
   "agente": {
@@ -48,40 +48,40 @@
     "saldo_usd": 18.0,
     "saldo_nota": "En vivo desde Twilio · saldo al 22/12/2026 6:02 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-22 18:02:00 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-22 18:02:58 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-22",
     "hoy": {
-      "total": 45,
-      "conectables": 44,
+      "total": 46,
+      "conectables": 45,
       "confirmadas": 3,
       "reprogramadas": 0,
-      "canceladas": 1,
+      "canceladas": 2,
       "no_contesta": 40,
       "errores": 1,
       "tasa_confirmacion_pct": 7,
       "monto_confirmado": 415.8
     },
     "semana": {
-      "total": 1151,
-      "conectables": 1113,
+      "total": 1152,
+      "conectables": 1114,
       "confirmadas": 70,
       "reprogramadas": 7,
-      "canceladas": 9,
+      "canceladas": 10,
       "no_contesta": 1005,
       "errores": 38,
       "tasa_confirmacion_pct": 6,
       "monto_confirmado": 8480.0
     },
     "total_historico": {
-      "total": 2312,
-      "conectables": 2178,
+      "total": 2313,
+      "conectables": 2179,
       "confirmadas": 144,
       "reprogramadas": 20,
-      "canceladas": 27,
+      "canceladas": 28,
       "no_contesta": 1925,
       "errores": 134,
       "tasa_confirmacion_pct": 7,
@@ -628,22 +628,6 @@
       "_conv": "conv_9301madhdcsze6rry6r6a20hy878"
     },
     {
-      "pedido_id": "46259",
-      "cliente": "Sandra",
-      "celular": "+51941884123",
-      "producto": "tres brazaletes A mi hijo, con grabado personalizado",
-      "monto_texto": "S/209",
-      "fecha_entrega": "—",
-      "courier": "Shalom",
-      "envio_texto": "Agencia (adelanto) · Huánuco",
-      "ciclo": "D1/X6",
-      "proximo": "D1 · Ronda 7",
-      "ultima_llamada": "22/12/2026 6:02:08 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 7",
-      "_conv": "conv_7001mafzv1rse0esmf178w7ysbjd"
-    },
-    {
       "pedido_id": "46260",
       "cliente": "Maribel",
       "celular": "+51985544650",
@@ -838,6 +822,90 @@
   ],
   "llamadas": [
     {
+      "id": "conv_8701mafzvvave16a7rxcgxwy1mf7",
+      "fecha_unix": 1797980559,
+      "fecha_iso": "2026-12-22",
+      "fecha_corta": "22/12/2026",
+      "hora_lima": "6:02:39 pm",
+      "fecha_hora_lima": "22/12/2026 6:02:39 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Sandra",
+      "celular": "+51941884123",
+      "celular_digits": "51941884123",
+      "celular_mask": "+51 941 *** 123",
+      "celular_ult4": "4123",
+      "pedido_id": "46259",
+      "producto": "tres brazaletes A mi hijo, con grabado personalizado",
+      "monto_num": 209.0,
+      "monto_texto": "S/209",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Huánuco",
+      "agencia": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Huánuco",
+      "acepta_adelanto": null,
+      "resultado": "CANCELADO",
+      "es_prueba": false,
+      "duracion_secs": 32,
+      "duracion_texto": "32 s",
+      "resumen": "El agente contactó a Sandra para confirmar un pedido de tres brazaletes. Sandra solicitó la cancelación del pedido, indicando que la llegada del producto sería demasiado tarde. El agente aceptó la cancelación y agradeció su tiempo.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": "Muy tarde su llegada",
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0597,
+      "audio_url": "audio/conv_8701mafzvvave16a7rxcgxwy1mf7.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 3,
+          "rol": "agente",
+          "texto": "¿Qué tal? Le llamo para continuar con la confirmación de su pedido de los tres brazaletes..."
+        },
+        {
+          "segundo": 8,
+          "rol": "cliente",
+          "texto": "Cancelar, cancelar. No, no quiero comprar nada. Voy a cancelar."
+        },
+        {
+          "segundo": 12,
+          "rol": "agente",
+          "texto": "Entiendo, Sandra. ¿Me comenta el motivo, para tenerlo presente?"
+        },
+        {
+          "segundo": 19,
+          "rol": "cliente",
+          "texto": "Muy tarde su llegada."
+        },
+        {
+          "segundo": 22,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente su punto. Muchas gracias por su tiempo, Sandra. Que tenga un excelente día."
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 7,
+      "courier": "Shalom",
+      "categoria": "CANCELADO"
+    },
+    {
       "id": "conv_7001mafzv1rse0esmf178w7ysbjd",
       "fecha_unix": 1797980528,
       "fecha_iso": "2026-12-22",
@@ -867,7 +935,7 @@
       "duracion_secs": 6,
       "duracion_texto": "6 s",
       "resumen": "La conversación consiste únicamente en el saludo inicial del agente. No se produjo ninguna interacción posterior ni se discutió ningún tema.",
-      "titulo": "Llamada de confirmación",
+      "titulo": "Saludo inicial",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
