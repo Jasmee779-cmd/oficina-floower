@@ -1,22 +1,22 @@
 {
-  "generado_lima": "2026-12-22 18:07:56 Lima (UTC-5)",
-  "generado_unix": 1797980876,
+  "generado_lima": "2026-12-22 18:08:52 Lima (UTC-5)",
+  "generado_unix": 1797980932,
   "ultima_llamada": {
-    "id": "conv_5501mag04ayyfg68aywres243ah6",
+    "id": "conv_7501mag05qkqee68ezd962bewwbp",
     "cliente": "Fabio",
     "pedido_id": "46265",
-    "fecha_hora_lima": "22/12/2026 6:07:16 pm",
-    "texto": "22/12/2026 6:07:16 pm Lima"
+    "fecha_hora_lima": "22/12/2026 6:08:01 pm",
+    "texto": "22/12/2026 6:08:01 pm Lima"
   },
   "ultima_ronda": {
     "fecha": "22/12/2026",
     "inicio_lima": "6:01:42 pm",
-    "fin_lima": "6:07:16 pm",
-    "llamadas": 10,
-    "texto": "22/12/2026 6:01–6:07 pm Lima · 10 llamadas"
+    "fin_lima": "6:08:01 pm",
+    "llamadas": 11,
+    "texto": "22/12/2026 6:01–6:08 pm Lima · 11 llamadas"
   },
   "conteos": {
-    "llamadas": 2320,
+    "llamadas": 2321,
     "confirmados": 68,
     "seguimiento": 38,
     "cola": 45
@@ -45,44 +45,44 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 17.74,
-    "saldo_nota": "En vivo desde Twilio · saldo al 22/12/2026 6:07 p. m. Lima",
+    "saldo_usd": 17.67,
+    "saldo_nota": "En vivo desde Twilio · saldo al 22/12/2026 6:08 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-22 18:07:15 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-22 18:08:10 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-22",
     "hoy": {
-      "total": 53,
-      "conectables": 52,
+      "total": 54,
+      "conectables": 53,
       "confirmadas": 3,
       "reprogramadas": 0,
       "canceladas": 2,
-      "no_contesta": 47,
+      "no_contesta": 48,
       "errores": 1,
       "tasa_confirmacion_pct": 6,
       "monto_confirmado": 415.8
     },
     "semana": {
-      "total": 1159,
-      "conectables": 1121,
+      "total": 1160,
+      "conectables": 1122,
       "confirmadas": 70,
       "reprogramadas": 7,
       "canceladas": 10,
-      "no_contesta": 1012,
+      "no_contesta": 1013,
       "errores": 38,
       "tasa_confirmacion_pct": 6,
       "monto_confirmado": 8480.0
     },
     "total_historico": {
-      "total": 2320,
-      "conectables": 2186,
+      "total": 2321,
+      "conectables": 2187,
       "confirmadas": 144,
       "reprogramadas": 20,
       "canceladas": 28,
-      "no_contesta": 1932,
+      "no_contesta": 1933,
       "errores": 134,
       "tasa_confirmacion_pct": 7,
       "monto_confirmado": 21379.3
@@ -668,12 +668,12 @@
       "fecha_entrega": "el miércoles 23 de diciembre",
       "courier": "Contraentrega",
       "envio_texto": "Contraentrega · Lima",
-      "ciclo": "D1/X5",
-      "proximo": "D1 · Ronda 6",
-      "ultima_llamada": "22/12/2026 6:07:16 pm",
+      "ciclo": "D1/X6",
+      "proximo": "D1 · Ronda 7",
+      "ultima_llamada": "22/12/2026 6:08:01 pm",
       "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 6",
-      "_conv": "conv_5501mag04ayyfg68aywres243ah6"
+      "estado": "Pendiente · D1 · Ronda 7",
+      "_conv": "conv_7501mag05qkqee68ezd962bewwbp"
     },
     {
       "pedido_id": "46266",
@@ -821,6 +821,60 @@
     }
   ],
   "llamadas": [
+    {
+      "id": "conv_7501mag05qkqee68ezd962bewwbp",
+      "fecha_unix": 1797980881,
+      "fecha_iso": "2026-12-22",
+      "fecha_corta": "22/12/2026",
+      "hora_lima": "6:08:01 pm",
+      "fecha_hora_lima": "22/12/2026 6:08:01 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Fabio",
+      "celular": "+51990948447",
+      "celular_digits": "51990948447",
+      "celular_mask": "+51 990 *** 447",
+      "celular_ult4": "8447",
+      "pedido_id": "46265",
+      "producto": "un regalo especial: rosa eterna con collar A mi hija",
+      "monto_num": 149.0,
+      "monto_texto": "S/149",
+      "direccion": "Calle Gabriel Aguilar 466, urbanización Maranga, San Miguel",
+      "fecha_entrega": "el miércoles 23 de diciembre",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 6,
+      "duracion_texto": "6 s",
+      "resumen": "La conversación se limita a un saludo inicial por parte del agente. No se desarrolló ningún tema ni se identificaron acciones.",
+      "titulo": "Saludo inicial",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0076,
+      "audio_url": "audio/conv_7501mag05qkqee68ezd962bewwbp.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 6,
+      "courier": "Contraentrega",
+      "categoria": "SIN RESPUESTA"
+    },
     {
       "id": "conv_5501mag04ayyfg68aywres243ah6",
       "fecha_unix": 1797980836,
