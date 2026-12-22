@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-21 19:36:32 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-21 19:46:00 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -134,6 +134,21 @@
       "fecha": "2026-12-21",
       "courier": "Contraentrega",
       "ciclo": "D1/X1",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "39684",
+      "nombre": "Andrés",
+      "celular": "51934468461",
+      "producto": "un kit de antena con decodificador",
+      "total": "S/119",
+      "destino": "Manzana 24, lote 20, San Juan de Lurigancho",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-21",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X2",
       "nota": "Confirmó contraentrega por llamada de Sofía.",
       "origen": "llamada"
     },
