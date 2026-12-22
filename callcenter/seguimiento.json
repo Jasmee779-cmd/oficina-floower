@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-21 20:37:42 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-21 20:49:31 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -1187,6 +1187,34 @@
       "fecha": "2026-12-21",
       "courier": "Shalom",
       "ciclo": "D1/X2",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "39659",
+      "nombre": "Antonio",
+      "celular": "51975428244",
+      "producto": "dos Regalos Inolvidables, rosa eterna y collar «A mi hija»",
+      "total": "S/199",
+      "destino": "Shalom · Cusco",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-21",
+      "courier": "Shalom",
+      "ciclo": "D2/X2",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "39658",
+      "nombre": "Henry",
+      "celular": "51936034757",
+      "producto": "una Cascada Luz",
+      "total": "S/129",
+      "destino": "Shalom · Moyobamba",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-21",
+      "courier": "Shalom",
+      "ciclo": "D3/X12",
       "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
       "origen": "llamada"
     },
