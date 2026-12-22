@@ -1,25 +1,25 @@
 {
-  "generado_lima": "2026-12-22 12:39:42 Lima (UTC-5)",
-  "generado_unix": 1797961182,
+  "generado_lima": "2026-12-22 12:54:06 Lima (UTC-5)",
+  "generado_unix": 1797962046,
   "ultima_llamada": {
-    "id": "conv_2601mafd7mv2fxhvpetv5c4eh42a",
-    "cliente": "—",
-    "pedido_id": "—",
-    "fecha_hora_lima": "22/12/2026 12:37:08 pm",
-    "texto": "22/12/2026 12:37:08 pm Lima"
+    "id": "conv_5501mafdx01cf8vba8rj7bvymtd3",
+    "cliente": "Fabio",
+    "pedido_id": "46265",
+    "fecha_hora_lima": "22/12/2026 12:48:31 pm",
+    "texto": "22/12/2026 12:48:31 pm Lima"
   },
   "ultima_ronda": {
     "fecha": "22/12/2026",
     "inicio_lima": "12:37:08 pm",
-    "fin_lima": "12:37:08 pm",
-    "llamadas": 1,
-    "texto": "22/12/2026 12:37–12:37 pm Lima · 1 llamada"
+    "fin_lima": "12:48:31 pm",
+    "llamadas": 6,
+    "texto": "22/12/2026 12:37–12:48 pm Lima · 6 llamadas"
   },
   "conteos": {
-    "llamadas": 2268,
+    "llamadas": 2273,
     "confirmados": 67,
-    "seguimiento": 36,
-    "cola": 36
+    "seguimiento": 38,
+    "cola": 39
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
   "agente": {
@@ -55,37 +55,37 @@
   "kpis": {
     "fecha_referencia_lima": "2026-12-22",
     "hoy": {
-      "total": 1,
-      "conectables": 1,
-      "confirmadas": 0,
+      "total": 6,
+      "conectables": 5,
+      "confirmadas": 2,
       "reprogramadas": 0,
       "canceladas": 0,
-      "no_contesta": 1,
-      "errores": 0,
-      "tasa_confirmacion_pct": 0,
-      "monto_confirmado": 0
+      "no_contesta": 3,
+      "errores": 1,
+      "tasa_confirmacion_pct": 40,
+      "monto_confirmado": 168.4
     },
     "semana": {
-      "total": 1107,
-      "conectables": 1070,
-      "confirmadas": 67,
+      "total": 1112,
+      "conectables": 1074,
+      "confirmadas": 69,
       "reprogramadas": 7,
       "canceladas": 8,
-      "no_contesta": 966,
-      "errores": 37,
+      "no_contesta": 968,
+      "errores": 38,
       "tasa_confirmacion_pct": 6,
-      "monto_confirmado": 8064.2
+      "monto_confirmado": 8232.6
     },
     "total_historico": {
-      "total": 2268,
-      "conectables": 2135,
-      "confirmadas": 141,
+      "total": 2273,
+      "conectables": 2139,
+      "confirmadas": 143,
       "reprogramadas": 20,
       "canceladas": 26,
-      "no_contesta": 1886,
-      "errores": 133,
+      "no_contesta": 1888,
+      "errores": 134,
       "tasa_confirmacion_pct": 7,
-      "monto_confirmado": 20963.5
+      "monto_confirmado": 21131.9
     }
   },
   "confirmados_extra": {
@@ -628,20 +628,68 @@
       "_conv": "conv_9301madhdcsze6rry6r6a20hy878"
     },
     {
-      "pedido_id": "—",
-      "cliente": "—",
-      "celular": "+51986955707",
-      "producto": "—",
-      "monto_texto": "—",
+      "pedido_id": "46259",
+      "cliente": "Sandra",
+      "celular": "+51941884123",
+      "producto": "tres brazaletes A mi hijo, con grabado personalizado",
+      "monto_texto": "S/209",
       "fecha_entrega": "—",
-      "courier": "",
-      "envio_texto": "",
+      "courier": "Shalom",
+      "envio_texto": "Agencia (adelanto) · Huánuco",
       "ciclo": "D1/X1",
       "proximo": "D1 · Ronda 2",
-      "ultima_llamada": "22/12/2026 12:37:08 pm",
+      "ultima_llamada": "22/12/2026 12:41:51 pm",
       "ultimo_resultado": "NO CONTESTA",
       "estado": "Pendiente · D1 · Ronda 2",
-      "_conv": "conv_2601mafd7mv2fxhvpetv5c4eh42a"
+      "_conv": "conv_4901mafdgepjeqcbreywss63r375"
+    },
+    {
+      "pedido_id": "46260",
+      "cliente": "Maribel",
+      "celular": "+51985544650",
+      "producto": "un brazalete A mi hijo",
+      "monto_texto": "S/99",
+      "fecha_entrega": "el miércoles 23 de diciembre",
+      "courier": "Contraentrega",
+      "envio_texto": "Contraentrega · Lima",
+      "ciclo": "D1/X1",
+      "proximo": "D1 · Ronda 2",
+      "ultima_llamada": "22/12/2026 12:42:21 pm",
+      "ultimo_resultado": "NO CONTESTA",
+      "estado": "Pendiente · D1 · Ronda 2",
+      "_conv": "conv_1901mafdhceee60vyf73ea3cx86s"
+    },
+    {
+      "pedido_id": "46263",
+      "cliente": "Jorge",
+      "celular": "+51986127499",
+      "producto": "un collar A mi esposa con proyección Te amo",
+      "monto_texto": "S/99",
+      "fecha_entrega": "—",
+      "courier": "Shalom",
+      "envio_texto": "Agencia (adelanto) · Huánuco",
+      "ciclo": "D1/X1",
+      "proximo": "D1 · Ronda 2",
+      "ultima_llamada": "22/12/2026 12:42:57 pm",
+      "ultimo_resultado": "NO CONTESTA",
+      "estado": "Pendiente · D1 · Ronda 2",
+      "_conv": "conv_1901mafdjb3xen5svr6x8e9ar7kw"
+    },
+    {
+      "pedido_id": "46265",
+      "cliente": "Fabio",
+      "celular": "+51990948447",
+      "producto": "un regalo especial: rosa eterna con collar A mi hija",
+      "monto_texto": "S/149",
+      "fecha_entrega": "el miércoles 23 de diciembre",
+      "courier": "Contraentrega",
+      "envio_texto": "Contraentrega · Lima",
+      "ciclo": "D1/X1",
+      "proximo": "D1 · Ronda 2",
+      "ultima_llamada": "22/12/2026 12:48:31 pm",
+      "ultimo_resultado": "ERROR",
+      "estado": "Pendiente · D1 · Ronda 2",
+      "_conv": "conv_5501mafdx01cf8vba8rj7bvymtd3"
     },
     {
       "pedido_id": "—",
@@ -678,6 +726,480 @@
   ],
   "llamadas": [
     {
+      "id": "conv_5501mafdx01cf8vba8rj7bvymtd3",
+      "fecha_unix": 1797961711,
+      "fecha_iso": "2026-12-22",
+      "fecha_corta": "22/12/2026",
+      "hora_lima": "12:48:31 pm",
+      "fecha_hora_lima": "22/12/2026 12:48:31 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Fabio",
+      "celular": "+51990948447",
+      "celular_digits": "51990948447",
+      "celular_mask": "+51 990 *** 447",
+      "celular_ult4": "8447",
+      "pedido_id": "46265",
+      "producto": "un regalo especial: rosa eterna con collar A mi hija",
+      "monto_num": 149.0,
+      "monto_texto": "S/149",
+      "direccion": "Calle Gabriel Aguilar 466, urbanización Maranga, San Miguel",
+      "fecha_entrega": "el miércoles 23 de diciembre",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "ERROR",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 1,
+      "courier": "Contraentrega",
+      "categoria": "ERROR"
+    },
+    {
+      "id": "conv_0801mafdk99deg5bj2xnksvktgge",
+      "fecha_unix": 1797961400,
+      "fecha_iso": "2026-12-22",
+      "fecha_corta": "22/12/2026",
+      "hora_lima": "12:43:20 pm",
+      "fecha_hora_lima": "22/12/2026 12:43:20 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Lourdes",
+      "celular": "+51968901111",
+      "celular_digits": "51968901111",
+      "celular_mask": "+51 968 *** 111",
+      "celular_ult4": "1111",
+      "pedido_id": "46264",
+      "producto": "un brazalete A mi hijo con grabado personalizado y una pulsera Corazón Infinito A mi hija",
+      "monto_num": 168.4,
+      "monto_texto": "S/168.40",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Trujillo",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Trujillo",
+      "acepta_adelanto": true,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 287,
+      "duracion_texto": "4 min 47 s",
+      "resumen": "La conversación confirma un pedido personalizado de tres artículos (brazalete para hijo, pulsera para hija y un artículo para esposo) para Lourdes Natividad Obeso Hidalgo. Ella proporcionó los nombres para la personalización: Fabián (hijo), Vanessa (hija) y Javier (esposo). El monto total es de S/ 168.40, con envío a Trujillo a través de la agencia Shalom, requiriendo un adelanto de S/ 20. Lourdes solicitó la entrega para la mañana del 24 de diciembre en la sede de Shalom en Mansiche. El agente se comprometió a enviar los diseños, opciones de dedicatoria y los detalles de pago por Yape vía WhatsApp, asegurando la fecha de entrega solicitada.",
+      "titulo": "Pedido Personalizado Trujillo",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": "ahorita lo hago",
+      "nota": "ahorita lo hago",
+      "nueva_fecha": "el 24 en la mañana",
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.522,
+      "audio_url": "audio/conv_0801mafdk99deg5bj2xnksvktgge.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Aló. H"
+        },
+        {
+          "segundo": 3,
+          "rol": "agente",
+          "texto": "¿Hola? ¿Qué tal? Le saluda Sofía de la..."
+        },
+        {
+          "segundo": 5,
+          "rol": "cliente",
+          "texto": "Sí, buen día."
+        },
+        {
+          "segundo": 6,
+          "rol": "agente",
+          "texto": "Buen día. Le llamo para confirmar su pedido del brazalete A mi hijo y la pulsera A mi hija para Trujillo, ¿correcto?"
+        },
+        {
+          "segundo": 16,
+          "rol": "cliente",
+          "texto": "Quisiera saber, porque son tres. Justo es para mi esposo. Necesito que me mande la-las imágenes para mi esposo, para mi hija y para mi hijo."
+        },
+        {
+          "segundo": 25,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente. Le comento que el brazalete A mi hijo viene con una tarjeta con mensaje especial y la..."
+        },
+        {
+          "segundo": 32,
+          "rol": "cliente",
+          "texto": "Mhm."
+        },
+        {
+          "segundo": 33,
+          "rol": "agente",
+          "texto": "La pulsera A mi hija incluye una tarjeta de dedicatoria. Como son tres unidades, el monto total es de ciento sesenta y ocho soles con cuarenta céntimos. ¿Desea confirmar el pedido con esta información?"
+        },
+        {
+          "segundo": 53,
+          "rol": "cliente",
+          "texto": "Sí, pero quisiera saber, porque ahí me dice, este, de-- con su, con su nombre. Entonces, yo no he mandado el nombre. ¿Cómo puedo hacer ahí?"
+        },
+        {
+          "segundo": 62,
+          "rol": "agente",
+          "texto": "No se preocupe, yo le ayudo con eso. Como el pedido trae grabado personalizado para el brazalete y dedicatoria para la pulsera, por favor dígame los nombres que desea incluir para cada uno y yo los anoto ahora mismo. ¿Qué nombre desea para el brazalete de su..."
+        },
+        {
+          "segundo": 78,
+          "rol": "cliente",
+          "texto": "Uy. Fabián."
+        },
+        {
+          "segundo": 81,
+          "rol": "agente",
+          "texto": "Perfecto, entonces para el brazalete de su hijo sería el nombre Fabián, ¿correcto? Y para la pulsera de su hija, ¿qué nombre desea que lleve la dedicatoria?"
+        },
+        {
+          "segundo": 93,
+          "rol": "cliente",
+          "texto": "Vanessa, con una S."
+        },
+        {
+          "segundo": 95,
+          "rol": "agente",
+          "texto": "Entendido, entonces para la pulsera de su hija sería Vanessa, escrito con S, ¿correcto? Y para la tercera unidad que..."
+        },
+        {
+          "segundo": 103,
+          "rol": "cliente",
+          "texto": "Ajá, sí."
+        },
+        {
+          "segundo": 104,
+          "rol": "agente",
+          "texto": "Excelente. Y para la tercera unidad, que es el regalo para su esposo, ¿qué nombre o dedicatoria desea que lleve?"
+        },
+        {
+          "segundo": 113,
+          "rol": "cliente",
+          "texto": "La dedicatoria me lo manda para ver cuál es el-- la dedicatoria más indicada, por favor. Me gustaría saber de cada uno la dedicatoria. Y de mi esposo, su nombre iría grabado di-- este, Javier."
+        },
+        {
+          "segundo": 126,
+          "rol": "agente",
+          "texto": "Entendido, entonces para su esposo el nombre sería Javier. Sobre las dedicatorias, le enviaré las opciones por WhatsApp para que pueda elegir la que más le guste para cada uno. Como su pedido es para Trujillo,..."
+        },
+        {
+          "segundo": 138,
+          "rol": "cliente",
+          "texto": "Sí, por favor."
+        },
+        {
+          "segundo": 140,
+          "rol": "agente",
+          "texto": "Como su pedido es..."
+        },
+        {
+          "segundo": 140,
+          "rol": "cliente",
+          "texto": "Mhm."
+        },
+        {
+          "segundo": 142,
+          "rol": "agente",
+          "texto": "Como su pedido es para Trujillo, se lo enviaremos por la agencia Shalom, con un adelanto de veinte soles. Al recoger en la agencia, cancela el restante descontando el adelanto. El pedido llega aproximadamente en veinticuatro a cuarenta y ocho horas después del envío. ¿Estaría bien?"
+        },
+        {
+          "segundo": 166,
+          "rol": "cliente",
+          "texto": "Eh, claro, yo lo quiero para el 24 en la mañana, poderlo, poderlo recoger."
+        },
+        {
+          "segundo": 172,
+          "rol": "agente",
+          "texto": "Entiendo, para que pueda recogerlo el veinticuatro por la mañana, le enviaré los números de cuenta a su WhatsApp para que pueda realizar el adelanto de veinte soles y así gestionar el envío de inmediato. ¿Me indica su nombre y su número de DNI para el envío, por favor?"
+        },
+        {
+          "segundo": 188,
+          "rol": "cliente",
+          "texto": "Lo-Lourdes Natividad Obeso Hidalgo y mi DNI es 18179497."
+        },
+        {
+          "segundo": 198,
+          "rol": "agente",
+          "texto": "Muchas gracias, Lourdes. Queda registrado el nombre de Lourdes Natividad Obeso Hidalgo y su número de DNI. Le escribiré a su WhatsApp para enviarle los números de cuenta, para que pueda realizar su adelanto..."
+        },
+        {
+          "segundo": 201,
+          "rol": "cliente",
+          "texto": "Eh."
+        },
+        {
+          "segundo": 201,
+          "rol": "cliente",
+          "texto": "Oyape."
+        },
+        {
+          "segundo": 212,
+          "rol": "agente",
+          "texto": "Está..."
+        },
+        {
+          "segundo": 212,
+          "rol": "cliente",
+          "texto": "O Yape, señorita, por favor. Sí. Escúcheme, me gustaría que me mande el diseño que le va a mandar a mi hijo, a mi hija y a mi esposo, por favor."
+        },
+        {
+          "segundo": 222,
+          "rol": "agente",
+          "texto": "Claro que sí, Lourdes. Le enviaré por WhatsApp los diseños y las opciones de dedicatoria para que pueda revisarlos con tranquilidad. También le enviaré los datos para que pueda realizar el adelanto por Yape. Que tenga un excelente día."
+        },
+        {
+          "segundo": 235,
+          "rol": "cliente",
+          "texto": "Sí, ahorita lo hago. Okey, por favor, lo más pronto, pero llegue el 24 a, a Shalom de Liverpool, de Mansiche."
+        },
+        {
+          "segundo": 243,
+          "rol": "agente",
+          "texto": "Entendido,..."
+        },
+        {
+          "segundo": 244,
+          "rol": "cliente",
+          "texto": "Sí, por ca-- a me-- por la-- por consultorio. Ya, sí. A me-- eh, Unión, Unión, ya. Aló."
+        },
+        {
+          "segundo": 252,
+          "rol": "agente",
+          "texto": "Entendido, Lourdes. Coordinaremos el envío a la sede de Shalom en Mansiche para que pueda recogerlo. Le escribiré enseguida por WhatsApp con..."
+        },
+        {
+          "segundo": 260,
+          "rol": "cliente",
+          "texto": "Señorita, el 24. Señorita, el 24 en la mañana lo, lo tengo que recoger. Por favor, no quiero que haya atraso."
+        },
+        {
+          "segundo": 267,
+          "rol": "agente",
+          "texto": "Entendido, Lourdes. Haré todo lo posible para que su pedido esté listo para el veinticuatro por la mañana en la sede de Shalom en Mansiche. Le escribiré enseguida por WhatsApp con los detalles y las cuentas para el adelanto. Que tenga un excelente día."
+        },
+        {
+          "segundo": 281,
+          "rol": "cliente",
+          "texto": "Okey."
+        },
+        {
+          "segundo": 283,
+          "rol": "agente",
+          "texto": "Muchas gracias, Lourdes..."
+        },
+        {
+          "segundo": 283,
+          "rol": "cliente",
+          "texto": "De igual manera. Gracias."
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 1,
+      "courier": "Shalom",
+      "categoria": "PENDIENTE ADELANTO"
+    },
+    {
+      "id": "conv_1901mafdjb3xen5svr6x8e9ar7kw",
+      "fecha_unix": 1797961377,
+      "fecha_iso": "2026-12-22",
+      "fecha_corta": "22/12/2026",
+      "hora_lima": "12:42:57 pm",
+      "fecha_hora_lima": "22/12/2026 12:42:57 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Jorge",
+      "celular": "+51986127499",
+      "celular_digits": "51986127499",
+      "celular_mask": "+51 986 *** 499",
+      "celular_ult4": "7499",
+      "pedido_id": "46263",
+      "producto": "un collar A mi esposa con proyección Te amo",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Huánuco",
+      "agencia": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Huánuco",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 4,
+      "duracion_texto": "4 s",
+      "resumen": "La conversación consiste en un breve intercambio inicial donde ambos participantes se saludan con un \"Aló\". No se discutió ningún tema específico más allá de este contacto inicial.",
+      "titulo": "Contacto inicial",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0047,
+      "audio_url": "audio/conv_1901mafdjb3xen5svr6x8e9ar7kw.mp3",
+      "transcripcion": [
+        {
+          "segundo": 1,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Aló."
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 1,
+      "courier": "Shalom",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_1901mafdhceee60vyf73ea3cx86s",
+      "fecha_unix": 1797961341,
+      "fecha_iso": "2026-12-22",
+      "fecha_corta": "22/12/2026",
+      "hora_lima": "12:42:21 pm",
+      "fecha_hora_lima": "22/12/2026 12:42:21 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Maribel",
+      "celular": "+51985544650",
+      "celular_digits": "51985544650",
+      "celular_mask": "+51 985 *** 650",
+      "celular_ult4": "4650",
+      "pedido_id": "46260",
+      "producto": "un brazalete A mi hijo",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "Manzana 1, lote 20, urbanización El Álamo, Comas",
+      "fecha_entrega": "el miércoles 23 de diciembre",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 4,
+      "duracion_texto": "4 s",
+      "resumen": "La conversación es extremadamente breve. El agente inició la interacción con un saludo, a lo que el usuario respondió informando que se había comunicado con el buzón de voz de 'cinco'.",
+      "titulo": "Buzón de Voz",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0046,
+      "audio_url": "audio/conv_1901mafdhceee60vyf73ea3cx86s.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 0,
+          "rol": "cliente",
+          "texto": "Te has comunicado con el buzón de voz de cinco"
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 1,
+      "courier": "Contraentrega",
+      "categoria": "BUZÓN DE VOZ"
+    },
+    {
+      "id": "conv_4901mafdgepjeqcbreywss63r375",
+      "fecha_unix": 1797961311,
+      "fecha_iso": "2026-12-22",
+      "fecha_corta": "22/12/2026",
+      "hora_lima": "12:41:51 pm",
+      "fecha_hora_lima": "22/12/2026 12:41:51 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Sandra",
+      "celular": "+51941884123",
+      "celular_digits": "51941884123",
+      "celular_mask": "+51 941 *** 123",
+      "celular_ult4": "4123",
+      "pedido_id": "46259",
+      "producto": "tres brazaletes A mi hijo, con grabado personalizado",
+      "monto_num": 209.0,
+      "monto_texto": "S/209",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Huánuco",
+      "agencia": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Huánuco",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 6,
+      "duracion_texto": "6 s",
+      "resumen": "La transcripción contiene únicamente un saludo telefónico del agente (\"¿Aló?\") a las 12:41 del 22 de diciembre de 2026. No se registraron preguntas, solicitudes, decisiones ni acciones pendientes.",
+      "titulo": "Saludo telefónico sin contenido",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.008,
+      "audio_url": "audio/conv_4901mafdgepjeqcbreywss63r375.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 1,
+      "courier": "Shalom",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
       "id": "conv_2601mafd7mv2fxhvpetv5c4eh42a",
       "fecha_unix": 1797961028,
       "fecha_iso": "2026-12-22",
@@ -702,12 +1224,12 @@
       "tipo_envio": "",
       "envio_texto": "",
       "acepta_adelanto": null,
-      "resultado": "NO CONTESTA",
+      "resultado": "CONFIRMADO",
       "es_prueba": false,
-      "duracion_secs": 0,
-      "duracion_texto": "0 s",
-      "resumen": "Sin resumen disponible.",
-      "titulo": "Llamada de confirmación",
+      "duracion_secs": 226,
+      "duracion_texto": "3 min 46 s",
+      "resumen": "La conversación confirma un pedido del collar \"Libro Eterno A mi nieta\" para Lima. La usuaria, Blanca, confirma el pedido después de haber anulado uno anterior y especifica que el collar debe ser dorado, con broche y un adorno en la primera hoja, debido a problemas de calidad previos. El agente confirma la entrega para el 23 de diciembre en la avenida Sucre 131, Pueblo Libre, por un total de S/99.90. La hora exacta de entrega será coordinada por WhatsApp con el motorizado, y Blanca solicita que la entrega sea temprano.",
+      "titulo": "Confirmación Pedido Collar",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -716,14 +1238,14 @@
       "nota": "",
       "nueva_fecha": null,
       "motivo_cancelacion": null,
-      "terminacion": "",
-      "costo_usd": 0.0,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.3842,
       "audio_url": null,
       "transcripcion": [],
       "ciclo_dia": 1,
       "ciclo_x": 1,
       "courier": "",
-      "categoria": "SIN RESPUESTA"
+      "categoria": "PENDIENTE ADELANTO"
     },
     {
       "id": "conv_1901madr92z1f1tadgp3t4wj1gsh",
