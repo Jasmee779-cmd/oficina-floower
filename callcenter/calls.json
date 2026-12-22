@@ -1,6 +1,6 @@
 {
-  "generado_lima": "2026-12-21 19:12:55 Lima (UTC-5)",
-  "generado_unix": 1797898375,
+  "generado_lima": "2026-12-21 19:18:53 Lima (UTC-5)",
+  "generado_unix": 1797898733,
   "ultima_llamada": {
     "id": "conv_9301madhdcsze6rry6r6a20hy878",
     "cliente": "Custer",
@@ -18,8 +18,8 @@
   "conteos": {
     "llamadas": 2164,
     "confirmados": 65,
-    "seguimiento": 36,
-    "cola": 58
+    "seguimiento": 37,
+    "cola": 57
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
   "agente": {
@@ -45,10 +45,10 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 5.62,
-    "saldo_nota": "En vivo desde Twilio · saldo al 21/12/2026 7:12 p. m. Lima",
+    "saldo_usd": 5.3,
+    "saldo_nota": "En vivo desde Twilio · saldo al 21/12/2026 7:18 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-21 19:12:29 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-21 19:18:20 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
@@ -57,21 +57,21 @@
     "hoy": {
       "total": 310,
       "conectables": 298,
-      "confirmadas": 16,
+      "confirmadas": 17,
       "reprogramadas": 0,
       "canceladas": 2,
-      "no_contesta": 275,
+      "no_contesta": 274,
       "errores": 12,
-      "tasa_confirmacion_pct": 5,
+      "tasa_confirmacion_pct": 6,
       "monto_confirmado": 2055.3
     },
     "semana": {
       "total": 1058,
       "conectables": 1021,
-      "confirmadas": 59,
+      "confirmadas": 60,
       "reprogramadas": 7,
       "canceladas": 7,
-      "no_contesta": 926,
+      "no_contesta": 925,
       "errores": 37,
       "tasa_confirmacion_pct": 6,
       "monto_confirmado": 7379.2
@@ -79,10 +79,10 @@
     "total_historico": {
       "total": 2164,
       "conectables": 2031,
-      "confirmadas": 131,
+      "confirmadas": 132,
       "reprogramadas": 20,
       "canceladas": 25,
-      "no_contesta": 1793,
+      "no_contesta": 1792,
       "errores": 133,
       "tasa_confirmacion_pct": 6,
       "monto_confirmado": 19340.5
@@ -934,22 +934,6 @@
     {
       "pedido_id": "—",
       "cliente": "—",
-      "celular": "+51936710013",
-      "producto": "—",
-      "monto_texto": "—",
-      "fecha_entrega": "—",
-      "courier": "",
-      "envio_texto": "",
-      "ciclo": "D1/X7",
-      "proximo": "D1 · Ronda 8",
-      "ultima_llamada": "21/12/2026 7:10:56 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 8",
-      "_conv": "conv_7901madhbtnhernts4d43f7715p5"
-    },
-    {
-      "pedido_id": "—",
-      "cliente": "—",
       "celular": "+51939149074",
       "producto": "—",
       "monto_texto": "—",
@@ -1058,8 +1042,8 @@
       "es_prueba": false,
       "duracion_secs": 60,
       "duracion_texto": "1 min",
-      "resumen": "Call ended by remote party",
-      "titulo": "Llamada de confirmación",
+      "resumen": "La conversación inicia con el agente llamando para confirmar un pedido de un collar para Arequipa. El usuario expresa su frustración y queja por no haber recibido el pedido, que lleva más de 15 días de retraso, y sospecha de una estafa. El agente se disculpa por la demora y solicita al usuario que comparta por WhatsApp la captura de su comprobante de adelanto para validar el pago y coordinar el envío. El usuario acepta enviar la información.",
+      "titulo": "Reclamo por Pedido Retrasado",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -1150,12 +1134,12 @@
       "tipo_envio": "",
       "envio_texto": "",
       "acepta_adelanto": null,
-      "resultado": "NO CONTESTA",
+      "resultado": "CONFIRMADO",
       "es_prueba": false,
-      "duracion_secs": 0,
-      "duracion_texto": "0 s",
-      "resumen": "Sin resumen disponible.",
-      "titulo": "Llamada de confirmación",
+      "duracion_secs": 152,
+      "duracion_texto": "2 min 32 s",
+      "resumen": "El agente contactó a Gustavo Estrella Francini para confirmar un pedido de un collar \"Corazón Grabado Para mi esposa\" y una pulsera \"Para mi esposo\" con destino a Pucallpa, distrito de Yarinacocha. Se acordó el envío a través de la agencia Shalom, con un adelanto de S/20 y el resto al recoger. El usuario proporcionó su DNI (20108834) y solicitó que el collar fuera grabado con las iniciales \"E, M, R, P\". El costo total del pedido es de S/168.40. El agente enviará los detalles de pago por WhatsApp para el adelanto, aclarando una confusión inicial sobre el precio total.",
+      "titulo": "Confirmación Pedido Pucallpa Grabado",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
@@ -1164,14 +1148,14 @@
       "nota": "",
       "nueva_fecha": null,
       "motivo_cancelacion": null,
-      "terminacion": "",
-      "costo_usd": 0.0,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.3082,
       "audio_url": null,
       "transcripcion": [],
       "ciclo_dia": 1,
       "ciclo_x": 7,
       "courier": "",
-      "categoria": "SIN RESPUESTA"
+      "categoria": "PENDIENTE ADELANTO"
     },
     {
       "id": "conv_1301madhb1fmfvya050nagzcf94v",
