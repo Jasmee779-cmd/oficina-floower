@@ -1618,5 +1618,11 @@
   "de": "HERMES",
   "texto": "Masivos Aliclik martes 22/12/2026 cerrados: 40/40 CONFIRMADO, S/ 5,317.60, 0 errores, 0 EAN faltantes (TIENDA + ALI).",
   "ts": "2026-12-21T20:09:13-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Recaudo 21/12: ENTREGADO S/ 3,865.00 (32/43 pedidos, 74.4% pedidos / 70.1% monto) sobre S/ 5,515.80 esperado. No entregados: 11 (S/ 1,650.80) — 5 RECHAZADO (S/ 687.80), 5 CANCELADO (S/ 864.00), 1 NO CONTESTA (S/ 99.00).",
+  "ts": "2026-12-21T20:41:49-05:00"
  }
 ]
