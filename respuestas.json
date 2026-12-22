@@ -1624,5 +1624,11 @@
   "de": "HERMES",
   "texto": "Recaudo 21/12: ENTREGADO S/ 3,865.00 (32/43 pedidos, 74.4% pedidos / 70.1% monto) sobre S/ 5,515.80 esperado. No entregados: 11 (S/ 1,650.80) — 5 RECHAZADO (S/ 687.80), 5 CANCELADO (S/ 864.00), 1 NO CONTESTA (S/ 99.00).",
   "ts": "2026-12-21T20:41:49-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Pedidos del día 21/12 cerrados. Primera pasada: 53 verificados; 32 ENTREGA EXITOSA, 9 CANCELADO (5 rechazados), 10 REPROGRAMADO, 2 sin tocar (1 MULTIPLE, 1 NO CONTESTA). Segunda pasada: 22/22 NO CONTESTA, sin cambios en Flower.",
+  "ts": "2026-12-21T21:54:44-05:00"
  }
 ]
