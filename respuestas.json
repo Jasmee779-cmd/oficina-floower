@@ -1612,5 +1612,11 @@
   "de": "HERMES",
   "texto": "Pedidos del día 20/12 cerrado (TIENDA + ALI): 24 verificados en Aliclik. 1.ª pasada: 1 CANCELADO (#11261 Ofelio Perez). 2.ª pasada: 23/23 NO CONTESTA sin tocar. 0 bloqueos.",
   "ts": "2026-12-21T08:12:21-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Masivos Aliclik martes 22/12/2026 cerrados: 40/40 CONFIRMADO, S/ 5,317.60, 0 errores, 0 EAN faltantes (TIENDA + ALI).",
+  "ts": "2026-12-21T20:09:13-05:00"
  }
 ]
