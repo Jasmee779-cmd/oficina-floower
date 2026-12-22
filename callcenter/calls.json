@@ -1,6 +1,6 @@
 {
-  "generado_lima": "2026-12-22 18:20:31 Lima (UTC-5)",
-  "generado_unix": 1797981631,
+  "generado_lima": "2026-12-22 18:22:46 Lima (UTC-5)",
+  "generado_unix": 1797981766,
   "ultima_llamada": {
     "id": "conv_0001mag0rmsmeghrz5knf0jzq9kg",
     "cliente": "—",
@@ -17,9 +17,9 @@
   },
   "conteos": {
     "llamadas": 2330,
-    "confirmados": 68,
-    "seguimiento": 38,
-    "cola": 45
+    "confirmados": 77,
+    "seguimiento": 37,
+    "cola": 42
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
   "agente": {
@@ -45,10 +45,10 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 17.06,
-    "saldo_nota": "En vivo desde Twilio · saldo al 22/12/2026 6:19 p. m. Lima",
+    "saldo_usd": 16.82,
+    "saldo_nota": "En vivo desde Twilio · saldo al 22/12/2026 6:22 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-22 18:19:55 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-22 18:22:42 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
@@ -63,29 +63,29 @@
       "no_contesta": 57,
       "errores": 1,
       "tasa_confirmacion_pct": 5,
-      "monto_confirmado": 415.8
+      "monto_confirmado": 515.7
     },
     "semana": {
       "total": 1169,
       "conectables": 1131,
-      "confirmadas": 70,
-      "reprogramadas": 7,
+      "confirmadas": 75,
+      "reprogramadas": 8,
       "canceladas": 10,
-      "no_contesta": 1022,
+      "no_contesta": 1014,
       "errores": 38,
-      "tasa_confirmacion_pct": 6,
-      "monto_confirmado": 8480.0
+      "tasa_confirmacion_pct": 7,
+      "monto_confirmado": 10893.1
     },
     "total_historico": {
       "total": 2330,
       "conectables": 2196,
-      "confirmadas": 144,
-      "reprogramadas": 20,
+      "confirmadas": 150,
+      "reprogramadas": 21,
       "canceladas": 28,
-      "no_contesta": 1942,
+      "no_contesta": 1933,
       "errores": 134,
       "tasa_confirmacion_pct": 7,
-      "monto_confirmado": 21379.3
+      "monto_confirmado": 24041.4
     }
   },
   "confirmados_extra": {
@@ -162,6 +162,22 @@
       "ultimo_resultado": "NO CONTESTA",
       "estado": "Pendiente · D4 · fuera de ciclo",
       "_conv": "conv_3001madpyjwsfg0agd7fw3qrr6dt"
+    },
+    {
+      "pedido_id": "39665",
+      "cliente": "Franz",
+      "celular": "+51950377322",
+      "producto": "un kit de antena con decodificador",
+      "monto_texto": "S/119",
+      "fecha_entrega": "—",
+      "courier": "Shalom",
+      "envio_texto": "Shalom · Sicuani",
+      "ciclo": "D3/X8",
+      "proximo": "D4 · fuera de ciclo",
+      "ultima_llamada": "21/12/2026 8:49:16 pm",
+      "ultimo_resultado": "NO CONTESTA",
+      "estado": "Pendiente · D4 · fuera de ciclo",
+      "_conv": "conv_1701madq03ttfpxsh3qg76seemtk"
     },
     {
       "pedido_id": "39669",
@@ -596,38 +612,6 @@
       "_conv": "conv_9401madmhfsged382f83rcs69qkr"
     },
     {
-      "pedido_id": "46198",
-      "cliente": "Amador",
-      "celular": "+51977741279",
-      "producto": "un collar Libro Eterno A mi nieta",
-      "monto_texto": "S/99.90",
-      "fecha_entrega": "el martes 22 de diciembre",
-      "courier": "Contraentrega",
-      "envio_texto": "Contraentrega · Lima",
-      "ciclo": "D1/X3",
-      "proximo": "D2 · Ronda 1",
-      "ultima_llamada": "21/12/2026 6:20:11 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D2 · Ronda 1",
-      "_conv": "conv_4701madef0p7f3t9y1hk0szk2g78"
-    },
-    {
-      "pedido_id": "46199",
-      "cliente": "Custer",
-      "celular": "+51971852621",
-      "producto": "un collar A mi esposa con proyección Te amo",
-      "monto_texto": "S/99",
-      "fecha_entrega": "—",
-      "courier": "Shalom",
-      "envio_texto": "Agencia (adelanto) · Arequipa",
-      "ciclo": "D1/X5",
-      "proximo": "D2 · Ronda 1",
-      "ultima_llamada": "21/12/2026 7:11:39 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D2 · Ronda 1",
-      "_conv": "conv_9301madhdcsze6rry6r6a20hy878"
-    },
-    {
       "pedido_id": "46260",
       "cliente": "Maribel",
       "celular": "+51985544650",
@@ -786,38 +770,6 @@
       "ultimo_resultado": "NO CONTESTA",
       "estado": "Pendiente · D1 · Ronda 6",
       "_conv": "conv_0001mag0rmsmeghrz5knf0jzq9kg"
-    },
-    {
-      "pedido_id": "—",
-      "cliente": "—",
-      "celular": "+51950377322",
-      "producto": "—",
-      "monto_texto": "—",
-      "fecha_entrega": "—",
-      "courier": "",
-      "envio_texto": "",
-      "ciclo": "D3/X8",
-      "proximo": "D4 · fuera de ciclo",
-      "ultima_llamada": "21/12/2026 8:49:16 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D4 · fuera de ciclo",
-      "_conv": "conv_1701madq03ttfpxsh3qg76seemtk"
-    },
-    {
-      "pedido_id": "—",
-      "cliente": "—",
-      "celular": "+51980711933",
-      "producto": "—",
-      "monto_texto": "—",
-      "fecha_entrega": "—",
-      "courier": "",
-      "envio_texto": "",
-      "ciclo": "D1/X4",
-      "proximo": "D2 · Ronda 1",
-      "ultima_llamada": "21/12/2026 4:22:58 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D2 · Ronda 1",
-      "_conv": "conv_5801mad7rcqxfr0tx9qeby51f2wj"
     }
   ],
   "llamadas": [
@@ -2318,21 +2270,21 @@
       "fecha_hora_lima": "22/12/2026 5:23:44 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Sandra",
       "celular": "+51941884123",
       "celular_digits": "51941884123",
       "celular_mask": "+51 941 *** 123",
       "celular_ult4": "4123",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
+      "pedido_id": "46259",
+      "producto": "tres brazaletes A mi hijo, con grabado personalizado",
+      "monto_num": 209.0,
+      "monto_texto": "S/209",
       "direccion": "—",
       "fecha_entrega": "—",
-      "ciudad": "",
+      "ciudad": "Huánuco",
       "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Huánuco",
       "acepta_adelanto": null,
       "resultado": "NO CONTESTA",
       "es_prueba": false,
@@ -2350,11 +2302,107 @@
       "motivo_cancelacion": null,
       "terminacion": "Call ended by remote party",
       "costo_usd": 0.2237,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_1001mafxmnhnf0ps3gpd3fkbzv6w.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 4,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 5,
+          "rol": "agente",
+          "texto": "¿Qué tal? Le llamo para confirmar su pedido de los tres brazaletes A mi hijo para Huánuco, ¿correcto?"
+        },
+        {
+          "segundo": 17,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 18,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 18,
+          "rol": "cliente",
+          "texto": "Espérame un rato. Espérame un rato."
+        },
+        {
+          "segundo": 22,
+          "rol": "agente",
+          "texto": "Está bien, no se preocupe, quedo a la espera."
+        },
+        {
+          "segundo": 29,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 30,
+          "rol": "agente",
+          "texto": "¿Se encuentra ahí?"
+        },
+        {
+          "segundo": 33,
+          "rol": "cliente",
+          "texto": "Sí, sí, en extremo."
+        },
+        {
+          "segundo": 35,
+          "rol": "agente",
+          "texto": "Comprendo. Le confirmo que su pedido de los tres brazaletes A mi hijo, que incluye el grabado personalizado y la tarjeta con mensaje especial, tiene un total de doscientos nueve soles. Como se encuentra en Huánuco, el envío se realiza por agencia con un adelanto de veinte soles. ¿Le gustaría que se lo enviemos por Shalom o prefiere Olva Courier?"
+        },
+        {
+          "segundo": 62,
+          "rol": "cliente",
+          "texto": "¿Cómo dice? ¿Aló?"
+        },
+        {
+          "segundo": 64,
+          "rol": "agente",
+          "texto": "Le comentaba que su pedido de los tres brazaletes A mi hijo tiene un total de doscientos nueve soles. Como el envío es para Huánuco, se realiza por agencia con un adelanto de veinte soles. ¿Desea que se lo enviemos por Shalom o prefiere Olva Courier?"
+        },
+        {
+          "segundo": 84,
+          "rol": "cliente",
+          "texto": "¿Cuánto me dice? ¿Shalom va a pagar?"
+        },
+        {
+          "segundo": 87,
+          "rol": "agente",
+          "texto": "El total de su pedido es de doscientos nueve soles. El adelanto de veinte soles es para gestionar el envío por la agencia Shalom, y el monto restante lo cancela al recoger su pedido en la agencia. ¿Desea que procedamos con el envío por Shalom?"
+        },
+        {
+          "segundo": 104,
+          "rol": "cliente",
+          "texto": "¿Para cuándo estaría llegando por Shalom?"
+        },
+        {
+          "segundo": 108,
+          "rol": "agente",
+          "texto": "El pedido ll..."
+        },
+        {
+          "segundo": 108,
+          "rol": "cliente",
+          "texto": "El pedido."
+        },
+        {
+          "segundo": 110,
+          "rol": "agente",
+          "texto": "El pedido llega aproximadamente en veinticuatro a cuarenta y ocho horas después del envío. ¿Estaría bien realizar el envío por Shalom?"
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 3,
-      "courier": "",
+      "courier": "Shalom",
       "categoria": "SIN RESPUESTA"
     },
     {
@@ -4404,21 +4452,21 @@
       "fecha_hora_lima": "22/12/2026 12:37:08 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Blanca",
       "celular": "+51986955707",
       "celular_digits": "51986955707",
       "celular_mask": "+51 986 *** 707",
       "celular_ult4": "5707",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
-      "direccion": "—",
-      "fecha_entrega": "—",
-      "ciudad": "",
+      "pedido_id": "46258",
+      "producto": "un collar Libro Eterno A mi nieta",
+      "monto_num": 99.9,
+      "monto_texto": "S/99.90",
+      "direccion": "Avenida Sucre 131, letra G, Pueblo Libre",
+      "fecha_entrega": "el miércoles 23 de diciembre",
+      "ciudad": "Lima",
       "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
       "acepta_adelanto": null,
       "resultado": "CONFIRMADO",
       "es_prueba": false,
@@ -4436,12 +4484,263 @@
       "motivo_cancelacion": null,
       "terminacion": "end_call tool was called.",
       "costo_usd": 0.3842,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_2601mafd7mv2fxhvpetv5c4eh42a.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 0,
+          "rol": "cliente",
+          "texto": "Aló, aló."
+        },
+        {
+          "segundo": 2,
+          "rol": "agente",
+          "texto": "¿Qué tal? Le llamo para confirmar su pedido del collar Libro Eterno A mi nieta para Lima, ¿correcto?"
+        },
+        {
+          "segundo": 9,
+          "rol": "cliente",
+          "texto": "Cuando le-- cuando le he hecho yo el pedido."
+        },
+        {
+          "segundo": 13,
+          "rol": "agente",
+          "texto": "El pedido fue realizado recientemente para que le sea entregado mañana miércoles veintitrés de diciembre. Es..."
+        },
+        {
+          "segundo": 20,
+          "rol": "cliente",
+          "texto": "Ah, ya. Ya, ya, ya, está bien, porque yo a pesar-- mmm, había hecho otro pedido y me tienen tonteando. Entonces, ya, ya lo he anulado eso. Ya está bien, está bien. ¿Para qué hora es mañana?"
+        },
+        {
+          "segundo": 33,
+          "rol": "agente",
+          "texto": "El motorizado le escribirá por WhatsApp para coordinar la hora exacta de la entrega. ¿Me confirma..."
+        },
+        {
+          "segundo": 37,
+          "rol": "cliente",
+          "texto": "Ya. Ahora, escúchame, por favor, escúchame. Escúchame, por favor. Dorado, que sea dorado, que tenga el broche, porque ya me mandaron uno sin broche, y que tenga el, el adornito en la primera hoja, ¿no? ¿Está bien?"
+        },
+        {
+          "segundo": 57,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente, Blanca. Le confirmo que el collar Libro..."
+        },
+        {
+          "segundo": 60,
+          "rol": "cliente",
+          "texto": "Ya, perfecto, ya. Yo lo voy a abrir. Yo para, para, para pagarlo, lo tengo que abrir, porque como ya me falló uno sin broche y el otrooo que no ten-- que estaba al revés, ya una hoja, un ojito estaba al revés, ya por eso lo voy a abrir, ¿ya?"
+        },
+        {
+          "segundo": 81,
+          "rol": "agente",
+          "texto": "Entiendo su preocupación. Le comento que el producto es un collar de acero inoxidable en forma de libro que guarda un..."
+        },
+        {
+          "segundo": 81,
+          "rol": "cliente",
+          "texto": "Okey."
+        },
+        {
+          "segundo": 81,
+          "rol": "cliente",
+          "texto": "Ya. Ya. Dorado quiero."
+        },
+        {
+          "segundo": 90,
+          "rol": "agente",
+          "texto": "Entendido,..."
+        },
+        {
+          "segundo": 90,
+          "rol": "cliente",
+          "texto": "Doradito quiero."
+        },
+        {
+          "segundo": 92,
+          "rol": "agente",
+          "texto": "Entendido,..."
+        },
+        {
+          "segundo": 92,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 92,
+          "rol": "cliente",
+          "texto": "Pero como te digo, el, el anterior me vino con-- sin broche. Con un-- en un lado, ¿no?, va con broche y una paginita, una de esas hojitas que estaba al revés."
+        },
+        {
+          "segundo": 107,
+          "rol": "agente",
+          "texto": "Comprendo perfectamente su preocupación, Blanca, y le aseguro que nos encargaremos de que su pedido llegue en perfectas condiciones. ¿Me confirma si los..."
+        },
+        {
+          "segundo": 110,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 110,
+          "rol": "cliente",
+          "texto": "Ya, ya. Ya. Ya, te agradezco. Ya. Sí, sí."
+        },
+        {
+          "segundo": 121,
+          "rol": "agente",
+          "texto": "¿Me confirma si los datos de entrega son correctos? La dirección es avenida Sucre ciento treinta y uno, letra G, en Pueblo Libre, referencia altura del hospital Santa Rosa, distrito..."
+        },
+        {
+          "segundo": 125,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 125,
+          "rol": "cliente",
+          "texto": "Ya, okey. Sí."
+        },
+        {
+          "segundo": 134,
+          "rol": "agente",
+          "texto": "¿Es..."
+        },
+        {
+          "segundo": 134,
+          "rol": "cliente",
+          "texto": "Okey. Sí, correcto."
+        },
+        {
+          "segundo": 138,
+          "rol": "agente",
+          "texto": "Perfecto. El total es de noventa y nueve soles con noventa céntimos, la entrega es mañana miércoles..."
+        },
+        {
+          "segundo": 144,
+          "rol": "cliente",
+          "texto": "Okey, correcto."
+        },
+        {
+          "segundo": 146,
+          "rol": "agente",
+          "texto": "veintitrés de diciembre..."
+        },
+        {
+          "segundo": 147,
+          "rol": "cliente",
+          "texto": "De qué hora a qué hora."
+        },
+        {
+          "segundo": 149,
+          "rol": "agente",
+          "texto": "El motorizado le escribirá por WhatsApp para coordinar la hora exacta de la entrega. El total es de..."
+        },
+        {
+          "segundo": 155,
+          "rol": "cliente",
+          "texto": "Ojalá que lo--"
+        },
+        {
+          "segundo": 157,
+          "rol": "agente",
+          "texto": "noventa y nueve soles con noventa céntimos, la entrega es mañana miércoles veintitrés de diciembre y el motorizado le..."
+        },
+        {
+          "segundo": 160,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 160,
+          "rol": "cliente",
+          "texto": "Okey. Que sea temprano, que sea temprano. Mañana ya es 23."
+        },
+        {
+          "segundo": 169,
+          "rol": "agente",
+          "texto": "Entiendo, le transmitiré su preferencia al..."
+        },
+        {
+          "segundo": 170,
+          "rol": "cliente",
+          "texto": "Tampoco, tampoco no puede estar todo el día, todo el día esperando, no puedo."
+        },
+        {
+          "segundo": 176,
+          "rol": "agente",
+          "texto": "Comprendo perfectamente, Blanca. Le..."
+        },
+        {
+          "segundo": 178,
+          "rol": "cliente",
+          "texto": "Tiene que decirme en la mañana, tiene que decirme en la mañana o en la tarde."
+        },
+        {
+          "segundo": 184,
+          "rol": "agente",
+          "texto": "..."
+        },
+        {
+          "segundo": 185,
+          "rol": "cliente",
+          "texto": "Bueno, ya el motorizado le diré, pues, ¿no? Que llámeme temprano."
+        },
+        {
+          "segundo": 190,
+          "rol": "agente",
+          "texto": "Así es, el motorizado le escribirá por WhatsApp para coordinar la hora y ahí podrá indicarle su preferencia para que sea temprano. El total es de noventa y nueve soles con noventa céntimos, la entrega es mañana miércoles veintitrés de diciembre..."
+        },
+        {
+          "segundo": 192,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 192,
+          "rol": "cliente",
+          "texto": "Ya, okey. Ya. Okey, okey ."
+        },
+        {
+          "segundo": 208,
+          "rol": "agente",
+          "texto": "y el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias, Blanca. Que tenga un..."
+        },
+        {
+          "segundo": 213,
+          "rol": "cliente",
+          "texto": "Ya, okey, okey, okey, okey. Gracias, igual."
+        },
+        {
+          "segundo": 218,
+          "rol": "agente",
+          "texto": "excelente día."
+        },
+        {
+          "segundo": 224,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 224,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 225,
+          "rol": "sistema",
+          "texto": "[end_call: La llamada ha finalizado y el cliente se ha despedido.]"
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 1,
-      "courier": "",
-      "categoria": "PENDIENTE ADELANTO"
+      "courier": "Contraentrega",
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_1901madr92z1f1tadgp3t4wj1gsh",
@@ -5206,22 +5505,22 @@
       "fecha_hora_lima": "21/12/2026 8:59:19 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Ladislao",
       "celular": "+51913076120",
       "celular_digits": "51913076120",
       "celular_mask": "+51 913 *** 120",
       "celular_ult4": "6120",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
+      "pedido_id": "39679",
+      "producto": "un kit de antena con decodificador",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
       "direccion": "—",
       "fecha_entrega": "—",
-      "ciudad": "",
-      "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
-      "acepta_adelanto": null,
+      "ciudad": "Trujillo",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Trujillo",
+      "acepta_adelanto": false,
       "resultado": "CONFIRMADO",
       "es_prueba": false,
       "duracion_secs": 170,
@@ -5238,11 +5537,112 @@
       "motivo_cancelacion": null,
       "terminacion": "end_call tool was called.",
       "costo_usd": 0.2919,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_7101madqjms0fz0st3vzpksx2nmk.mp3",
+      "transcripcion": [
+        {
+          "segundo": 1,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 3,
+          "rol": "agente",
+          "texto": "Hola, muy buenas noches. Le saluda Sofía, le llamo para confirmar su pedido del kit de antena con decodificador para Trujillo, ¿correcto?"
+        },
+        {
+          "segundo": 14,
+          "rol": "cliente",
+          "texto": "Sí, estábaba. ¿A qué hora lo traen?"
+        },
+        {
+          "segundo": 18,
+          "rol": "agente",
+          "texto": "Como su pedido es para Trujillo, lo enviamos por agencia Shalom, a la sede de la calle Liverpool número trescientos veintinueve, a una cuadra antes de la iglesia de Mansiche, con un adelanto de veinte soles. Al llegar a la agencia cancela el restante descontando el adelanto. El pedido llega aproximadamente en veinticuatro a cuarenta y ocho horas después del envío. ¿Estaría bien?"
+        },
+        {
+          "segundo": 45,
+          "rol": "cliente",
+          "texto": "Ya, pero yo ya los hice de conocimiento que yo voy a pagar el momento en que me entregan la mercadería. No voy a dar ningún adelanto."
+        },
+        {
+          "segundo": 56,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente su posición. Si desea el pedido sin adelanto se le puede enviar, pero nos garantiza que sí lo va a recoger. Al llegar a destino le notificamos para que cancele el monto y le brindamos su clave de recojo; con esa clave recién retira en la agencia, ¿está bien?"
+        },
+        {
+          "segundo": 75,
+          "rol": "cliente",
+          "texto": "No, ¿lo traen a domicilio?"
+        },
+        {
+          "segundo": 78,
+          "rol": "agente",
+          "texto": "Entiendo. En Trujillo, al ser un envío por agencia, el pedido se recoge en la sede de Shalom que le mencioné, no es envío a domicilio. ¿Desea que procedamos con el envío a la agencia bajo esa modalidad?"
+        },
+        {
+          "segundo": 95,
+          "rol": "cliente",
+          "texto": "¿Qué agencia es? ¿Y se-- qué nombre tiene la agencia?"
+        },
+        {
+          "segundo": 101,
+          "rol": "agente",
+          "texto": "La agencia es Shalom y la sede se encuentra en la calle Liverpool número trescientos veintinueve, en Trujillo, referencia a una cuadra antes de la iglesia de Mansiche. ¿Desea que procedamos con el envío a esa sede?"
+        },
+        {
+          "segundo": 118,
+          "rol": "cliente",
+          "texto": "Sí, e-está bien, pero que me avisen cuando ya llegue y yo paso a recogerlo."
+        },
+        {
+          "segundo": 124,
+          "rol": "agente",
+          "texto": "Perfecto, queda confirmado. Por favor, ¿me indica su nombre y su número de DNI para gestionar el envío?"
+        },
+        {
+          "segundo": 133,
+          "rol": "cliente",
+          "texto": "Mi nombre es Vladislao Silva Ramos."
+        },
+        {
+          "segundo": 137,
+          "rol": "agente",
+          "texto": "Muchas gracias, Ladislao. ¿Me podría indicar también su número de DNI para completar los datos del envío?"
+        },
+        {
+          "segundo": 145,
+          "rol": "cliente",
+          "texto": "18033144."
+        },
+        {
+          "segundo": 150,
+          "rol": "agente",
+          "texto": "Muchas gracias, Ladislao. Cuando el pedido llegue a la agencia, aproximadamente en cuarenta y ocho a setenta y dos horas, le contactaremos para que realice el pago y le brindaremos su clave de recojo. Su pedido sale hoy. Que tenga un excelente día."
+        },
+        {
+          "segundo": 166,
+          "rol": "cliente",
+          "texto": "Perfecto, gracias."
+        },
+        {
+          "segundo": 169,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 169,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió y esperé cinco segundos.]"
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 6,
-      "courier": "",
+      "courier": "Shalom",
       "categoria": "PENDIENTE ADELANTO"
     },
     {
@@ -5887,21 +6287,21 @@
       "fecha_hora_lima": "21/12/2026 8:49:16 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Franz",
       "celular": "+51950377322",
       "celular_digits": "51950377322",
       "celular_mask": "+51 950 *** 322",
       "celular_ult4": "7322",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
+      "pedido_id": "39665",
+      "producto": "un kit de antena con decodificador",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
       "direccion": "—",
       "fecha_entrega": "—",
-      "ciudad": "",
-      "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "ciudad": "Sicuani",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Sicuani",
       "acepta_adelanto": null,
       "resultado": "NO CONTESTA",
       "es_prueba": false,
@@ -5919,11 +6319,17 @@
       "motivo_cancelacion": null,
       "terminacion": "Call ended by remote party",
       "costo_usd": 0.0078,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_1701madq03ttfpxsh3qg76seemtk.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        }
+      ],
       "ciclo_dia": 3,
       "ciclo_x": 8,
-      "courier": "",
+      "courier": "Shalom",
       "categoria": "SIN RESPUESTA"
     },
     {
@@ -7312,22 +7718,22 @@
       "fecha_hora_lima": "21/12/2026 8:28:32 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Ermitaño",
       "celular": "+51935042467",
       "celular_digits": "51935042467",
       "celular_mask": "+51 935 *** 467",
       "celular_ult4": "2467",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
+      "pedido_id": "39693",
+      "producto": "un kit de antena con decodificador",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
       "direccion": "—",
       "fecha_entrega": "—",
-      "ciudad": "",
-      "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
-      "acepta_adelanto": null,
+      "ciudad": "Urubamba",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Urubamba",
+      "acepta_adelanto": true,
       "resultado": "CONFIRMADO",
       "es_prueba": false,
       "duracion_secs": 108,
@@ -7344,11 +7750,107 @@
       "motivo_cancelacion": null,
       "terminacion": "Call ended by remote party",
       "costo_usd": 0.192,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_9701madntavtfjj8yqxtgv9rhhrt.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Sí, aló."
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "¿Qué tal? Le llamo para confirmar su pedido de el kit de antena con decodificador para Urubamba, ¿correcto?"
+        },
+        {
+          "segundo": 12,
+          "rol": "cliente",
+          "texto": "Sí, así es."
+        },
+        {
+          "segundo": 14,
+          "rol": "agente",
+          "texto": "Excelente. El total por el kit de antena con decodificador es de ciento diecinueve soles. El adelanto de este pedido por agencia es de veinte soles; el saldo de noventa y nueve soles lo abona cuando el pedido llegue a su ciudad. Se lo podemos enviar por Shalom, a la sede de LT. E-3 FRACCIÓN -1, SECTOR PATAHUASI, URUBAMBA – URUBAMBA - CUSCO, REF. A UNA CDRA. DE LA CARRETERA A OLLANTAYTAMBO / A MEDIA CDRA..."
+        },
+        {
+          "segundo": 45,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 47,
+          "rol": "agente",
+          "texto": "Perfecto. ¿Me indica su nombre y su..."
+        },
+        {
+          "segundo": 49,
+          "rol": "cliente",
+          "texto": "Eh, sí, ¿en qué, en qué, en qué tiempo llegaría más o menos? ¿Cuántos días demoraría? Si en caso hoy día lo hago, ¿y en qué tiempo estaría llegando? ¿O en qué día? ¿Cuántos días demoraría?"
+        },
+        {
+          "segundo": 61,
+          "rol": "agente",
+          "texto": "El pedido llega aproximadamente en veinticuatro a cuarenta y ocho horas después del envío. ¿Me indica su nombre y su número de DNI para gestionar el envío?"
+        },
+        {
+          "segundo": 75,
+          "rol": "cliente",
+          "texto": "Es, este, 41681007."
+        },
+        {
+          "segundo": 80,
+          "rol": "agente",
+          "texto": "Gracias. ¿Y me indica su nombre, por favor?"
+        },
+        {
+          "segundo": 85,
+          "rol": "cliente",
+          "texto": "Elitania Torres."
+        },
+        {
+          "segundo": 87,
+          "rol": "agente",
+          "texto": "Gracias,..."
+        },
+        {
+          "segundo": 87,
+          "rol": "cliente",
+          "texto": "Gracias a usted."
+        },
+        {
+          "segundo": 89,
+          "rol": "agente",
+          "texto": "Le escribiré a su WhatsApp para enviarle los números de cuenta, para que pueda realizar su adelanto. Muchas gracias, Ermitaño..."
+        },
+        {
+          "segundo": 98,
+          "rol": "cliente",
+          "texto": "Por favor."
+        },
+        {
+          "segundo": 99,
+          "rol": "agente",
+          "texto": "Que tenga un..."
+        },
+        {
+          "segundo": 99,
+          "rol": "cliente",
+          "texto": "Ya, saludos."
+        },
+        {
+          "segundo": 101,
+          "rol": "agente",
+          "texto": "Que tenga un excelente día."
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 1,
-      "courier": "",
+      "courier": "Shalom",
       "categoria": "PENDIENTE ADELANTO"
     },
     {
@@ -9171,8 +9673,14 @@
       "motivo_cancelacion": null,
       "terminacion": "Call ended by remote party",
       "costo_usd": 0.0011,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_3301madk1yh2embvy926sjs5ts0e.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        }
+      ],
       "ciclo_dia": 2,
       "ciclo_x": 18,
       "courier": "Contraentrega",
@@ -10489,7 +10997,7 @@
       "tipo_envio": "AGENCIA_ADELANTO",
       "envio_texto": "Agencia (adelanto) · Arequipa",
       "acepta_adelanto": null,
-      "resultado": "NO CONTESTA",
+      "resultado": "CONSULTA PENDIENTE",
       "es_prueba": false,
       "duracion_secs": 60,
       "duracion_texto": "1 min",
@@ -10505,12 +11013,83 @@
       "motivo_cancelacion": null,
       "terminacion": "Call ended by remote party",
       "costo_usd": 0.1464,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_9301madhdcsze6rry6r6a20hy878.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 0,
+          "rol": "cliente",
+          "texto": "Hola."
+        },
+        {
+          "segundo": 2,
+          "rol": "agente",
+          "texto": "¿Qué tal? Le llamo para confirmar su pedido del collar A mi esposa para Arequipa, ¿correcto?"
+        },
+        {
+          "segundo": 7,
+          "rol": "cliente",
+          "texto": "Ya, ya, ya. Señorita, pero yo ya he hablado ya, señorita, ahí y no, no me llegó nada hasta ahorita, al, al mismo sitio."
+        },
+        {
+          "segundo": 16,
+          "rol": "agente",
+          "texto": "Entiendo, Custer..."
+        },
+        {
+          "segundo": 17,
+          "rol": "cliente",
+          "texto": "Yape, es."
+        },
+        {
+          "segundo": 19,
+          "rol": "agente",
+          "texto": "Comprendo su..."
+        },
+        {
+          "segundo": 20,
+          "rol": "cliente",
+          "texto": "Tomó."
+        },
+        {
+          "segundo": 22,
+          "rol": "agente",
+          "texto": "Entiendo, Custer. Por favor, compártame por WhatsApp la captura de su comprobante de adelanto para validarlo y poder coordinar su envío. Enseguida le..."
+        },
+        {
+          "segundo": 30,
+          "rol": "cliente",
+          "texto": "¿Por qué número, señorita?"
+        },
+        {
+          "segundo": 32,
+          "rol": "agente",
+          "texto": "Le voy a escribir desde un número de la tienda para enviarle los números de..."
+        },
+        {
+          "segundo": 36,
+          "rol": "cliente",
+          "texto": "Sí, señorita, porque mira, hace 4 días atrás, más de 15 días y no me llega nada. Yo pienso que son estafadores. Estoy volviendo a llamar, estoy yo-- si no va a ser mi queja, señorita, porque ya no puede-- ¿cómo 4 días desde Lima? Ah, 5 días, mañana es 5 días. ¿Qué pasa, señorita?"
+        },
+        {
+          "segundo": 50,
+          "rol": "agente",
+          "texto": "Le pido disculpas por la demora, entiendo perfectamente su molestia. Por favor, compártame por WhatsApp la captura de..."
+        },
+        {
+          "segundo": 57,
+          "rol": "cliente",
+          "texto": "Ya, señorita, le escribo, le escribo, ya le escribo."
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 5,
       "courier": "Shalom",
-      "categoria": "SIN RESPUESTA"
+      "categoria": "CONSULTA PENDIENTE"
     },
     {
       "id": "conv_7301madhckttfgv988852s83j63d",
@@ -10569,22 +11148,22 @@
       "fecha_hora_lima": "21/12/2026 7:10:56 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Gustavo",
       "celular": "+51936710013",
       "celular_digits": "51936710013",
       "celular_mask": "+51 936 *** 013",
       "celular_ult4": "0013",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
+      "pedido_id": "46193",
+      "producto": "un collar Corazón Grabado Para mi esposa, con presentación premium y dedicatoria personalizada, y una pulsera infinita Para mi esposo",
+      "monto_num": 168.4,
+      "monto_texto": "S/168.40",
       "direccion": "—",
       "fecha_entrega": "—",
-      "ciudad": "",
-      "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
-      "acepta_adelanto": null,
+      "ciudad": "Pucallpa",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Pucallpa",
+      "acepta_adelanto": true,
       "resultado": "CONFIRMADO",
       "es_prueba": false,
       "duracion_secs": 152,
@@ -10601,11 +11180,137 @@
       "motivo_cancelacion": null,
       "terminacion": "Call ended by remote party",
       "costo_usd": 0.3082,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_7901madhbtnhernts4d43f7715p5.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "Hola, le llamo para confirmar su..."
+        },
+        {
+          "segundo": 5,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 7,
+          "rol": "agente",
+          "texto": "Hola, le llamo para confirmar su pedido del collar Corazón Grabado Para mi esposa y la pulsera Para mi esposo para Pucallpa, ¿correcto?"
+        },
+        {
+          "segundo": 19,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 21,
+          "rol": "agente",
+          "texto": "Excelente. ¿Me..."
+        },
+        {
+          "segundo": 22,
+          "rol": "cliente",
+          "texto": "Correcto."
+        },
+        {
+          "segundo": 23,
+          "rol": "agente",
+          "texto": "Perfecto. ¿En qué distrito de Pucallpa se encuentra?"
+        },
+        {
+          "segundo": 28,
+          "rol": "cliente",
+          "texto": "En Yarinacocha."
+        },
+        {
+          "segundo": 30,
+          "rol": "agente",
+          "texto": "Entendido. Para su pedido en Yarinacocha, contamos con la agencia Shalom en la avenida Universitaria, a media cuadra del local..."
+        },
+        {
+          "segundo": 39,
+          "rol": "cliente",
+          "texto": "Sí. Sí, está bien con eso."
+        },
+        {
+          "segundo": 42,
+          "rol": "agente",
+          "texto": "Perfecto. El envío por Shalom tiene un adelanto de veinte soles, y al recoger cancela el restante. ¿Me indica su nombre, por favor?"
+        },
+        {
+          "segundo": 53,
+          "rol": "cliente",
+          "texto": "Gustavo Estrella Francini."
+        },
+        {
+          "segundo": 56,
+          "rol": "agente",
+          "texto": "Gracias, Gustavo. ¿Me indica también su número de DNI para el envío?"
+        },
+        {
+          "segundo": 62,
+          "rol": "cliente",
+          "texto": "20108834."
+        },
+        {
+          "segundo": 68,
+          "rol": "agente",
+          "texto": "Gracias, Gustavo. Le comento que este pedido incluye un collar con dije de corazón grabado Para mi esposa, con presentación premium y dedicatoria personalizada, además de la pulsera infinita Para mi esposo. ¿Desea que el grabado en el collar sea algún nombre o iniciales en particular?"
+        },
+        {
+          "segundo": 89,
+          "rol": "cliente",
+          "texto": "Iniciales."
+        },
+        {
+          "segundo": 91,
+          "rol": "agente",
+          "texto": "Entendido, ¿cuáles serían las iniciales para el grabado?"
+        },
+        {
+          "segundo": 97,
+          "rol": "cliente",
+          "texto": "E, M, R, P."
+        },
+        {
+          "segundo": 104,
+          "rol": "agente",
+          "texto": "Entonces serían las iniciales E, M, R, P, ¿correcto?"
+        },
+        {
+          "segundo": 109,
+          "rol": "cliente",
+          "texto": "Ajá, sí."
+        },
+        {
+          "segundo": 111,
+          "rol": "agente",
+          "texto": "Perfecto, queda anotado. Le escribiré a su WhatsApp para enviarle los números de cuenta, para que pueda realizar su adelanto de veinte soles y así gestionar su envío. El total es de ciento sesenta y ocho soles con cuarenta céntimos. Muchas gracias, Gustavo. Que tenga un excelente día."
+        },
+        {
+          "segundo": 129,
+          "rol": "cliente",
+          "texto": "Pero no sale, no sale 99 soles ahí."
+        },
+        {
+          "segundo": 133,
+          "rol": "agente",
+          "texto": "Entiendo, Gustavo. El monto total de su pedido es de ciento sesenta y ocho soles con cuarenta céntimos, tal como figura en el sistema. Le escribiré por WhatsApp para coordinar los detalles y enviarle la información correspondiente. Que tenga un excelente día."
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 7,
-      "courier": "",
+      "courier": "Shalom",
       "categoria": "PENDIENTE ADELANTO"
     },
     {
@@ -11987,7 +12692,7 @@
       "tipo_envio": "CONTRAENTREGA",
       "envio_texto": "Contraentrega · Lima",
       "acepta_adelanto": null,
-      "resultado": "NO CONTESTA",
+      "resultado": "CONFIRMADO",
       "es_prueba": false,
       "duracion_secs": 179,
       "duracion_texto": "2 min 59 s",
@@ -12003,12 +12708,183 @@
       "motivo_cancelacion": null,
       "terminacion": "end_call tool was called.",
       "costo_usd": 0.3526,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_4701madef0p7f3t9y1hk0szk2g78.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 3,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido del collar Libro Eterno A mi nieta para Lima, ¿correcto?"
+        },
+        {
+          "segundo": 9,
+          "rol": "cliente",
+          "texto": "Aquí es mi nieta."
+        },
+        {
+          "segundo": 11,
+          "rol": "agente",
+          "texto": "Entendido. ¿Me confirma si los datos de entrega son correctos? La dirección es Jirón Buenaventura Sepúlveda mil cuatrocientos..."
+        },
+        {
+          "segundo": 17,
+          "rol": "cliente",
+          "texto": "A ver."
+        },
+        {
+          "segundo": 17,
+          "rol": "cliente",
+          "texto": "Así es. Así es."
+        },
+        {
+          "segundo": 24,
+          "rol": "agente",
+          "texto": "Disculpe, para completar la dirección, ¿me indica el número de casa, lote o departamento, por favor? Además, ¿me..."
+        },
+        {
+          "segundo": 32,
+          "rol": "cliente",
+          "texto": "Bien."
+        },
+        {
+          "segundo": 34,
+          "rol": "agente",
+          "texto": "¿Me podría indicar el número de casa, lote o departamento, por favor? También, ¿me indica una referencia real, como un parque, colegio o tienda cerca, para que el motorizado pueda ubicarlo mejor?"
+        },
+        {
+          "segundo": 48,
+          "rol": "cliente",
+          "texto": "Mmm, sí. Eh, la, la dirección está en, eh, Benaventura Sepúlveda 1407. Es, este, Los Cipreses, Cercado de Lima. Y está cerca de lo que es el cruce de la Universitaria con Colonial."
+        },
+        {
+          "segundo": 66,
+          "rol": "agente",
+          "texto": "Muchas gracias. Entonces queda en Jirón Buenaventura Sepúlveda mil..."
+        },
+        {
+          "segundo": 71,
+          "rol": "cliente",
+          "texto": "Así es."
+        },
+        {
+          "segundo": 73,
+          "rol": "agente",
+          "texto": "Entonces queda en Jirón Buenaventura Sepúlveda mil cuatrocientos siete, Los Cipreses, Cercado de Lima, referencia cerca al cruce de la avenida Universitaria con Colonial. ¿Es correcto?"
+        },
+        {
+          "segundo": 80,
+          "rol": "cliente",
+          "texto": "Ajá."
+        },
+        {
+          "segundo": 80,
+          "rol": "cliente",
+          "texto": "Sí, es correcto, señorita."
+        },
+        {
+          "segundo": 86,
+          "rol": "agente",
+          "texto": "Excelente. Como el collar Libro Eterno A mi nieta incluye una tarjeta con mensaje, ¿me indica el nombre para..."
+        },
+        {
+          "segundo": 93,
+          "rol": "cliente",
+          "texto": "Mhm. Ya. Una de mis, una de mis nietas es Aisha."
+        },
+        {
+          "segundo": 101,
+          "rol": "agente",
+          "texto": "Perfecto, entonces..."
+        },
+        {
+          "segundo": 102,
+          "rol": "cliente",
+          "texto": "Aló. Y la otra de mis nietas es Al-Almita."
+        },
+        {
+          "segundo": 109,
+          "rol": "agente",
+          "texto": "Entendido, entonces para la dedicatoria personalizada sería Aisha y Almita, ¿correcto?"
+        },
+        {
+          "segundo": 116,
+          "rol": "cliente",
+          "texto": "Claro. Uno para cada-- una, una, una, una para cada una."
+        },
+        {
+          "segundo": 122,
+          "rol": "agente",
+          "texto": "Entendido, queda anotado. El total por su pedido es de noventa y nueve soles con noventa céntimos, la entrega es para mañana martes veintidós de diciembre y el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias, Amador. Que tenga un excelente día..."
+        },
+        {
+          "segundo": 139,
+          "rol": "cliente",
+          "texto": "Antes de-- antes que, que me cuelgue, yo no estoy hasta, eh, o-- mi hermana está a partir de las 10:00 a.m., 11:00 a.m."
+        },
+        {
+          "segundo": 150,
+          "rol": "agente",
+          "texto": "Entiendo, no se preocupe. Le..."
+        },
+        {
+          "segundo": 152,
+          "rol": "cliente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 159,
+          "rol": "agente",
+          "texto": "Le entiendo perfectamente, Amador. Se lo haré saber al motorizado para que lo tenga en cuenta y coordine la entrega a partir de esa hora por WhatsApp. Muchas gracias por la..."
+        },
+        {
+          "segundo": 169,
+          "rol": "cliente",
+          "texto": "Ya, señora."
+        },
+        {
+          "segundo": 170,
+          "rol": "agente",
+          "texto": "Muchas..."
+        },
+        {
+          "segundo": 171,
+          "rol": "cliente",
+          "texto": "Gracias a usted, ¿ya?"
+        },
+        {
+          "segundo": 173,
+          "rol": "agente",
+          "texto": "Muchas gracias a usted. Que tenga un excelente día."
+        },
+        {
+          "segundo": 177,
+          "rol": "cliente",
+          "texto": "Gracias."
+        },
+        {
+          "segundo": 178,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 179,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió, esperé más de cinco segundos y no hubo más interacción.]"
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 3,
       "courier": "Contraentrega",
-      "categoria": "SIN RESPUESTA"
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_7001madef1ane3j9ckarcvgj5fk0",
@@ -15967,22 +16843,22 @@
       "fecha_hora_lima": "21/12/2026 5:37:20 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Marco",
       "celular": "+51956444315",
       "celular_digits": "51956444315",
       "celular_mask": "+51 956 *** 315",
       "celular_ult4": "4315",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
+      "pedido_id": "46201",
+      "producto": "un collar A mi esposa con proyección Te amo, con dedicatoria personalizada",
+      "monto_num": 109.0,
+      "monto_texto": "S/109",
       "direccion": "—",
       "fecha_entrega": "—",
-      "ciudad": "",
-      "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
-      "acepta_adelanto": null,
+      "ciudad": "Ica",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Ica",
+      "acepta_adelanto": true,
       "resultado": "CONFIRMADO",
       "es_prueba": false,
       "duracion_secs": 68,
@@ -15999,11 +16875,112 @@
       "motivo_cancelacion": null,
       "terminacion": "Call ended by remote party",
       "costo_usd": 0.1238,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_2201madc0rnmfms8c08rmksgyp5m.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 3,
+          "rol": "agente",
+          "texto": "Hola, le llamo para c..."
+        },
+        {
+          "segundo": 4,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 5,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido del collar A mi esposa para Ica, ¿correcto?"
+        },
+        {
+          "segundo": 11,
+          "rol": "cliente",
+          "texto": "Sí, sí."
+        },
+        {
+          "segundo": 13,
+          "rol": "agente",
+          "texto": "Excelente. Le comento que es un collar con un dije que proyecta el mensaje Te amo, con presentación premium para su esposa, y lleva una dedicatoria personalizada. ¿En qué distrito de Ica se encuentra?"
+        },
+        {
+          "segundo": 26,
+          "rol": "cliente",
+          "texto": "Ica, Ica, Ica."
+        },
+        {
+          "segundo": 28,
+          "rol": "agente",
+          "texto": "Entendido. Como es para provincia, se lo enviamos por Shalom con un adelanto de veinte soles; al recoger en la..."
+        },
+        {
+          "segundo": 34,
+          "rol": "cliente",
+          "texto": "Ya, Shalom de San Joaquín."
+        },
+        {
+          "segundo": 37,
+          "rol": "agente",
+          "texto": "Perfecto, entonces queda para recoger en la sede Shalom de San Joaquín. Se lo enviamos con un adelanto de veinte soles; al recoger en la..."
+        },
+        {
+          "segundo": 45,
+          "rol": "cliente",
+          "texto": "Ya, mándame el Yape."
+        },
+        {
+          "segundo": 48,
+          "rol": "agente",
+          "texto": "Le escribiré a su WhatsApp para..."
+        },
+        {
+          "segundo": 50,
+          "rol": "cliente",
+          "texto": "Al WhatsApp. Sí, sí. Ya, ya."
+        },
+        {
+          "segundo": 53,
+          "rol": "agente",
+          "texto": "Le escribiré a su WhatsApp para enviarle los números de cuenta, para que pueda realizar su adelanto. Que tenga un..."
+        },
+        {
+          "segundo": 54,
+          "rol": "cliente",
+          "texto": "Okey."
+        },
+        {
+          "segundo": 54,
+          "rol": "cliente",
+          "texto": "Ya, okey."
+        },
+        {
+          "segundo": 61,
+          "rol": "agente",
+          "texto": "Que tenga un..."
+        },
+        {
+          "segundo": 62,
+          "rol": "cliente",
+          "texto": "Okey."
+        },
+        {
+          "segundo": 63,
+          "rol": "agente",
+          "texto": "Que tenga un excelente día."
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 1,
-      "courier": "",
+      "courier": "Shalom",
       "categoria": "PENDIENTE ADELANTO"
     },
     {
@@ -16015,22 +16992,22 @@
       "fecha_hora_lima": "21/12/2026 5:37:19 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Diego",
       "celular": "+51972705213",
       "celular_digits": "51972705213",
       "celular_mask": "+51 972 *** 213",
       "celular_ult4": "5213",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
+      "pedido_id": "46200",
+      "producto": "un brazalete Pixiu Premium de la riqueza y protección",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
       "direccion": "—",
       "fecha_entrega": "—",
-      "ciudad": "",
-      "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
-      "acepta_adelanto": null,
+      "ciudad": "Tambopata",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Tambopata",
+      "acepta_adelanto": true,
       "resultado": "CONFIRMADO",
       "es_prueba": false,
       "duracion_secs": 176,
@@ -16041,17 +17018,118 @@
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
       "nuevo_monto_texto": "",
-      "fecha_adelanto_prometida": null,
-      "nota": "",
+      "fecha_adelanto_prometida": "mañana",
+      "nota": "mañana",
       "nueva_fecha": null,
       "motivo_cancelacion": null,
       "terminacion": "end_call tool was called.",
       "costo_usd": 0.3341,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_6701madc0dmwf0a83w6m9vnne9kq.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 3,
+          "rol": "cliente",
+          "texto": "Dígame."
+        },
+        {
+          "segundo": 5,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido de un brazalete Pixiu Premium de la riqueza y protección para Tambopata, ¿correcto?"
+        },
+        {
+          "segundo": 13,
+          "rol": "cliente",
+          "texto": "Sí, sí, sí, acaba de pedirme. ¿Para cuándo llegaría, po?"
+        },
+        {
+          "segundo": 20,
+          "rol": "agente",
+          "texto": "El brazalete Pixiu Premium es un amuleto muy especial para atraer la riqueza y brindar protección. Como se encuentra en..."
+        },
+        {
+          "segundo": 27,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 29,
+          "rol": "agente",
+          "texto": "Como se encuentra en Tambopata,..."
+        },
+        {
+          "segundo": 30,
+          "rol": "cliente",
+          "texto": "Tambopata."
+        },
+        {
+          "segundo": 32,
+          "rol": "agente",
+          "texto": "Entiendo, para Tambopata el envío se realiza por agencia. Se lo podemos enviar por Olva Courier con un adelanto de veinte soles, y al recoger cancela el restante descontando ese adelanto. El pedido llega aproximadamente en veinticuatro a cuarenta y ocho horas después del envío, ¿estaría bien?"
+        },
+        {
+          "segundo": 53,
+          "rol": "cliente",
+          "texto": "Ya, pero por el momento yo me encuentro en la ciudad de Cusco, o sea, en una de las provincias Sicuani. Entonces, ¿no se podría para Sicuani enviar por Shalom, Shalom?"
+        },
+        {
+          "segundo": 69,
+          "rol": "agente",
+          "texto": "Claro, entiendo perfectamente. Podemos enviarlo a Sicuani por Shalom, a la sede ubicada en la avenida Confederación número seiscientos cincuenta y nueve, frente al óvalo de la entrada de Sicuani. El envío es con un adelanto de veinte soles y al recoger en la agencia cancela el restante descontando el adelanto. ¿Estaría bien?"
+        },
+        {
+          "segundo": 92,
+          "rol": "cliente",
+          "texto": "Ya, pero, ¿de qué manera, cómo puede enviar eso, veinte soles? Yo vivo en el campo, en el campo fuera de la ciudad. Entonces, ¿cómo? ¿Por qué día le puede enviar esos veinte soles de adelanto?"
+        },
+        {
+          "segundo": 109,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente. Los veinte soles de adelanto se realizan mediante transferencia bancaria, Yape o Plin, y le enviaré los números de cuenta a su WhatsApp para que pueda realizarlo con tranquilidad desde donde se encuentre. Una vez realizado el adelanto, el pedido se envía a la agencia Shalom en Sicuani y llega en veinticuatro a cuarenta y ocho horas. ¿Desea que le envíe los datos a su WhatsApp para coordinar?"
+        },
+        {
+          "segundo": 137,
+          "rol": "cliente",
+          "texto": "Correcto, correcto, correcto. Entonces, mañana ya voy a la ciudad y busco la forma de cómo yapearlo y a qué número y a qué nombre."
+        },
+        {
+          "segundo": 148,
+          "rol": "agente",
+          "texto": "Está bien, le enviaré los números de cuenta a su WhatsApp para que los tenga a la mano, y mañana le estaré devolviendo la llamada para que nos confirme su adelanto y poder gestionar su envío. Muchas gracias, Diego. Que tenga un..."
+        },
+        {
+          "segundo": 160,
+          "rol": "cliente",
+          "texto": "Correcto. Correcto. Correcto, correcto. Gracias, que tenga buenas tardesss."
+        },
+        {
+          "segundo": 168,
+          "rol": "agente",
+          "texto": "Que tenga un excelente día."
+        },
+        {
+          "segundo": 172,
+          "rol": "cliente",
+          "texto": "Muy amable."
+        },
+        {
+          "segundo": 174,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 175,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió de forma clara y han pasado más de cinco segundos de silencio.]"
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 1,
-      "courier": "",
+      "courier": "Shalom",
       "categoria": "PENDIENTE ADELANTO"
     },
     {
@@ -17438,23 +18516,23 @@
       "fecha_hora_lima": "21/12/2026 4:22:58 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Renee",
       "celular": "+51980711933",
       "celular_digits": "51980711933",
       "celular_mask": "+51 980 *** 933",
       "celular_ult4": "1933",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
-      "direccion": "—",
-      "fecha_entrega": "—",
-      "ciudad": "",
+      "pedido_id": "46192",
+      "producto": "dos collares Libro Eterno A mi nieta",
+      "monto_num": 169.9,
+      "monto_texto": "S/169.90",
+      "direccion": "Calle Los Milanos 195, Santa Anita",
+      "fecha_entrega": "el martes 22 de diciembre",
+      "ciudad": "Lima",
       "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
       "acepta_adelanto": null,
-      "resultado": "NO CONTESTA",
+      "resultado": "CONFIRMADO",
       "es_prueba": false,
       "duracion_secs": 185,
       "duracion_texto": "3 min 5 s",
@@ -17470,12 +18548,263 @@
       "motivo_cancelacion": null,
       "terminacion": "Call ended by remote party",
       "costo_usd": 0.3483,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_5801mad7rcqxfr0tx9qeby51f2wj.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 3,
+          "rol": "cliente",
+          "texto": "Aló, sí."
+        },
+        {
+          "segundo": 5,
+          "rol": "agente",
+          "texto": "Hola, le llamo para confirmar..."
+        },
+        {
+          "segundo": 6,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 8,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido de los dos collares Libro Eterno para Lima, ¿correcto?"
+        },
+        {
+          "segundo": 14,
+          "rol": "cliente",
+          "texto": "Ah, ya, señorita, eso es lo que le estoy diciendo, me está preocupando, yo sé quién me llama. Señorita, quería un, este, uno para una-- para mi nieta y otro para mi hija. ¿Se puede? Sí, ¿no? Hay dos, ¿no? ¿O no?"
+        },
+        {
+          "segundo": 30,
+          "rol": "agente",
+          "texto": "Entiendo..."
+        },
+        {
+          "segundo": 30,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 32,
+          "rol": "agente",
+          "texto": "Sí, es correcto, su pedido es por los dos collares Libro Eterno. Es un collar de acero inoxidable en forma de libro que guarda un mensaje especial en su interior, e incluye una pulsera, una caja premium y una tarjeta con mensaje. ¿Me confirma si los datos de entrega son correctos? La dirección es Calle Los Milanos ciento noventa y cinco, en Santa Anita, referencia paralela a la..."
+        },
+        {
+          "segundo": 56,
+          "rol": "cliente",
+          "texto": "Señorita."
+        },
+        {
+          "segundo": 58,
+          "rol": "agente",
+          "texto": "¿Me escucha?..."
+        },
+        {
+          "segundo": 58,
+          "rol": "cliente",
+          "texto": "Disculpe, le-"
+        },
+        {
+          "segundo": 60,
+          "rol": "agente",
+          "texto": "Disculpe,..."
+        },
+        {
+          "segundo": 61,
+          "rol": "cliente",
+          "texto": "Sí, sí, le escucho. Sino que le decía, es uno para un-- mi nieta y otro pa mi hija, ¿sí?"
+        },
+        {
+          "segundo": 68,
+          "rol": "agente",
+          "texto": "Sí, es..."
+        },
+        {
+          "segundo": 68,
+          "rol": "cliente",
+          "texto": "Ay, para mi hija también, ¿no? Ah, ya, está bien."
+        },
+        {
+          "segundo": 72,
+          "rol": "agente",
+          "texto": "Sí,..."
+        },
+        {
+          "segundo": 73,
+          "rol": "cliente",
+          "texto": "Sí, señorita. Sí."
+        },
+        {
+          "segundo": 75,
+          "rol": "agente",
+          "texto": "Entiendo, sí, el pedido incluye los dos collares. ¿Me confirma si los datos de entrega son correctos? La dirección es Calle..."
+        },
+        {
+          "segundo": 76,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 76,
+          "rol": "cliente",
+          "texto": "Bueno."
+        },
+        {
+          "segundo": 85,
+          "rol": "agente",
+          "texto": "La dirección es Calle Los Milanos ciento noventa y cinco, en Santa Anita, referencia paralela a..."
+        },
+        {
+          "segundo": 90,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 91,
+          "rol": "agente",
+          "texto": "La referencia es paralela a la Universidad San Martín de Porres, ¿es correcto?"
+        },
+        {
+          "segundo": 99,
+          "rol": "cliente",
+          "texto": "Sí, señorita. Sí."
+        },
+        {
+          "segundo": 102,
+          "rol": "agente",
+          "texto": "Perfecto. Entonces queda en Calle Los..."
+        },
+        {
+          "segundo": 103,
+          "rol": "cliente",
+          "texto": "Ah, ah, ¿cuá-cuándo llega?"
+        },
+        {
+          "segundo": 106,
+          "rol": "agente",
+          "texto": "Su pedido está siendo..."
+        },
+        {
+          "segundo": 107,
+          "rol": "cliente",
+          "texto": "¿Cuándo llega?"
+        },
+        {
+          "segundo": 109,
+          "rol": "agente",
+          "texto": "Su pedido está siendo alistado hoy para entregarse mañana martes veintidós de diciembre. El total por los dos..."
+        },
+        {
+          "segundo": 116,
+          "rol": "cliente",
+          "texto": "¿A qué hora?"
+        },
+        {
+          "segundo": 117,
+          "rol": "agente",
+          "texto": "El motorizado le escribirá por WhatsApp para coordinar la hora de entrega. El total por los dos..."
+        },
+        {
+          "segundo": 123,
+          "rol": "cliente",
+          "texto": "Es-- ¿cuánto es?"
+        },
+        {
+          "segundo": 128,
+          "rol": "agente",
+          "texto": "El total por los dos..."
+        },
+        {
+          "segundo": 129,
+          "rol": "cliente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 131,
+          "rol": "agente",
+          "texto": "El total por los dos collares es de ciento sesenta y nueve soles con noventa céntimos. La entrega es mañana martes..."
+        },
+        {
+          "segundo": 138,
+          "rol": "cliente",
+          "texto": "Ah."
+        },
+        {
+          "segundo": 139,
+          "rol": "agente",
+          "texto": "La entrega es mañana martes veintidós de diciembre y el motorizado le..."
+        },
+        {
+          "segundo": 144,
+          "rol": "cliente",
+          "texto": "¿A qué hora?"
+        },
+        {
+          "segundo": 145,
+          "rol": "agente",
+          "texto": "El motorizado le escribirá por..."
+        },
+        {
+          "segundo": 146,
+          "rol": "cliente",
+          "texto": "¿A qué hora, señorita? ¿A qué hora? ¿A qué hora?"
+        },
+        {
+          "segundo": 151,
+          "rol": "agente",
+          "texto": "El motorizado le escribirá..."
+        },
+        {
+          "segundo": 152,
+          "rol": "cliente",
+          "texto": "Ah."
+        },
+        {
+          "segundo": 153,
+          "rol": "agente",
+          "texto": "El..."
+        },
+        {
+          "segundo": 155,
+          "rol": "cliente",
+          "texto": "Porque yo voy a salir, por eso le dije. Señorita, por favor, quiero de-- que-- pedir-- decirle qué hora me va, me va a llegar."
+        },
+        {
+          "segundo": 164,
+          "rol": "agente",
+          "texto": "Entiendo su preocup..."
+        },
+        {
+          "segundo": 165,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 166,
+          "rol": "agente",
+          "texto": "Entiendo su preocupación, pero no tengo una hora exacta. El motorizado le escribirá por WhatsApp para coordinar la hora de entrega. Muchas gracias, Renee. Que tenga un..."
+        },
+        {
+          "segundo": 176,
+          "rol": "cliente",
+          "texto": "Sí. Ah. Ay, señorita, no le entiendo bien. ¿Aló?"
+        },
+        {
+          "segundo": 184,
+          "rol": "agente",
+          "texto": "Le pido disculpa..."
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 4,
-      "courier": "",
-      "categoria": "SIN RESPUESTA"
+      "courier": "Contraentrega",
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_0201mad7qpqdev68re4hz13n42fw",
@@ -19147,8 +20476,19 @@
       "motivo_cancelacion": null,
       "terminacion": "Call ended by remote party",
       "costo_usd": 0.0054,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_8001mad7090vf79ve487g96yyf0s.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 0,
+          "rol": "cliente",
+          "texto": "Ya alcanzó la capacidad máxima. Por favor"
+        }
+      ],
       "ciclo_dia": 3,
       "ciclo_x": 16,
       "courier": "Shalom",
@@ -19611,8 +20951,14 @@
       "motivo_cancelacion": null,
       "terminacion": "Call ended by remote party",
       "costo_usd": 0.0077,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_2101mad5946zfzar9gngxes9htf6.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 10,
       "courier": "Shalom",
@@ -22398,21 +23744,21 @@
       "fecha_hora_lima": "21/12/2026 2:45:45 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Leonel",
       "celular": "+51902041831",
       "celular_digits": "51902041831",
       "celular_mask": "+51 902 *** 831",
       "celular_ult4": "1831",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
+      "pedido_id": "46061",
+      "producto": "dos collares A mi esposa con proyección Te amo",
+      "monto_num": 158.0,
+      "monto_texto": "S/158",
       "direccion": "—",
       "fecha_entrega": "—",
-      "ciudad": "",
+      "ciudad": "Trujillo",
       "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Trujillo",
       "acepta_adelanto": null,
       "resultado": "NO CONTESTA",
       "es_prueba": false,
@@ -22430,11 +23776,17 @@
       "motivo_cancelacion": null,
       "terminacion": "Call ended by remote party",
       "costo_usd": 0.0078,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_7601mad26gbffzhs9c9p1admkbn2.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        }
+      ],
       "ciclo_dia": 3,
       "ciclo_x": 13,
-      "courier": "",
+      "courier": "Shalom",
       "categoria": "SIN RESPUESTA"
     },
     {
@@ -23172,8 +24524,24 @@
       "motivo_cancelacion": null,
       "terminacion": "voicemail_detection tool was called.",
       "costo_usd": 0.0201,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_2101mad03kvxe71b26pbg7cp1fwz.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Después del tono, grabe su mensaje."
+        },
+        {
+          "segundo": 4,
+          "rol": "sistema",
+          "texto": "[herramienta: voicemail_detection]"
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 4,
       "courier": "Contraentrega",
@@ -30564,23 +31932,23 @@
       "fecha_hora_lima": "20/12/2026 8:25:18 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Máximo",
       "celular": "+51929088921",
       "celular_digits": "51929088921",
       "celular_mask": "+51 929 *** 921",
       "celular_ult4": "8921",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
-      "direccion": "—",
-      "fecha_entrega": "—",
-      "ciudad": "",
+      "pedido_id": "46106",
+      "producto": "un anillo Feng Shui Pixiu de la riqueza",
+      "monto_num": 89.0,
+      "monto_texto": "S/89",
+      "direccion": "Las Praderas de Huachipa, manzana K, lote 5, Lurigancho-Chosica",
+      "fecha_entrega": "el lunes 21 de diciembre",
+      "ciudad": "Lima",
       "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
       "acepta_adelanto": null,
-      "resultado": "NO CONTESTA",
+      "resultado": "CONFIRMADO",
       "es_prueba": false,
       "duracion_secs": 173,
       "duracion_texto": "2 min 53 s",
@@ -30596,12 +31964,183 @@
       "motivo_cancelacion": null,
       "terminacion": "end_call tool was called.",
       "costo_usd": 0.3242,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_3201mab3799ge4vt22bsb66kqngv.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 3,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido del anillo Feng Shui Pixiu para Lima, ¿correcto?"
+        },
+        {
+          "segundo": 9,
+          "rol": "cliente",
+          "texto": "Sí, sí, sí ."
+        },
+        {
+          "segundo": 11,
+          "rol": "agente",
+          "texto": "Excelente. Es un anillo Feng Shui Pixiu de la riqueza; tamaño regulable, unisex, trae manual de uso en la caja y una moneda de la prosperidad de regalo por cada anillo. Su pedido está siendo alistado hoy para entregarse mañana lunes veintiuno de diciembre. ¿Me confirma si los datos de entrega son correctos? La dirección es Las Praderas de Huachipa, manzana K,..."
+        },
+        {
+          "segundo": 37,
+          "rol": "cliente",
+          "texto": "Sí, sí, sí es."
+        },
+        {
+          "segundo": 39,
+          "rol": "agente",
+          "texto": "¿Me indica una..."
+        },
+        {
+          "segundo": 40,
+          "rol": "cliente",
+          "texto": "Lote cinco."
+        },
+        {
+          "segundo": 41,
+          "rol": "agente",
+          "texto": "Entendido. En el pedido no figura una referencia. ¿Me indica una referencia real, por favor, un parque, un colegio o una tienda cerca?"
+        },
+        {
+          "segundo": 52,
+          "rol": "cliente",
+          "texto": "Esteee, mejor sería en la avenida. Hay una avenida, es una fábrica, Cemento Inca."
+        },
+        {
+          "segundo": 60,
+          "rol": "agente",
+          "texto": "Entendido..."
+        },
+        {
+          "segundo": 61,
+          "rol": "cliente",
+          "texto": "Al frente, al f-- al frente hay un gimnasio, del-- en la misma pista."
+        },
+        {
+          "segundo": 68,
+          "rol": "agente",
+          "texto": "Entonces queda..."
+        },
+        {
+          "segundo": 68,
+          "rol": "cliente",
+          "texto": "Al frente un-- eh, hay e-en-- hay un gimnasio ahí, al costado hay una reja. A la hora que viene, me timbra, salgo, más, más práctico, porque pa' estar buscando, así. Así siempre hago el pedido."
+        },
+        {
+          "segundo": 84,
+          "rol": "agente",
+          "texto": "Entendido,..."
+        },
+        {
+          "segundo": 84,
+          "rol": "cliente",
+          "texto": "Pero me confir-- me confirma, pero me llama antes de eso, a qué hora estoy llegando. Entonces, estoy a la expectativa."
+        },
+        {
+          "segundo": 93,
+          "rol": "agente",
+          "texto": "Está bien, entonces queda en Las Praderas..."
+        },
+        {
+          "segundo": 95,
+          "rol": "cliente",
+          "texto": "El pre-el, el-- sí, el precio, la promoción, ¿cuánto está?"
+        },
+        {
+          "segundo": 101,
+          "rol": "agente",
+          "texto": "El total es de ochenta y nueve soles. Entonces queda en Las Praderas de Huachipa, manzana K, lote..."
+        },
+        {
+          "segundo": 107,
+          "rol": "cliente",
+          "texto": "Sí, sí, sí."
+        },
+        {
+          "segundo": 109,
+          "rol": "agente",
+          "texto": "Entonces queda en..."
+        },
+        {
+          "segundo": 110,
+          "rol": "cliente",
+          "texto": "Sí, sí."
+        },
+        {
+          "segundo": 111,
+          "rol": "agente",
+          "texto": "Entonces queda en Las Praderas de Huachipa, manzana K,..."
+        },
+        {
+          "segundo": 115,
+          "rol": "cliente",
+          "texto": "Sí, lote cin-cinco."
+        },
+        {
+          "segundo": 119,
+          "rol": "agente",
+          "texto": "Entonces queda en Las Praderas de Huachipa, manzana K, lote cinco, en Lurigancho-Chosica, referencia al frente del gimnasio. ¿Es correcto?"
+        },
+        {
+          "segundo": 129,
+          "rol": "cliente",
+          "texto": "Sí, sí, sí, sí."
+        },
+        {
+          "segundo": 131,
+          "rol": "agente",
+          "texto": "Perfecto..."
+        },
+        {
+          "segundo": 131,
+          "rol": "cliente",
+          "texto": "De Cemento Ingal, de Cemento Ingal, frente a un gimnasio, al costadito de una reja, ahí nomás, que me, que, que me timbra y ya salgo al toque, más rápido. No, pero que me timbra a qué hora más o menos está l-llegando y según a eso yo va a estar a la expectativa."
+        },
+        {
+          "segundo": 149,
+          "rol": "agente",
+          "texto": "Entendido, Máximo. El total es de ochenta y nueve soles, la entrega es mañana lunes veintiuno de diciembre y el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias, Máximo. Que tenga un excelente..."
+        },
+        {
+          "segundo": 162,
+          "rol": "cliente",
+          "texto": "Ya, señorita. Okey, okey. Ya, pues, gracias."
+        },
+        {
+          "segundo": 166,
+          "rol": "agente",
+          "texto": "..."
+        },
+        {
+          "segundo": 171,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 172,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 172,
+          "rol": "sistema",
+          "texto": "[end_call: La llamada ha finalizado correctamente tras la despedida y el tiempo de espera reglamentario.]"
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 4,
-      "courier": "",
-      "categoria": "SIN RESPUESTA"
+      "courier": "Contraentrega",
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_0301mab37pw2esys8smgzmp8cqfq",
@@ -30804,21 +32343,21 @@
       "fecha_hora_lima": "20/12/2026 8:24:50 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Raúl",
       "celular": "+51993690131",
       "celular_digits": "51993690131",
       "celular_mask": "+51 993 *** 131",
       "celular_ult4": "0131",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
-      "direccion": "—",
-      "fecha_entrega": "—",
-      "ciudad": "",
+      "pedido_id": "46096",
+      "producto": "un collar Corazón Grabado Para mi esposa, con presentación premium y dedicatoria personalizada",
+      "monto_num": 109.0,
+      "monto_texto": "S/109",
+      "direccion": "Parque Manuel Seoane 236, Pueblo Libre",
+      "fecha_entrega": "el lunes 21 de diciembre",
+      "ciudad": "Lima",
       "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
       "acepta_adelanto": null,
       "resultado": "CONFIRMADO",
       "es_prueba": false,
@@ -30836,12 +32375,193 @@
       "motivo_cancelacion": null,
       "terminacion": "end_call tool was called.",
       "costo_usd": 0.3515,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_7401mab36dxxfmkv7e5jm64qgjt3.mp3",
+      "transcripcion": [
+        {
+          "segundo": 3,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 4,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 5,
+          "rol": "agente",
+          "texto": "¿Qué tal? Le llamo para confirmar su pedido de un collar Corazón Grabado Para mi esposa para Lima, ¿correcto?"
+        },
+        {
+          "segundo": 15,
+          "rol": "cliente",
+          "texto": "Sí, sí."
+        },
+        {
+          "segundo": 17,
+          "rol": "agente",
+          "texto": "Excelente. Le comento que este collar cuenta con una presentación premium y una dedicatoria..."
+        },
+        {
+          "segundo": 23,
+          "rol": "cliente",
+          "texto": "¿Y fue difícil encontrar esto?"
+        },
+        {
+          "segundo": 26,
+          "rol": "agente",
+          "texto": "Es un detalle muy especial y único, por eso es una de nuestras piezas más solicitadas. Como su pedido incluye una dedicatoria personalizada, ¿me podría indicar el nombre o el texto que desea incluir en ella?"
+        },
+        {
+          "segundo": 40,
+          "rol": "cliente",
+          "texto": "Espérame, para poder escribir. Un minuto."
+        },
+        {
+          "segundo": 44,
+          "rol": "agente",
+          "texto": "Claro, no se preocupe, aquí lo espero. Avíseme cuando esté listo."
+        },
+        {
+          "segundo": 52,
+          "rol": "cliente",
+          "texto": "Ay, a ver. Ay."
+        },
+        {
+          "segundo": 55,
+          "rol": "agente",
+          "texto": "No se preocupe, tómese su tiempo. Aquí sigo atento."
+        },
+        {
+          "segundo": 67,
+          "rol": "cliente",
+          "texto": "¿Es uno o dos nombres?"
+        },
+        {
+          "segundo": 70,
+          "rol": "agente",
+          "texto": "Puede incluir el nombre o el texto que usted prefiera para la dedicatoria personalizada. ¿Qué le gustaría que diga?"
+        },
+        {
+          "segundo": 82,
+          "rol": "cliente",
+          "texto": "Eh, para Tati."
+        },
+        {
+          "segundo": 87,
+          "rol": "agente",
+          "texto": "Perfecto,..."
+        },
+        {
+          "segundo": 87,
+          "rol": "cliente",
+          "texto": "Para Tati. Tati con i griega."
+        },
+        {
+          "segundo": 91,
+          "rol": "agente",
+          "texto": "Entonces sería Tati, ¿correcto? ¿Me confirma si los..."
+        },
+        {
+          "segundo": 95,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 96,
+          "rol": "agente",
+          "texto": "¿Me confirma si los datos de entrega son correctos? La dirección es Parque Manuel Seoane doscientos treinta y seis, en Pueblo Libre, referencia avenida Cipriano Dulanto, ex avenida La Mar."
+        },
+        {
+          "segundo": 111,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 112,
+          "rol": "agente",
+          "texto": "Entonces queda en Parque Manuel Seoane doscientos treinta y seis, en Pueblo Libre, referencia..."
+        },
+        {
+          "segundo": 118,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 119,
+          "rol": "agente",
+          "texto": "Entonces queda en Parque Manuel Seoane doscientos treinta y seis, en Pueblo Libre, referencia..."
+        },
+        {
+          "segundo": 125,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 127,
+          "rol": "agente",
+          "texto": "Entonces queda en Parque Manuel Seoane doscientos treinta y seis, en Pueblo Libre, referencia avenida Cipriano Dulanto, ex avenida La Mar. ¿Es correcto?"
+        },
+        {
+          "segundo": 138,
+          "rol": "cliente",
+          "texto": "Correcto."
+        },
+        {
+          "segundo": 140,
+          "rol": "agente",
+          "texto": "El total por su pedido es de ciento nueve soles, la entrega es mañana lunes veintiuno de diciembre y el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias, Raúl. Que tenga un excelente día."
+        },
+        {
+          "segundo": 154,
+          "rol": "cliente",
+          "texto": "Dígame, ¿cómo está la inscripción, cómo sale?"
+        },
+        {
+          "segundo": 158,
+          "rol": "agente",
+          "texto": "La dedicatoria personalizada dirá Para Tati, tal como usted lo indicó. Esté pendiente a su celular, el motorizado le escribirá por WhatsApp para coordinar la hora. Que tenga un excelente día."
+        },
+        {
+          "segundo": 171,
+          "rol": "cliente",
+          "texto": "Y me puede deletrear cómo ha escrito Tati?"
+        },
+        {
+          "segundo": 174,
+          "rol": "agente",
+          "texto": "Claro, se escribe T de Tito, A de Ana, T de Tito e I griega. ¿Es correcto?"
+        },
+        {
+          "segundo": 181,
+          "rol": "cliente",
+          "texto": "Perfecto."
+        },
+        {
+          "segundo": 182,
+          "rol": "agente",
+          "texto": "Muchas gracias, Raúl. Que tenga un excelente día."
+        },
+        {
+          "segundo": 186,
+          "rol": "cliente",
+          "texto": "Gracias."
+        },
+        {
+          "segundo": 187,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 188,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió y esperé el tiempo necesario.]"
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 5,
-      "courier": "",
-      "categoria": "PENDIENTE ADELANTO"
+      "courier": "Contraentrega",
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_6301mab3703eeezvt4nk2ngd97pt",
@@ -39682,23 +41402,23 @@
       "fecha_hora_lima": "19/12/2026 9:55:29 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Elard",
       "celular": "+51951634887",
       "celular_digits": "51951634887",
       "celular_mask": "+51 951 *** 887",
       "celular_ult4": "4887",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
-      "direccion": "—",
-      "fecha_entrega": "—",
-      "ciudad": "",
+      "pedido_id": "46067",
+      "producto": "un collar A mi esposa con proyección Te amo",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "Los Geranios con la Colectora, Ate",
+      "fecha_entrega": "el lunes 21 de diciembre (si el cliente prefiere mañana domingo 20 de diciembre, dile que se puede coordinar)",
+      "ciudad": "Lima",
       "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
       "acepta_adelanto": null,
-      "resultado": "NO CONTESTA",
+      "resultado": "CONFIRMADO",
       "es_prueba": false,
       "duracion_secs": 118,
       "duracion_texto": "1 min 58 s",
@@ -39714,12 +41434,138 @@
       "motivo_cancelacion": null,
       "terminacion": "end_call tool was called.",
       "costo_usd": 0.2243,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_0801ma8nzt94fqrbxr7hyvhf1vxv.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 4,
+          "rol": "cliente",
+          "texto": "Sí, aló, buenas noches."
+        },
+        {
+          "segundo": 6,
+          "rol": "agente",
+          "texto": "Buenas noches. Le llamo para confirmar su pedido del collar A mi esposa para Lima, ¿correcto?"
+        },
+        {
+          "segundo": 13,
+          "rol": "cliente",
+          "texto": "Exactamente."
+        },
+        {
+          "segundo": 15,
+          "rol": "agente",
+          "texto": "Excelente. Es un collar con un dije que proyecta el mensaje Te amo, con presentación premium para su esposa. Su pedido está siendo alistado hoy para entregarse el lunes veintiuno de diciembre, ¿correcto?"
+        },
+        {
+          "segundo": 29,
+          "rol": "cliente",
+          "texto": "Lunes."
+        },
+        {
+          "segundo": 31,
+          "rol": "agente",
+          "texto": "Perfecto. ¿Me..."
+        },
+        {
+          "segundo": 32,
+          "rol": "cliente",
+          "texto": "¿A qué ho-- como, como a qué horas serán? O le confirmo, señorita, de repente no estoy, estoy de viaje, pero yo le confirmo lunes."
+        },
+        {
+          "segundo": 40,
+          "rol": "agente",
+          "texto": "Entiendo, no se preocupe. ¿Me confirma si los datos de entrega son correctos? La dirección es Los Geranios con la Colectora, en Ate, la referencia es..."
+        },
+        {
+          "segundo": 43,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 43,
+          "rol": "cliente",
+          "texto": "Exactamente."
+        },
+        {
+          "segundo": 51,
+          "rol": "agente",
+          "texto": "En el..."
+        },
+        {
+          "segundo": 51,
+          "rol": "cliente",
+          "texto": "Gloria Grande."
+        },
+        {
+          "segundo": 53,
+          "rol": "agente",
+          "texto": "Entendido. Entonces queda en Los Geranios con la Colectora, en Ate, referencia Gloria Grande, distrito Ate. ¿Es correcto?"
+        },
+        {
+          "segundo": 60,
+          "rol": "cliente",
+          "texto": "Exactamente. Sí, cariño, exactamente."
+        },
+        {
+          "segundo": 65,
+          "rol": "agente",
+          "texto": "Perfecto. Por favor, ¿me indica el número de casa, el lote o el departamento?"
+        },
+        {
+          "segundo": 71,
+          "rol": "cliente",
+          "texto": "Ya, listo, yo le agrego, eh."
+        },
+        {
+          "segundo": 74,
+          "rol": "agente",
+          "texto": "Le agradezco. Por favor, ¿me indica el número de casa, lote o departamento para completar la dirección?"
+        },
+        {
+          "segundo": 85,
+          "rol": "cliente",
+          "texto": "Manzana B, lote uno."
+        },
+        {
+          "segundo": 91,
+          "rol": "agente",
+          "texto": "Muchas gracias. Entonces queda en Los Geranios con la Colectora, manzana B, lote uno, en Ate, referencia Gloria..."
+        },
+        {
+          "segundo": 98,
+          "rol": "cliente",
+          "texto": "Sí, exacto, sí, exacto."
+        },
+        {
+          "segundo": 101,
+          "rol": "agente",
+          "texto": "Excelente. El total es de noventa y nueve soles, la entrega es el lunes veintiuno de diciembre y el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias, Elard. Que tenga un excelente día."
+        },
+        {
+          "segundo": 115,
+          "rol": "cliente",
+          "texto": "Gracias, cariño. Gracias, muy amable."
+        },
+        {
+          "segundo": 117,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 118,
+          "rol": "sistema",
+          "texto": "[end_call: La llamada ha finalizado tras la despedida y el tiempo de espera reglamentario.]"
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 3,
-      "courier": "",
-      "categoria": "SIN RESPUESTA"
+      "courier": "Contraentrega",
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_6201ma8nx7z0fapbz1zsb2ewv54v",
@@ -41631,23 +43477,23 @@
       "fecha_hora_lima": "19/12/2026 8:45:55 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Julia",
       "celular": "+51968700792",
       "celular_digits": "51968700792",
       "celular_mask": "+51 968 *** 792",
       "celular_ult4": "0792",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
+      "pedido_id": "46048",
+      "producto": "dos brazaletes A mi hijo, con grabado en un brazalete",
+      "monto_num": 168.0,
+      "monto_texto": "S/168",
       "direccion": "—",
       "fecha_entrega": "—",
-      "ciudad": "",
-      "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "ciudad": "Piura",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Piura",
       "acepta_adelanto": null,
-      "resultado": "NO CONTESTA",
+      "resultado": "CONSULTA PENDIENTE",
       "es_prueba": false,
       "duracion_secs": 232,
       "duracion_texto": "3 min 52 s",
@@ -41663,12 +43509,218 @@
       "motivo_cancelacion": null,
       "terminacion": "Call ended by remote party",
       "costo_usd": 0.4339,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_7401ma8j0fmce9vvdmeecpg01pnp.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 0,
+          "rol": "cliente",
+          "texto": "Aló, aló, aló."
+        },
+        {
+          "segundo": 3,
+          "rol": "agente",
+          "texto": "¿Qué tal? Le..."
+        },
+        {
+          "segundo": 4,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 5,
+          "rol": "agente",
+          "texto": "¿Qué tal? Le saluda Sofía, le llamo para confirmar su pedido de los dos brazaletes A mi hijo para Piura, ¿correcto?"
+        },
+        {
+          "segundo": 15,
+          "rol": "cliente",
+          "texto": "Sí, pero con nombre."
+        },
+        {
+          "segundo": 17,
+          "rol": "agente",
+          "texto": "Entiendo, con gusto le ayudamos con eso. Para confirmar, ¿qué nombre desea grabar en el brazalete?"
+        },
+        {
+          "segundo": 26,
+          "rol": "cliente",
+          "texto": "Ignacio en uno, Emiliano en el otro."
+        },
+        {
+          "segundo": 30,
+          "rol": "agente",
+          "texto": "Perfecto, permítame confirmar los nombres para el grabado. El primero es I-G-N-A-C-I-O y..."
+        },
+        {
+          "segundo": 38,
+          "rol": "cliente",
+          "texto": "No."
+        },
+        {
+          "segundo": 39,
+          "rol": "agente",
+          "texto": "Disculpe, ¿me p..."
+        },
+        {
+          "segundo": 40,
+          "rol": "cliente",
+          "texto": "No."
+        },
+        {
+          "segundo": 41,
+          "rol": "agente",
+          "texto": "Entiendo. ¿Me..."
+        },
+        {
+          "segundo": 42,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 43,
+          "rol": "agente",
+          "texto": "Entendido, entonces el primer nombre es I-G-N-A-C-I-O. ¿Me podría..."
+        },
+        {
+          "segundo": 52,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 53,
+          "rol": "agente",
+          "texto": "Excelente. Ahora, por favor, ¿me dicta el segundo..."
+        },
+        {
+          "segundo": 55,
+          "rol": "cliente",
+          "texto": "I-I-I-- escúchame, escúchame. I-G-N-A-C-I-O."
+        },
+        {
+          "segundo": 62,
+          "rol": "agente",
+          "texto": "Entendido, le pido disculpas por la confusión. Entonces, el primer nombre es I-G-N-A-C-I-O..."
+        },
+        {
+          "segundo": 70,
+          "rol": "cliente",
+          "texto": "N. No. I-G-N-N-A-C-I-O."
+        },
+        {
+          "segundo": 78,
+          "rol": "agente",
+          "texto": "Entendido, entonces el primer nombre es I-G-N-N-A-C-I-O. ¿Me podría..."
+        },
+        {
+          "segundo": 85,
+          "rol": "cliente",
+          "texto": "No, no, no, no, no. Ya te deletreo. I-G-N-A-C-I-O."
+        },
+        {
+          "segundo": 99,
+          "rol": "agente",
+          "texto": "Entendido, le agradezco la paciencia. Entonces el primer nombre es I-G-N-A-C-I-O. Ahora, por favor, ¿me dicta el segundo nombre para el otro brazalete?"
+        },
+        {
+          "segundo": 115,
+          "rol": "cliente",
+          "texto": "E-M-I-L-I-A-M-O."
+        },
+        {
+          "segundo": 125,
+          "rol": "agente",
+          "texto": "Entendido, entonces el segundo nombre es E-M-I-L-I-A-M-O. ¿Es correcto?"
+        },
+        {
+          "segundo": 134,
+          "rol": "cliente",
+          "texto": "Ene-- no, no, no, no, no, no, no."
+        },
+        {
+          "segundo": 138,
+          "rol": "agente",
+          "texto": "Disculpe, le pido mil..."
+        },
+        {
+          "segundo": 139,
+          "rol": "cliente",
+          "texto": "Es"
+        },
+        {
+          "segundo": 141,
+          "rol": "agente",
+          "texto": "Entiendo, por favor, ¿me..."
+        },
+        {
+          "segundo": 143,
+          "rol": "cliente",
+          "texto": "Emiliano, Emiliano."
+        },
+        {
+          "segundo": 146,
+          "rol": "agente",
+          "texto": "..."
+        },
+        {
+          "segundo": 146,
+          "rol": "cliente",
+          "texto": "Emiliano."
+        },
+        {
+          "segundo": 148,
+          "rol": "agente",
+          "texto": "Entendido, entonces el segundo nombre es E-M-I-L-I-A-N-O. ¿Es correcto?"
+        },
+        {
+          "segundo": 157,
+          "rol": "cliente",
+          "texto": "No, si un-- no. E-M-I-L-I-A-N-O."
+        },
+        {
+          "segundo": 165,
+          "rol": "agente",
+          "texto": "Entendido, le agradezco mucho la aclaración. Entonces, el segundo nombre es E-M-I-L-I-A-N-O..."
+        },
+        {
+          "segundo": 173,
+          "rol": "cliente",
+          "texto": "No, no, no, no, no. Estás mal, está mal."
+        },
+        {
+          "segundo": 177,
+          "rol": "agente",
+          "texto": "Le pido disculpas nuevamente por la confusión. Por favor, ¿podría deletrearme el segundo nombre letra por letra para anotarlo correctamente?"
+        },
+        {
+          "segundo": 187,
+          "rol": "cliente",
+          "texto": "E, M, I, L, A."
+        },
+        {
+          "segundo": 195,
+          "rol": "agente",
+          "texto": "Entendido, entonces el segundo nombre es E-M-I-L-A. ¿Es correcto?"
+        },
+        {
+          "segundo": 211,
+          "rol": "cliente",
+          "texto": "No, no, no me estás entendiendo. Quiero hablar con una, con un, este, con un, con un operador, con una persona, no con una, este, grabación."
+        },
+        {
+          "segundo": 224,
+          "rol": "agente",
+          "texto": "Le escribiré por WhatsApp para coordinar los detalles. Que tenga un excelente día."
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 3,
-      "courier": "",
-      "categoria": "SIN RESPUESTA"
+      "courier": "Shalom",
+      "categoria": "CONSULTA PENDIENTE"
     },
     {
       "id": "conv_8201ma8j0vtsfxcr5rpzcbmnmsew",
@@ -50978,22 +53030,22 @@
       "fecha_hora_lima": "18/12/2026 8:08:52 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Herbert",
       "celular": "+51953631553",
       "celular_digits": "51953631553",
       "celular_mask": "+51 953 *** 553",
       "celular_ult4": "1553",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
+      "pedido_id": "39654",
+      "producto": "Cortina LED Inteligente NovaLux de 3 por 3 metros",
+      "monto_num": 249.0,
+      "monto_texto": "S/249",
       "direccion": "—",
       "fecha_entrega": "—",
-      "ciudad": "",
-      "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
-      "acepta_adelanto": null,
+      "ciudad": "Ilo",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Ilo",
+      "acepta_adelanto": true,
       "resultado": "CONFIRMADO",
       "es_prueba": false,
       "duracion_secs": 145,
@@ -51010,11 +53062,167 @@
       "motivo_cancelacion": null,
       "terminacion": "Call ended by remote party",
       "costo_usd": 0.3338,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_1801ma5xg1c9f31s2wv77fbvhscz.mp3",
+      "transcripcion": [
+        {
+          "segundo": 1,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 6,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 7,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 9,
+          "rol": "cliente",
+          "texto": "Sí, aló."
+        },
+        {
+          "segundo": 11,
+          "rol": "agente",
+          "texto": "Buenas tardes, le llamo para confirmar su pedido de la Cortina LED Inteligente NovaLux de 3 por 3 metros para..."
+        },
+        {
+          "segundo": 18,
+          "rol": "cliente",
+          "texto": "Ah, ya, ya . ¿Aló?"
+        },
+        {
+          "segundo": 25,
+          "rol": "agente",
+          "texto": "Sí, le escucho. Le llamo para confirmar su pedido de la Cortina LED Inteligente NovaLux de 3 por 3 metros para Ilo, ¿correcto?"
+        },
+        {
+          "segundo": 34,
+          "rol": "cliente",
+          "texto": "Inteligente, sí, la, la, la inteligente fue."
+        },
+        {
+          "segundo": 38,
+          "rol": "agente",
+          "texto": "Excelente..."
+        },
+        {
+          "segundo": 39,
+          "rol": "cliente",
+          "texto": "Sí, para Ilo."
+        },
+        {
+          "segundo": 41,
+          "rol": "agente",
+          "texto": "Perfecto. ¿En qué distrito de Ilo se encuentra?"
+        },
+        {
+          "segundo": 47,
+          "rol": "cliente",
+          "texto": "El distrito de Ilo. Eh, eh, de provincia de Ilo, distrito de Pacocha."
+        },
+        {
+          "segundo": 55,
+          "rol": "agente",
+          "texto": "Entendido..."
+        },
+        {
+          "segundo": 55,
+          "rol": "cliente",
+          "texto": "Departamento de Mochima."
+        },
+        {
+          "segundo": 58,
+          "rol": "agente",
+          "texto": "Perfecto, Herbert. Le..."
+        },
+        {
+          "segundo": 58,
+          "rol": "cliente",
+          "texto": "Ya, pues. Le dije que lo dejaran en la oficina de Shalom en-- en el distrito de Pococha."
+        },
+        {
+          "segundo": 66,
+          "rol": "agente",
+          "texto": "Entendido. Le comento que tenemos la sede de Shalom en la Agrupación de Familias Pueblo Nuevo, manzana E dos, lote COM dos A, sector dos, en Pacocha, al costado del banco BCP. El total por la cortina es de doscientos cuarenta y nueve soles. Se lo enviamos con un adelanto de veinte soles y al recoger en la agencia cancela el restante. El pedido llega aproximadamente en veinticuatro a cuarenta y ocho horas después del envío. ¿Estaría bien?"
+        },
+        {
+          "segundo": 97,
+          "rol": "cliente",
+          "texto": "Ya, ya está bien, ya está bien."
+        },
+        {
+          "segundo": 101,
+          "rol": "agente",
+          "texto": "Excelente. Por favor, ¿me indica su nombre y su..."
+        },
+        {
+          "segundo": 104,
+          "rol": "cliente",
+          "texto": "Dale. Dale."
+        },
+        {
+          "segundo": 107,
+          "rol": "agente",
+          "texto": "Por favor, ¿me..."
+        },
+        {
+          "segundo": 108,
+          "rol": "cliente",
+          "texto": "Yo soy el ."
+        },
+        {
+          "segundo": 110,
+          "rol": "agente",
+          "texto": "¿Me indica su nombre y su número de DNI para el envío, por favor?"
+        },
+        {
+          "segundo": 116,
+          "rol": "cliente",
+          "texto": "Ya. Gerber Valdez Valdivia."
+        },
+        {
+          "segundo": 120,
+          "rol": "agente",
+          "texto": "Entendido, ¿me podría dictar su número de DNI, por favor?"
+        },
+        {
+          "segundo": 120,
+          "rol": "cliente",
+          "texto": "Okey."
+        },
+        {
+          "segundo": 120,
+          "rol": "cliente",
+          "texto": "Es 34641302."
+        },
+        {
+          "segundo": 130,
+          "rol": "agente",
+          "texto": "Muchas gracias. Le escribiré a su WhatsApp para enviarle los números de cuenta, para que pueda realizar su adelanto. Que tenga un..."
+        },
+        {
+          "segundo": 138,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 140,
+          "rol": "agente",
+          "texto": "Que tenga un excelente día."
+        },
+        {
+          "segundo": 142,
+          "rol": "cliente",
+          "texto": "Diez levas, gracias."
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 2,
-      "courier": "",
+      "courier": "Shalom",
       "categoria": "CONFIRMADO"
     },
     {
@@ -52287,23 +54495,23 @@
       "fecha_hora_lima": "18/12/2026 7:57:24 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Ana",
       "celular": "+51998098766",
       "celular_digits": "51998098766",
       "celular_mask": "+51 998 *** 766",
       "celular_ult4": "8766",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
-      "direccion": "—",
-      "fecha_entrega": "—",
-      "ciudad": "",
+      "pedido_id": "45934",
+      "producto": "un brazalete A mi hijo con grabado personalizado",
+      "monto_num": 109.0,
+      "monto_texto": "S/109",
+      "direccion": "Calle Río Elba 190, departamento 16, Las Praderas de La Molina",
+      "fecha_entrega": "mañana sábado 19 de diciembre",
+      "ciudad": "Lima",
       "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
       "acepta_adelanto": null,
-      "resultado": "NO CONTESTA",
+      "resultado": "CONFIRMADO",
       "es_prueba": false,
       "duracion_secs": 132,
       "duracion_texto": "2 min 12 s",
@@ -52319,12 +54527,193 @@
       "motivo_cancelacion": null,
       "terminacion": "end_call tool was called.",
       "costo_usd": 0.275,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_5401ma5wv537frd84x5xh25g2tv0.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Aló. Sí, dígame."
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "Hola, le llamo..."
+        },
+        {
+          "segundo": 5,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 6,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 8,
+          "rol": "cliente",
+          "texto": "Aló, sí, le escucho."
+        },
+        {
+          "segundo": 11,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su..."
+        },
+        {
+          "segundo": 12,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 13,
+          "rol": "agente",
+          "texto": "..."
+        },
+        {
+          "segundo": 13,
+          "rol": "cliente",
+          "texto": "Vaya. Sí, sí, le escucho."
+        },
+        {
+          "segundo": 17,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su..."
+        },
+        {
+          "segundo": 18,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 19,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 22,
+          "rol": "cliente",
+          "texto": "Ah, sí, el pedido que había hecho de la pulsera."
+        },
+        {
+          "segundo": 25,
+          "rol": "agente",
+          "texto": "Así es, le llamo para confirmar su pedido del brazalete A mi hijo para Lima, ¿correcto?"
+        },
+        {
+          "segundo": 36,
+          "rol": "cliente",
+          "texto": "Sí, aló. Sí, señorita, este, quisiera con la grabación el nombre de mi hijo."
+        },
+        {
+          "segundo": 43,
+          "rol": "agente",
+          "texto": "Entendido, con gusto le ayudamos con el grabado. ¿Me indica el nombre de su hijo para proceder a anotarlo?"
+        },
+        {
+          "segundo": 51,
+          "rol": "cliente",
+          "texto": "Gustavo."
+        },
+        {
+          "segundo": 53,
+          "rol": "agente",
+          "texto": "Perfecto, el nombre es Gustavo. ¿Me confirma si es..."
+        },
+        {
+          "segundo": 56,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 58,
+          "rol": "agente",
+          "texto": "G-U-S-T-A-V-O, ¿correcto?"
+        },
+        {
+          "segundo": 64,
+          "rol": "cliente",
+          "texto": "Sí, Gustavo. Sí, Gustavo, como suena. Mhm."
+        },
+        {
+          "segundo": 68,
+          "rol": "agente",
+          "texto": "Excelente..."
+        },
+        {
+          "segundo": 70,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 71,
+          "rol": "agente",
+          "texto": "¿Me confirma si los datos de entrega son correctos? La dirección es Calle Río Elba ciento noventa, departamento dieciséis, Las Praderas de La Molina, la referencia es Al costado del colegio Héroes y el distrito es La Molina. ¿Es correcto?"
+        },
+        {
+          "segundo": 89,
+          "rol": "cliente",
+          "texto": "Sí, perfecto."
+        },
+        {
+          "segundo": 91,
+          "rol": "agente",
+          "texto": "Entonces queda en..."
+        },
+        {
+          "segundo": 91,
+          "rol": "cliente",
+          "texto": "Está a la altura de la 32 del Corregidor, por si acaso."
+        },
+        {
+          "segundo": 95,
+          "rol": "agente",
+          "texto": "Entendido, lo tendré en cuenta. Entonces queda en Calle Río Elba ciento noventa, departamento dieciséis, Las Praderas de La Molina, referencia Al costado del colegio Héroes, a la altura de la cuadra treinta y dos del Corregidor, en el distrito de La..."
+        },
+        {
+          "segundo": 111,
+          "rol": "cliente",
+          "texto": "Exactamente."
+        },
+        {
+          "segundo": 113,
+          "rol": "agente",
+          "texto": "Perfecto, entonces..."
+        },
+        {
+          "segundo": 113,
+          "rol": "cliente",
+          "texto": "Mhm. Sí."
+        },
+        {
+          "segundo": 115,
+          "rol": "agente",
+          "texto": "El total es de ciento nueve soles, la entrega es mañana sábado diecinueve de diciembre y el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias, Ana. Que tenga un excelente día."
+        },
+        {
+          "segundo": 130,
+          "rol": "cliente",
+          "texto": "Gracias."
+        },
+        {
+          "segundo": 131,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 131,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió y esperé más de cinco segundos.]"
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 5,
-      "courier": "",
-      "categoria": "SIN RESPUESTA"
+      "courier": "Contraentrega",
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_8301ma5wv23hfpqajg6zw3v1pkzw",
@@ -52852,22 +55241,22 @@
       "fecha_hora_lima": "18/12/2026 7:23:24 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Juan Manuel",
       "celular": "+51951444610",
       "celular_digits": "51951444610",
       "celular_mask": "+51 951 *** 610",
       "celular_ult4": "4610",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
+      "pedido_id": "39662",
+      "producto": "Cortina LED Inteligente NovaLux de 3 por 3 metros",
+      "monto_num": 249.0,
+      "monto_texto": "S/249",
       "direccion": "—",
       "fecha_entrega": "—",
-      "ciudad": "",
-      "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
-      "acepta_adelanto": null,
+      "ciudad": "Puno",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Puno",
+      "acepta_adelanto": true,
       "resultado": "CONFIRMADO",
       "es_prueba": false,
       "duracion_secs": 95,
@@ -52884,11 +55273,132 @@
       "motivo_cancelacion": null,
       "terminacion": "end_call tool was called.",
       "costo_usd": 0.1937,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_6501ma5tww5pesqrx4nm1s1zsa1c.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Aló. Aló."
+        },
+        {
+          "segundo": 5,
+          "rol": "agente",
+          "texto": "¿Qué tal?..."
+        },
+        {
+          "segundo": 5,
+          "rol": "cliente",
+          "texto": "Sí. ¿Y me lo traéis hasta dos familias de-- hasta aquí?"
+        },
+        {
+          "segundo": 13,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido..."
+        },
+        {
+          "segundo": 14,
+          "rol": "cliente",
+          "texto": "Correcto."
+        },
+        {
+          "segundo": 17,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido de la Cortina LED..."
+        },
+        {
+          "segundo": 20,
+          "rol": "cliente",
+          "texto": "Correcto."
+        },
+        {
+          "segundo": 21,
+          "rol": "agente",
+          "texto": "¿En qué ciudad y distrito se encuentra?"
+        },
+        {
+          "segundo": 25,
+          "rol": "cliente",
+          "texto": "Al WhatsApp lo he enviado."
+        },
+        {
+          "segundo": 27,
+          "rol": "agente",
+          "texto": "Entiendo, pero para poder gestionar su envío, ¿me podría confirmar en qué ciudad y distrito se encuentra?"
+        },
+        {
+          "segundo": 35,
+          "rol": "cliente",
+          "texto": "Puno, Puno."
+        },
+        {
+          "segundo": 37,
+          "rol": "agente",
+          "texto": "Perfecto, queda en Puno, Puno. El total por la cortina es de doscientos cuarenta y nueve soles. Se lo podemos enviar por Shalom, a la sede de la avenida Cuatro de Noviembre número cuatrocientos setenta y cuatro B y cuatrocientos ochenta y seis B, en el barrio Santa Rosa,..."
+        },
+        {
+          "segundo": 54,
+          "rol": "cliente",
+          "texto": "Sí, está bien."
+        },
+        {
+          "segundo": 58,
+          "rol": "agente",
+          "texto": "Excelente. Se lo enviamos con un adelanto de veinte soles; al recoger en la agencia cancela el restante descontando el..."
+        },
+        {
+          "segundo": 64,
+          "rol": "cliente",
+          "texto": "De hecho, le adelanto ya."
+        },
+        {
+          "segundo": 71,
+          "rol": "agente",
+          "texto": "Está bien, lo reviso. Por favor, compártame por WhatsApp la captura de su comprobante de adelanto para validarlo y poder coordinar su envío. Enseguida le escribo por..."
+        },
+        {
+          "segundo": 81,
+          "rol": "cliente",
+          "texto": "¿A qué número?"
+        },
+        {
+          "segundo": 83,
+          "rol": "agente",
+          "texto": "Le voy a escribir desde un número de la tienda para enviarle los..."
+        },
+        {
+          "segundo": 86,
+          "rol": "cliente",
+          "texto": "No, para ti. Ya."
+        },
+        {
+          "segundo": 90,
+          "rol": "agente",
+          "texto": "Está bien, Juan Manuel. Muchas gracias. Que tenga un excelente día."
+        },
+        {
+          "segundo": 93,
+          "rol": "cliente",
+          "texto": "Ya está."
+        },
+        {
+          "segundo": 95,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 95,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió y esperé más de cinco segundos.]"
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 1,
-      "courier": "",
+      "courier": "Shalom",
       "categoria": "CONFIRMADO"
     },
     {
@@ -52900,21 +55410,21 @@
       "fecha_hora_lima": "18/12/2026 7:23:22 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Eduardo",
       "celular": "+51984040295",
       "celular_digits": "51984040295",
       "celular_mask": "+51 984 *** 295",
       "celular_ult4": "0295",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
+      "pedido_id": "39661",
+      "producto": "dos Regalos Inolvidables, rosa eterna y collar «A mi hija»",
+      "monto_num": 199.0,
+      "monto_texto": "S/199",
       "direccion": "—",
       "fecha_entrega": "—",
-      "ciudad": "",
-      "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "ciudad": "Cusco",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Cusco",
       "acepta_adelanto": null,
       "resultado": "NO CONTESTA",
       "es_prueba": false,
@@ -52936,7 +55446,7 @@
       "transcripcion": [],
       "ciclo_dia": 1,
       "ciclo_x": 1,
-      "courier": "",
+      "courier": "Shalom",
       "categoria": "SIN RESPUESTA"
     },
     {
@@ -52996,22 +55506,22 @@
       "fecha_hora_lima": "18/12/2026 7:23:05 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Antonio",
       "celular": "+51975428244",
       "celular_digits": "51975428244",
       "celular_mask": "+51 975 *** 244",
       "celular_ult4": "8244",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
+      "pedido_id": "39659",
+      "producto": "dos Regalos Inolvidables, rosa eterna y collar «A mi hija»",
+      "monto_num": 199.0,
+      "monto_texto": "S/199",
       "direccion": "—",
       "fecha_entrega": "—",
-      "ciudad": "",
-      "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
-      "acepta_adelanto": null,
+      "ciudad": "Cusco",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Cusco",
+      "acepta_adelanto": true,
       "resultado": "CONFIRMADO",
       "es_prueba": false,
       "duracion_secs": 96,
@@ -53028,11 +55538,117 @@
       "motivo_cancelacion": null,
       "terminacion": "Call ended by remote party",
       "costo_usd": 0.1723,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_4601ma5twa2cf5tvgn0rdgcsrs60.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 0,
+          "rol": "cliente",
+          "texto": "Aló. Sí."
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "Hola, le..."
+        },
+        {
+          "segundo": 4,
+          "rol": "cliente",
+          "texto": "Hola."
+        },
+        {
+          "segundo": 5,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido de los dos Regalos Inolvidables de la rosa eterna y el collar para Cusco, ¿correcto?"
+        },
+        {
+          "segundo": 13,
+          "rol": "cliente",
+          "texto": "Sí, señorita, dígame."
+        },
+        {
+          "segundo": 15,
+          "rol": "agente",
+          "texto": "Perfecto, Antonio. ¿En qué ciudad y distrito se encuentra?"
+        },
+        {
+          "segundo": 20,
+          "rol": "cliente",
+          "texto": "Cusco, San Sebastián."
+        },
+        {
+          "segundo": 22,
+          "rol": "agente",
+          "texto": "Entendido. Como se encuentra en Cusco, el envío se realiza por agencia. Tenemos una sede de Shalom en el distrito de San Sebastián, en la urbanización Cachimayo, avenida La Cultura, al costado del parque..."
+        },
+        {
+          "segundo": 35,
+          "rol": "cliente",
+          "texto": "Está bien, está bien. Ahí mami, está bien esa dirección."
+        },
+        {
+          "segundo": 39,
+          "rol": "agente",
+          "texto": "Excelente. El total por los dos Regalos Inolvidables es de ciento noventa y nueve soles. Se lo enviamos con un..."
+        },
+        {
+          "segundo": 45,
+          "rol": "cliente",
+          "texto": "Está bien."
+        },
+        {
+          "segundo": 46,
+          "rol": "agente",
+          "texto": "Se lo enviamos con un adelanto de veinte soles; al recoger en la agencia cancela el restante descontando el adelanto. El pedido llega aproximadamente en veinticuatro a cuarenta y ocho horas después del envío. ¿Estaría bien?"
+        },
+        {
+          "segundo": 61,
+          "rol": "cliente",
+          "texto": "Sí, está bien, está bien."
+        },
+        {
+          "segundo": 63,
+          "rol": "agente",
+          "texto": "Perfecto. Por favor, confírmeme su nombre y su número de DNI para gestionar el envío."
+        },
+        {
+          "segundo": 70,
+          "rol": "cliente",
+          "texto": "Antonio Navarrete Alegre, 42100548."
+        },
+        {
+          "segundo": 74,
+          "rol": "agente",
+          "texto": "Gracias, Antonio. Queda a nombre de Antonio Navarrete Alegre, con DNI..."
+        },
+        {
+          "segundo": 79,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 80,
+          "rol": "agente",
+          "texto": "Cuatro dos uno cero cero cinco cuatro ocho. ¿Es correcto?"
+        },
+        {
+          "segundo": 85,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 86,
+          "rol": "agente",
+          "texto": "Le escribiré a su WhatsApp para enviarle los números de cuenta, para que pueda realizar su adelanto. Que tenga un excelente día."
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 1,
-      "courier": "",
+      "courier": "Shalom",
       "categoria": "PENDIENTE ADELANTO"
     },
     {
@@ -53044,21 +55660,21 @@
       "fecha_hora_lima": "18/12/2026 7:23:05 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Grigor",
       "celular": "+51928730302",
       "celular_digits": "51928730302",
       "celular_mask": "+51 928 *** 302",
       "celular_ult4": "0302",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
+      "pedido_id": "39657",
+      "producto": "dos Cortinas LED Inteligentes NovaLux de 3 por 3 metros",
+      "monto_num": 469.0,
+      "monto_texto": "S/469",
       "direccion": "—",
       "fecha_entrega": "—",
-      "ciudad": "",
-      "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "ciudad": "Huánuco",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Huánuco",
       "acepta_adelanto": null,
       "resultado": "NO CONTESTA",
       "es_prueba": false,
@@ -53076,11 +55692,92 @@
       "motivo_cancelacion": null,
       "terminacion": "end_call tool was called.",
       "costo_usd": 0.1723,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_8101ma5tvy47fkj88g198mrfzh9e.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 0,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 1,
+          "rol": "agente",
+          "texto": "¿Hola? Le llamo para confirmar su pedido de las dos Cortinas LED Inteligentes NovaLux de 3 por 3 metros para Huánuco, ¿correcto?"
+        },
+        {
+          "segundo": 15,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 16,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 24,
+          "rol": "cliente",
+          "texto": "Cruz del Sur."
+        },
+        {
+          "segundo": 45,
+          "rol": "agente",
+          "texto": "Entiendo. En..."
+        },
+        {
+          "segundo": 45,
+          "rol": "cliente",
+          "texto": "Hola."
+        },
+        {
+          "segundo": 47,
+          "rol": "agente",
+          "texto": "Hola. Le llamo para confirmar su pedido de las dos Cortinas LED Inteligentes NovaLux de 3 por 3 metros para Huánuco, ¿correcto?"
+        },
+        {
+          "segundo": 66,
+          "rol": "cliente",
+          "texto": "Hermanito, papi, ah."
+        },
+        {
+          "segundo": 71,
+          "rol": "agente",
+          "texto": "Entiendo. Le llamo para confirmar su pedido de las dos Cortinas LED Inteligentes NovaLux de 3 por 3 metros para Huánuco, ¿es correcto?"
+        },
+        {
+          "segundo": 95,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 95,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 101,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 101,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 102,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente no responde tras dos intentos de saludo y varios silencios.]"
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 1,
-      "courier": "",
+      "courier": "Shalom",
       "categoria": "SIN RESPUESTA"
     },
     {
@@ -54578,8 +57275,124 @@
       "motivo_cancelacion": null,
       "terminacion": "end_call tool was called.",
       "costo_usd": 0.1934,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_6201ma5kvh7rf3p98j9kg2qk9q3v.mp3",
+      "transcripcion": [
+        {
+          "segundo": 1,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "¿Hola? Le llamo para confirmar su..."
+        },
+        {
+          "segundo": 5,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 7,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido de la rosa eterna y el collar A mi hija para Lima, ¿correcto?"
+        },
+        {
+          "segundo": 14,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 15,
+          "rol": "agente",
+          "texto": "Excelente. Es una rosa eterna natural, tratada para que no se seque, que viene en una caja de acrílico dentro de un estuche rojo. Trae el collar Trébol de la Suerte bañado en oro de dieciocho quilates y una tarjeta con un mensaje dedicado a su hija. ¿Me confirma si los datos de entrega son correctos? La dirección es Jirón Los Conquistadores ciento cuarenta y cinco, urbanización Valdiviezo, San Martín de Porres, la referencia es Colegio de Alegría número cero uno, puente Chile, por la cabecita, La Cuna y el distrito es San Martín de Porres."
+        },
+        {
+          "segundo": 53,
+          "rol": "cliente",
+          "texto": "Claro. Oye."
+        },
+        {
+          "segundo": 56,
+          "rol": "agente",
+          "texto": "¿Dígame, Fernando? ¿Tiene alguna duda con los datos de..."
+        },
+        {
+          "segundo": 60,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 61,
+          "rol": "agente",
+          "texto": "Dígame,..."
+        },
+        {
+          "segundo": 62,
+          "rol": "cliente",
+          "texto": "No, no, no, no. Confirmado, confirmado. Está bien, está bien."
+        },
+        {
+          "segundo": 65,
+          "rol": "agente",
+          "texto": "Perfecto..."
+        },
+        {
+          "segundo": 66,
+          "rol": "cliente",
+          "texto": "Está bien."
+        },
+        {
+          "segundo": 67,
+          "rol": "agente",
+          "texto": "Entonces queda en Jirón Los Conquistadores..."
+        },
+        {
+          "segundo": 67,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 67,
+          "rol": "cliente",
+          "texto": "Para cuando será."
+        },
+        {
+          "segundo": 72,
+          "rol": "agente",
+          "texto": "Su pedido está..."
+        },
+        {
+          "segundo": 73,
+          "rol": "cliente",
+          "texto": "¿Cuándo es? ¿Pa cuándo será?"
+        },
+        {
+          "segundo": 78,
+          "rol": "agente",
+          "texto": "Su pedido está siendo alistado hoy para entregarse mañana sábado diecinueve de diciembre. El total es de ciento cuarenta y nueve soles y el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias, Fernando. Que tenga un excelente día."
+        },
+        {
+          "segundo": 93,
+          "rol": "cliente",
+          "texto": "Gracias. Igualmente, sí, gracias."
+        },
+        {
+          "segundo": 97,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 97,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió de forma clara y esperé más de cinco segundos en silencio.]"
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 4,
       "courier": "Contraentrega",
@@ -55799,21 +58612,21 @@
       "fecha_hora_lima": "18/12/2026 11:27:27 am",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Alberto",
       "celular": "+51999457139",
       "celular_digits": "51999457139",
       "celular_mask": "+51 999 *** 139",
       "celular_ult4": "7139",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
-      "direccion": "—",
-      "fecha_entrega": "—",
-      "ciudad": "",
+      "pedido_id": "45913",
+      "producto": "un collar A mi esposa",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "Avenida Juan Pablo II 173, Monterrico, Surco",
+      "fecha_entrega": "mañana sábado 19 de diciembre",
+      "ciudad": "Lima",
       "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
       "acepta_adelanto": null,
       "resultado": "CONFIRMADO",
       "es_prueba": false,
@@ -55831,11 +58644,167 @@
       "motivo_cancelacion": null,
       "terminacion": "end_call tool was called.",
       "costo_usd": 0.338,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_5001ma4zn1kbe99axqw0qx55eqdt.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Le escucho."
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "Hola, le llamo para confirmar su pedido de un collar A mi esposa, ¿correcto?"
+        },
+        {
+          "segundo": 11,
+          "rol": "cliente",
+          "texto": "Sí, el-- al-- en la mañana llamé."
+        },
+        {
+          "segundo": 17,
+          "rol": "agente",
+          "texto": "Entiendo,..."
+        },
+        {
+          "segundo": 17,
+          "rol": "cliente",
+          "texto": "Pero no me contestaba nadie, entonces. ¿A qué hora lo pueden traer?"
+        },
+        {
+          "segundo": 23,
+          "rol": "agente",
+          "texto": "Su pedido está siendo alistado hoy para entregarse mañana sábado diecinueve de diciembre. ¿En qué ciudad y distrito se encuentra para confirmar la entrega?"
+        },
+        {
+          "segundo": 34,
+          "rol": "cliente",
+          "texto": "Mañana puede ser, ¿a qué hora? ¿En la tarde?"
+        },
+        {
+          "segundo": 38,
+          "rol": "agente",
+          "texto": "El..."
+        },
+        {
+          "segundo": 38,
+          "rol": "cliente",
+          "texto": "En la mañana yo salgo."
+        },
+        {
+          "segundo": 40,
+          "rol": "agente",
+          "texto": "Entiendo, el motorizado le escribirá por WhatsApp para coordinar la hora exacta de entrega. ¿Me indica en qué ciudad y distrito se encuentra para confirmar los datos?"
+        },
+        {
+          "segundo": 52,
+          "rol": "cliente",
+          "texto": "Eh, yo le pido un favor, señorita, que llame el motorizado y, y que diga, pues, este, soy de-- llevando-- que estoy llevando tal cosa, porque llaman mucha gente que uno no conoce y hay llamadas, pues, que usted sabe, por seguridad no se contesta porque llama un número y yo no, yo no sé quién es, entonces no contesto."
+        },
+        {
+          "segundo": 70,
+          "rol": "agente",
+          "texto": "Comprendo perfecta..."
+        },
+        {
+          "segundo": 70,
+          "rol": "cliente",
+          "texto": "¿Cómo podemos hacer?"
+        },
+        {
+          "segundo": 72,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente..."
+        },
+        {
+          "segundo": 73,
+          "rol": "cliente",
+          "texto": "O, o usted, o usted, o s-- o usted me llama, por ejemplo, y con tal-- este número y me dice: \"El motorizado está a 10 minutos, 20 minutos, media hora de su casa\". Entonces, ya estoy acá presente y yo sé que va a venir él, ¿no? Pero me llaman muchas, muchas llamadas que, que uno no sabe quién es, entonces por seguridad uno no contesta. Por ejemplo, ahorita creo que le estoy contestando a la tercera vez, porque ha marcado anteriormente dos veces."
+        },
+        {
+          "segundo": 101,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente su preocupación por la seguridad, Alberto. Le comento que el motorizado le escribirá por WhatsApp para coordinar la hora y, si usted lo prefiere, podemos solicitarle que le avise con anticipación cuando esté cerca de su domicilio. Para poder gestionar su entrega, ¿me indica en qué ciudad y distrito se encuentra?"
+        },
+        {
+          "segundo": 119,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 119,
+          "rol": "cliente",
+          "texto": "Estoy en la ciudad de, de Lima, distrito de Santiago de Surco."
+        },
+        {
+          "segundo": 128,
+          "rol": "agente",
+          "texto": "Muchas gracias, Alberto. ¿Me confirma si los datos de..."
+        },
+        {
+          "segundo": 131,
+          "rol": "cliente",
+          "texto": "A tres."
+        },
+        {
+          "segundo": 132,
+          "rol": "agente",
+          "texto": "¿Me confirma si los..."
+        },
+        {
+          "segundo": 133,
+          "rol": "cliente",
+          "texto": "A tres cuadras de la embajada. A tres cuadras de la embajada de Estados Unidos, así que no se puede perder."
+        },
+        {
+          "segundo": 139,
+          "rol": "agente",
+          "texto": "Entiendo, muchas gracias por la referencia. ¿Me confirma si los datos de entrega son correctos? La dirección es Avenida Juan Pablo II ciento setenta y tres, en Monterrico, Santiago de Surco, con referencia a tres cuadras de la embajada de Estados Unidos. ¿Es correcto?"
+        },
+        {
+          "segundo": 162,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 163,
+          "rol": "agente",
+          "texto": "¿Es correcto?"
+        },
+        {
+          "segundo": 165,
+          "rol": "cliente",
+          "texto": "Correcto."
+        },
+        {
+          "segundo": 166,
+          "rol": "agente",
+          "texto": "Excelente. Como el producto incluye una presentación premium para su esposa, le comento que este collar tiene un dije que proyecta el mensaje Te amo. El total es de noventa y nueve soles, la entrega es mañana sábado diecinueve de diciembre y el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias, Alberto. Que tenga un excelente día."
+        },
+        {
+          "segundo": 188,
+          "rol": "cliente",
+          "texto": "A usted."
+        },
+        {
+          "segundo": 189,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 190,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió y agradeció. Esperé más de cinco segundos.]"
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 4,
-      "courier": "",
+      "courier": "Contraentrega",
       "categoria": "CONFIRMADO"
     },
     {
@@ -57401,21 +60370,21 @@
       "fecha_hora_lima": "17/12/2026 9:13:28 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "María",
       "celular": "+51994666834",
       "celular_digits": "51994666834",
       "celular_mask": "+51 994 *** 834",
       "celular_ult4": "6834",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
-      "direccion": "—",
-      "fecha_entrega": "—",
-      "ciudad": "",
+      "pedido_id": "45826",
+      "producto": "tres collares Libro Eterno A mi nieta",
+      "monto_num": 209.0,
+      "monto_texto": "S/209",
+      "direccion": "Los Nogales 605",
+      "fecha_entrega": "mañana viernes 18 de diciembre",
+      "ciudad": "Lima",
       "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
       "acepta_adelanto": null,
       "resultado": "NO CONTESTA",
       "es_prueba": false,
@@ -57437,7 +60406,7 @@
       "transcripcion": [],
       "ciclo_dia": 1,
       "ciclo_x": 12,
-      "courier": "",
+      "courier": "Contraentrega",
       "categoria": "SIN RESPUESTA"
     },
     {
@@ -57545,21 +60514,21 @@
       "fecha_hora_lima": "17/12/2026 9:13:15 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Carlos",
       "celular": "+51940156989",
       "celular_digits": "51940156989",
       "celular_mask": "+51 940 *** 989",
       "celular_ult4": "6989",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
-      "direccion": "—",
-      "fecha_entrega": "—",
-      "ciudad": "",
+      "pedido_id": "45806",
+      "producto": "dos Regalos especiales: rosa eterna con collar A mi hija",
+      "monto_num": 259.0,
+      "monto_texto": "S/259",
+      "direccion": "Avenida 10 de Junio 990, Condominio Los Robles, edificio N, departamento 501",
+      "fecha_entrega": "mañana viernes 18 de diciembre",
+      "ciudad": "Lima",
       "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
       "acepta_adelanto": null,
       "resultado": "NO CONTESTA",
       "es_prueba": false,
@@ -57581,7 +60550,7 @@
       "transcripcion": [],
       "ciclo_dia": 1,
       "ciclo_x": 12,
-      "courier": "",
+      "courier": "Contraentrega",
       "categoria": "SIN RESPUESTA"
     },
     {
@@ -58581,23 +61550,23 @@
       "fecha_hora_lima": "17/12/2026 4:32:22 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Helen",
       "celular": "+51936328446",
       "celular_digits": "51936328446",
       "celular_mask": "+51 936 *** 446",
       "celular_ult4": "8446",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
-      "direccion": "—",
-      "fecha_entrega": "—",
-      "ciudad": "",
+      "pedido_id": "45851",
+      "producto": "un brazalete A mi hijo y una pulsera A mi hija, con grabado en el brazalete",
+      "monto_num": 168.0,
+      "monto_texto": "S/168",
+      "direccion": "Marquez de la bula mz 01 lote 2c, Huertos de Villa",
+      "fecha_entrega": "mañana viernes 18 de diciembre",
+      "ciudad": "Lima",
       "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
       "acepta_adelanto": null,
-      "resultado": "NO CONTESTA",
+      "resultado": "REPROGRAMADO",
       "es_prueba": false,
       "duracion_secs": 240,
       "duracion_texto": "4 min",
@@ -58609,16 +61578,222 @@
       "nuevo_monto_texto": "",
       "fecha_adelanto_prometida": null,
       "nota": "",
-      "nueva_fecha": null,
+      "nueva_fecha": "sábado diecinueve de diciembre",
       "motivo_cancelacion": null,
       "terminacion": "end_call tool was called.",
       "costo_usd": 0.4384,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_5501ma2ypzjtfe68svb1tb81z87d.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 5,
+          "rol": "cliente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 7,
+          "rol": "agente",
+          "texto": "¿Hola? ¿Qué tal? Le llamo para confirmar su pedido de un brazalete A mi hijo y una pulsera A mi hija para Lima, ¿correcto?"
+        },
+        {
+          "segundo": 16,
+          "rol": "cliente",
+          "texto": "Sí, este, ¿y hasta cuándo lo pueden traer?"
+        },
+        {
+          "segundo": 21,
+          "rol": "agente",
+          "texto": "Su pedido está siendo alistado hoy para entregarse mañana viernes dieciocho de diciembre. ¿Me confirma si los datos de entrega son correctos? La dirección es Marquez de la bula mz cero uno lote dos c, en Huertos de Villa, referencia paradero chsma, distrito Chorrillos."
+        },
+        {
+          "segundo": 43,
+          "rol": "cliente",
+          "texto": "Sí, sí es. Este, eh, le-- también puse para que lo graben su nombre."
+        },
+        {
+          "segundo": 50,
+          "rol": "agente",
+          "texto": "Entendido, para el grabado en el brazalete, ¿me indica el nombre o los nombres que desea grabar? Por favor, dígame uno por uno para poder anotarlos correctamente."
+        },
+        {
+          "segundo": 60,
+          "rol": "cliente",
+          "texto": "Ya. De mi hijo es Hairo, con H, Hairo."
+        },
+        {
+          "segundo": 66,
+          "rol": "agente",
+          "texto": "Perfecto, el nombre es H-A-I-R-O. ¿Es correcto?"
+        },
+        {
+          "segundo": 70,
+          "rol": "cliente",
+          "texto": "Sí, sí. Y de la niña, este, de mi hija es Maciel, doble F."
+        },
+        {
+          "segundo": 77,
+          "rol": "agente",
+          "texto": "Entendido, el nombre para la dedicatoria de su hija es M-A-C-I-E-L. ¿Es correcto?"
+        },
+        {
+          "segundo": 84,
+          "rol": "cliente",
+          "texto": "Maciel, doble S."
+        },
+        {
+          "segundo": 87,
+          "rol": "agente",
+          "texto": "Disculpe, ¿podría deletrearme el nombre de su hija nuevamente, por favor?"
+        },
+        {
+          "segundo": 93,
+          "rol": "cliente",
+          "texto": "Ya. M-A-S-S-I-E-L."
+        },
+        {
+          "segundo": 99,
+          "rol": "agente",
+          "texto": "Perfecto, M-A-S-S-I-E-L. El total es de ciento sesenta y ocho soles, la entrega es mañana viernes dieciocho de diciembre y el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias, Helen. Que tenga un excelente día."
+        },
+        {
+          "segundo": 116,
+          "rol": "cliente",
+          "texto": "Consultar. ¿Señorita?"
+        },
+        {
+          "segundo": 120,
+          "rol": "agente",
+          "texto": "Dígame, ¿en qué..."
+        },
+        {
+          "segundo": 121,
+          "rol": "cliente",
+          "texto": "Aló. Ah, sí, quería decirle, este, ¿mañana a qué hora estarán llegando? Porque mañana voy a salir o prácticamente mejor el sábado, por más seguridad que estoy en casa. No tener problemas con los horarios, de repente no llego. Ese es el tema. ¿Podría ser?"
+        },
+        {
+          "segundo": 138,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente,..."
+        },
+        {
+          "segundo": 138,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 140,
+          "rol": "agente",
+          "texto": "Sí, le escucho. Entiendo perfectamente, no se preocupe. Podemos reprogramar..."
+        },
+        {
+          "segundo": 141,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 141,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 145,
+          "rol": "agente",
+          "texto": "Está bien,..."
+        },
+        {
+          "segundo": 146,
+          "rol": "cliente",
+          "texto": "Para el sábado. Ajá. ¿Me escucha? Aló."
+        },
+        {
+          "segundo": 151,
+          "rol": "agente",
+          "texto": "Sí, le escucho perfectamente..."
+        },
+        {
+          "segundo": 152,
+          "rol": "cliente",
+          "texto": "¿Ya me podría mandar por WhatsApp, este, la le-- el nombre del-- de Nihan? No vaya a ser que me lo haga mal. Este, es M-A-S-S-I-E-L. Sí, ¿no? Massiel."
+        },
+        {
+          "segundo": 167,
+          "rol": "agente",
+          "texto": "Entiendo, no se preocupe, anotaré el nombre M-A-S-S-I-E-L para que el grabado sea exacto. Entonces, reprogramamos..."
+        },
+        {
+          "segundo": 174,
+          "rol": "cliente",
+          "texto": "Este, este, este, este."
+        },
+        {
+          "segundo": 174,
+          "rol": "cliente",
+          "texto": "E, e, es, señorita, S, S. No es F."
+        },
+        {
+          "segundo": 185,
+          "rol": "agente",
+          "texto": "Entendido, le pido disculpas por la confusión. El nombre es M-A-S-S-I-E-L, con doble S. Queda anotado..."
+        },
+        {
+          "segundo": 195,
+          "rol": "cliente",
+          "texto": "Doble S. Ya, señorita, para no tener problemas."
+        },
+        {
+          "segundo": 200,
+          "rol": "agente",
+          "texto": "Entendido, queda..."
+        },
+        {
+          "segundo": 201,
+          "rol": "cliente",
+          "texto": "Mmm, ya, ya, entonces te-- ya. Ah, perdón. Entonces, ya, señorita, este, por ese número estamos en comunicación para poder, este, coordinar para el sábado, por favor. Le digo, po, como voy a estar voy a trabajar y yo ahorita también estoy afuera, ya. No hay quien reciba en mi casa, ¿no? Para poder recibirlo yo."
+        },
+        {
+          "segundo": 219,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente, Helen. Reprogramamos la entrega para el sábado diecinueve de diciembre. El motorizado le..."
+        },
+        {
+          "segundo": 226,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 227,
+          "rol": "agente",
+          "texto": "...le escribirá por WhatsApp para coordinar la hora de entrega. Muchas gracias, Helen. Que tenga un..."
+        },
+        {
+          "segundo": 228,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 228,
+          "rol": "cliente",
+          "texto": "Gracias, gracias también. Ya, gracias, señorita. Muy amable. Gracias."
+        },
+        {
+          "segundo": 239,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 240,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió y agradeció. Esperé el tiempo reglamentario.]"
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 8,
-      "courier": "",
-      "categoria": "SIN RESPUESTA"
+      "courier": "Contraentrega",
+      "categoria": "REPROGRAMADO"
     },
     {
       "id": "conv_2401ma2yq7j1fw4a1ap60ay5r5j9",
@@ -67359,21 +70534,21 @@
       "fecha_hora_lima": "16/12/2026 3:03:51 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Naty",
       "celular": "+51923365939",
       "celular_digits": "51923365939",
       "celular_mask": "+51 923 *** 939",
       "celular_ult4": "5939",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
-      "direccion": "—",
-      "fecha_entrega": "—",
-      "ciudad": "",
+      "pedido_id": "45743",
+      "producto": "dos brazaletes A mi hijo y una pulsera A mi hija, con grabado en los brazaletes",
+      "monto_num": 227.0,
+      "monto_texto": "S/227",
+      "direccion": "Torre Blanca manzana 60 lote 1, kilómetro 23",
+      "fecha_entrega": "mañana jueves 17 de diciembre",
+      "ciudad": "Lima",
       "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
       "acepta_adelanto": null,
       "resultado": "CONFIRMADO",
       "es_prueba": false,
@@ -67391,11 +70566,192 @@
       "motivo_cancelacion": null,
       "terminacion": "end_call tool was called.",
       "costo_usd": 0.4893,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_5401ma07825je4dr2xgg3rv7btxv.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Aló, buenas tardes."
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "Buenas tardes. Le llamo para confirmar su pedido de los dos brazaletes A mi hijo y la pulsera A mi hija para Lima, ¿correcto?"
+        },
+        {
+          "segundo": 13,
+          "rol": "cliente",
+          "texto": "Mm, sí."
+        },
+        {
+          "segundo": 16,
+          "rol": "agente",
+          "texto": "Excelente. ¿En qué distrito se encuentra?"
+        },
+        {
+          "segundo": 20,
+          "rol": "cliente",
+          "texto": "En Porcarabedío."
+        },
+        {
+          "segundo": 23,
+          "rol": "agente",
+          "texto": "..."
+        },
+        {
+          "segundo": 24,
+          "rol": "cliente",
+          "texto": "¿La entregas hoy o mañana?"
+        },
+        {
+          "segundo": 26,
+          "rol": "agente",
+          "texto": "Su pedido está siendo alistado hoy para entregarse mañana jueves diecisiete de diciembre. ¿Me confirma si los datos de entrega son correctos? La dirección es Torre Blanca manzana sesenta lote uno, kilómetro veintitrés, referencia frente al mercado Torre Blanca, en el distrito de Carabayllo."
+        },
+        {
+          "segundo": 48,
+          "rol": "cliente",
+          "texto": "Sí, correcto."
+        },
+        {
+          "segundo": 50,
+          "rol": "agente",
+          "texto": "Perfecto. Como su pedido incluye grabado, por favor dígame el nombre o los nombres a grabar en los brazaletes, uno por uno."
+        },
+        {
+          "segundo": 61,
+          "rol": "cliente",
+          "texto": "Eh, de los, de los varones son Ed-Edson Ángel Moreno. ¿Una, una nombre nomás o dos nombres?"
+        },
+        {
+          "segundo": 70,
+          "rol": "agente",
+          "texto": "Puede indicarme el nombre tal cual desea que aparezca en el grabado. Por favor, delétreelo letra por letra para poder confirmarlo correctamente."
+        },
+        {
+          "segundo": 80,
+          "rol": "cliente",
+          "texto": "Ángel Moreno. Ángel Moreno."
+        },
+        {
+          "segundo": 85,
+          "rol": "agente",
+          "texto": "Entendido, para el grabado de los brazaletes sería A-N-G-E-L-M-O-R-E-N-O. ¿Es correcto?"
+        },
+        {
+          "segundo": 100,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 101,
+          "rol": "agente",
+          "texto": "Muchas..."
+        },
+        {
+          "segundo": 102,
+          "rol": "cliente",
+          "texto": "Y el otro es, el otro es Jesús Moreno."
+        },
+        {
+          "segundo": 106,
+          "rol": "agente",
+          "texto": "Entendido, para el segundo brazalete sería J-E-S-U-S-M-O-R-E-N-O. ¿Es correcto?"
+        },
+        {
+          "segundo": 118,
+          "rol": "cliente",
+          "texto": "Jesús, claro. Jesús Moreno. Nombre Jesús, apellido Moreno."
+        },
+        {
+          "segundo": 124,
+          "rol": "agente",
+          "texto": "Perfecto,..."
+        },
+        {
+          "segundo": 125,
+          "rol": "cliente",
+          "texto": "Sí, se va a poner, este, iniciales nomás, eh, J y M-H, Jesús Moreno Herrera. Igual, igual de ángel también, Ángel Moreno Herrera."
+        },
+        {
+          "segundo": 141,
+          "rol": "agente",
+          "texto": "Entendido, entonces para el primer brazalete grabaremos las iniciales A-M-H y para el segundo brazalete las iniciales J-M-H. ¿Es correcto?"
+        },
+        {
+          "segundo": 152,
+          "rol": "cliente",
+          "texto": "Ya, ahora tercero para, para mujer creo que era."
+        },
+        {
+          "segundo": 157,
+          "rol": "agente",
+          "texto": "Así es,..."
+        },
+        {
+          "segundo": 158,
+          "rol": "cliente",
+          "texto": "También se va a grabar ya entonces Julissa Moreno Herrera, igual, J-M-H."
+        },
+        {
+          "segundo": 167,
+          "rol": "agente",
+          "texto": "Entendido, para la pulsera grabaremos las iniciales J-M-H. ¿Es correcto?"
+        },
+        {
+          "segundo": 175,
+          "rol": "cliente",
+          "texto": "Sí, G-M-H, Yolisa Moreno Herrera."
+        },
+        {
+          "segundo": 181,
+          "rol": "agente",
+          "texto": "Entendido, para la pulsera grabaremos las iniciales Y-M-H. ¿Es correcto?"
+        },
+        {
+          "segundo": 189,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 195,
+          "rol": "agente",
+          "texto": "Perfecto. El total por los dos brazaletes y la pulsera es de doscientos veintisiete soles, la entrega es mañana jueves diecisiete de diciembre y el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias, Naty. Que tenga un excelente..."
+        },
+        {
+          "segundo": 209,
+          "rol": "cliente",
+          "texto": "Eh, perdón, perdón, mañana voy a estar por Comas, tal vez que ya esté en Comas, ahí me va a mandar la dirección y de las, de las 8:00 a.m. hasta las 5:00 p.m. voy a estar en Comas."
+        },
+        {
+          "segundo": 223,
+          "rol": "agente",
+          "texto": "Entiendo, no se preocupe. Esté pendiente a su celular, el motorizado le escribirá por..."
+        },
+        {
+          "segundo": 228,
+          "rol": "cliente",
+          "texto": "Gracias."
+        },
+        {
+          "segundo": 229,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 230,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió y esperé el tiempo necesario.]"
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 7,
-      "courier": "",
+      "courier": "Contraentrega",
       "categoria": "CONFIRMADO"
     },
     {
@@ -67669,22 +71025,22 @@
       "fecha_hora_lima": "16/12/2026 2:18:19 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "José",
       "celular": "+51921853256",
       "celular_digits": "51921853256",
       "celular_mask": "+51 921 *** 256",
       "celular_ult4": "3256",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
+      "pedido_id": "45739",
+      "producto": "un brazalete A mi hijo",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
       "direccion": "—",
       "fecha_entrega": "—",
-      "ciudad": "",
-      "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
-      "acepta_adelanto": null,
+      "ciudad": "Cerro de Pasco",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Cerro de Pasco",
+      "acepta_adelanto": true,
       "resultado": "NO CONTESTA",
       "es_prueba": false,
       "duracion_secs": 269,
@@ -67701,11 +71057,147 @@
       "motivo_cancelacion": null,
       "terminacion": "Call ended by remote party",
       "costo_usd": 0.4776,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_9501ma04mpw4ff7b9s9r4jd5nes3.mp3",
+      "transcripcion": [
+        {
+          "segundo": 3,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 4,
+          "rol": "cliente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 6,
+          "rol": "agente",
+          "texto": "Hola, le llamo para confirmar su pedido de un brazalete A mi hijo para Cerro de Pasco, ¿correcto?"
+        },
+        {
+          "segundo": 15,
+          "rol": "cliente",
+          "texto": "Disculpa, no te puedo escuchar muy bien."
+        },
+        {
+          "segundo": 19,
+          "rol": "agente",
+          "texto": "Le decía que le llamo para confirmar su pedido de un brazalete A mi hijo para Cerro de Pasco, ¿es correcto?"
+        },
+        {
+          "segundo": 30,
+          "rol": "cliente",
+          "texto": "Sí, sí, sí."
+        },
+        {
+          "segundo": 32,
+          "rol": "agente",
+          "texto": "Excelente. Como su pedido es para Cerro de Pasco, se lo enviamos por la agencia Shalom, a la sede ubicada en el jirón Huaricapcha sin número, asentamiento humano Túpac Amaru, Chaupimarca, frente al nuevo terminal. El envío tiene un adelanto de veinte soles y al recoger cancela el restante. ¿Estaría bien?"
+        },
+        {
+          "segundo": 54,
+          "rol": "cliente",
+          "texto": "Disculpa, mmm, de nuevo, ¿de qué compañía dijiste que llamabas?"
+        },
+        {
+          "segundo": 60,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido de un brazalete A mi hijo. Como le comentaba, el envío a Cerro de Pasco se realiza por la agencia Shalom, con un adelanto de veinte soles para gestionar el envío, y al recoger cancela el monto restante. ¿Estaría bien?"
+        },
+        {
+          "segundo": 81,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 82,
+          "rol": "agente",
+          "texto": "¿Se encuentra ahí?"
+        },
+        {
+          "segundo": 88,
+          "rol": "cliente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 90,
+          "rol": "agente",
+          "texto": "Hola, le llamo para confirmar su pedido de un brazalete A mi hijo para Cerro de Pasco, ¿es correcto?"
+        },
+        {
+          "segundo": 99,
+          "rol": "cliente",
+          "texto": "Ah, mm, ah, disculpa, ¿de nuevo?"
+        },
+        {
+          "segundo": 104,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido de un brazalete A mi hijo para Cerro de Pasco, ¿es correcto?"
+        },
+        {
+          "segundo": 113,
+          "rol": "cliente",
+          "texto": "Sí, sí. Disculpa, ¿cuál era-- cuál era tu nombre de nuevo?"
+        },
+        {
+          "segundo": 121,
+          "rol": "agente",
+          "texto": "Soy Sofía, asesora de confirmación de pedidos. Como le comentaba, el envío a Cerro de Pasco se realiza por la agencia Shalom, con un adelanto de veinte soles para gestionar el envío, y al recoger cancela el monto restante. ¿Estaría bien?"
+        },
+        {
+          "segundo": 139,
+          "rol": "cliente",
+          "texto": "Perdón, no te entendí bien. ¿Qué fue eso de nuevo?"
+        },
+        {
+          "segundo": 144,
+          "rol": "agente",
+          "texto": "Le comento, para el envío de su pedido a Cerro de Pasco trabajamos con la agencia Shalom, ubicada frente al nuevo terminal. Se realiza con un adelanto de veinte soles para gestionar el envío y al recoger cancela el monto restante. ¿Estaría bien?"
+        },
+        {
+          "segundo": 163,
+          "rol": "cliente",
+          "texto": "¿Podrías decir eso de nuevo? De nuevo, por favor."
+        },
+        {
+          "segundo": 168,
+          "rol": "agente",
+          "texto": "Claro, le explico. Para enviar su pedido a Cerro de Pasco, trabajamos con la agencia Shalom, ubicada frente al nuevo terminal. El envío se gestiona con un adelanto de veinte soles y al recoger el brazalete cancela el monto restante. ¿Estaría bien?"
+        },
+        {
+          "segundo": 187,
+          "rol": "cliente",
+          "texto": "Oh, sí, sí. Alguien dijo la semana pasada que alguien llamó la semana pasada acerca del mismo tema. ¿Fuiste tú?"
+        },
+        {
+          "segundo": 197,
+          "rol": "agente",
+          "texto": "Es posible que le hayan llamado anteriormente para coordinar su pedido, José. Como el pedido aún figura como pendiente, le llamo para confirmarlo y poder gestionar su envío a Cerro de Pasco por la agencia Shalom, con el adelanto de veinte soles que le comentaba. ¿Estaría bien?"
+        },
+        {
+          "segundo": 217,
+          "rol": "cliente",
+          "texto": "Sí, sí, sí."
+        },
+        {
+          "segundo": 219,
+          "rol": "agente",
+          "texto": "Perfecto. ¿Me indica su nombre y su número de DNI para el envío, por favor?"
+        },
+        {
+          "segundo": 228,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 243,
+          "rol": "agente",
+          "texto": "¿Se encuentra ahí?"
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 7,
-      "courier": "",
+      "courier": "Shalom",
       "categoria": "SIN RESPUESTA"
     },
     {
@@ -72037,23 +75529,23 @@
       "fecha_hora_lima": "15/12/2026 6:49:47 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Dina",
       "celular": "+51962990979",
       "celular_digits": "51962990979",
       "celular_mask": "+51 962 *** 979",
       "celular_ult4": "0979",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
+      "pedido_id": "39618",
+      "producto": "Cortina LED Inteligente NovaLux de 3 por 3 metros",
+      "monto_num": 249.0,
+      "monto_texto": "S/249",
       "direccion": "—",
       "fecha_entrega": "—",
-      "ciudad": "",
-      "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
-      "acepta_adelanto": null,
-      "resultado": "NO CONTESTA",
+      "ciudad": "Huánuco",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Huánuco",
+      "acepta_adelanto": true,
+      "resultado": "CONFIRMADO",
       "es_prueba": false,
       "duracion_secs": 246,
       "duracion_texto": "4 min 6 s",
@@ -72069,12 +75561,288 @@
       "motivo_cancelacion": null,
       "terminacion": "end_call tool was called.",
       "costo_usd": 0.4596,
-      "audio_url": null,
-      "transcripcion": [],
+      "audio_url": "audio/conv_2001m9y1s0eyfhfr5dbmw5g5c7c1.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Eh, buenas."
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "Hola, le sa..."
+        },
+        {
+          "segundo": 4,
+          "rol": "cliente",
+          "texto": "Buenas tardes. Sí."
+        },
+        {
+          "segundo": 7,
+          "rol": "agente",
+          "texto": "Buenas tardes. Le llamo para confirmar su pedido de la Cortina LED Inteligente NovaLux de 3 por 3 metros para Huánuco, ¿correcto?"
+        },
+        {
+          "segundo": 18,
+          "rol": "cliente",
+          "texto": "Sí, pero el es martes."
+        },
+        {
+          "segundo": 20,
+          "rol": "agente",
+          "texto": "Entiendo,..."
+        },
+        {
+          "segundo": 20,
+          "rol": "cliente",
+          "texto": "¿Cuánto está?"
+        },
+        {
+          "segundo": 22,
+          "rol": "agente",
+          "texto": "El total por la c..."
+        },
+        {
+          "segundo": 23,
+          "rol": "cliente",
+          "texto": "Sí, ¿cuánto es?"
+        },
+        {
+          "segundo": 25,
+          "rol": "agente",
+          "texto": "El total por la cortina es de doscientos cuarenta y nueve soles. He visto que su pedido quedó cancelado, ¿me comenta el motivo para tenerlo presente?"
+        },
+        {
+          "segundo": 36,
+          "rol": "cliente",
+          "texto": "Porque es que me dijeron que es similar al que le di-- el que estaba pidiendo, me dijo que e-es similar. No me dijeron que es específicamente el mismo que vi."
+        },
+        {
+          "segundo": 47,
+          "rol": "agente",
+          "texto": "Comprendo su duda. La Cortina LED..."
+        },
+        {
+          "segundo": 49,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 51,
+          "rol": "agente",
+          "texto": "La Cortina LED Inteligente NovaLux es de alta calidad, trae un control y una aplicación con la que se configuran hasta cien figuras distintas. Estamos de promo y por esta vez se la lleva a ciento noventa y nueve soles. ¿Desea aprovechar la promoción?"
+        },
+        {
+          "segundo": 68,
+          "rol": "cliente",
+          "texto": "¿De cuántos metros es?"
+        },
+        {
+          "segundo": 71,
+          "rol": "agente",
+          "texto": "Es de tres por tres metros. ¿Desea aprovechar la promoción de ciento noventa y nueve soles?"
+        },
+        {
+          "segundo": 79,
+          "rol": "cliente",
+          "texto": "Pero vienen bonitos colores, ¿no? Es de bonitos colores."
+        },
+        {
+          "segundo": 84,
+          "rol": "agente",
+          "texto": "Sí, es de alta calidad y puede configurar hasta cien figuras distintas con colores brillantes desde la aplicación o el control. ¿Desea aprovechar la promoción de ciento noventa y nueve soles por esta unidad?"
+        },
+        {
+          "segundo": 99,
+          "rol": "cliente",
+          "texto": "Mira, una duda, escúchame. Eso es a, a-- hay que, hay que enchufar en, en la corriente, ¿no?"
+        },
+        {
+          "segundo": 105,
+          "rol": "agente",
+          "texto": "Sí, se conecta directamente a la corriente. ¿Desea aprovechar la promoción de ciento noventa y nueve soles por la cortina?"
+        },
+        {
+          "segundo": 106,
+          "rol": "cliente",
+          "texto": "Claro, ya."
+        },
+        {
+          "segundo": 106,
+          "rol": "cliente",
+          "texto": "Ya. Una consulta. Es tres por tres, ¿no? Tres metros de ancho y tres metros de altura. ¿Sí?"
+        },
+        {
+          "segundo": 121,
+          "rol": "agente",
+          "texto": "Así es, tiene tres metros de ancho por tres metros de altura. ¿Desea aprovechar la promoción de ciento noventa y nueve soles por esta unidad?"
+        },
+        {
+          "segundo": 123,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 123,
+          "rol": "cliente",
+          "texto": "Ya, está bien. Mhm. Pero es seguro con todo lo que me dice, por favor. Ya, está bien."
+        },
+        {
+          "segundo": 139,
+          "rol": "agente",
+          "texto": "Excelente. Como es para..."
+        },
+        {
+          "segundo": 140,
+          "rol": "cliente",
+          "texto": "Está bien."
+        },
+        {
+          "segundo": 141,
+          "rol": "agente",
+          "texto": "Como es para Huánuco, se lo podemos enviar por..."
+        },
+        {
+          "segundo": 144,
+          "rol": "cliente",
+          "texto": "Mhm. ¿Por dónde es?"
+        },
+        {
+          "segundo": 150,
+          "rol": "agente",
+          "texto": "Se lo podemos enviar por la agencia Shalom, a la sede de jirón Mayro..."
+        },
+        {
+          "segundo": 153,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 155,
+          "rol": "agente",
+          "texto": "Se lo podemos enviar por Shalom, a la sede de jirón Mayro..."
+        },
+        {
+          "segundo": 158,
+          "rol": "cliente",
+          "texto": "Sí, sí."
+        },
+        {
+          "segundo": 159,
+          "rol": "agente",
+          "texto": "Se lo podemos enviar por..."
+        },
+        {
+          "segundo": 160,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 162,
+          "rol": "agente",
+          "texto": "Se lo podemos enviar por Shalom, a la sede..."
+        },
+        {
+          "segundo": 164,
+          "rol": "cliente",
+          "texto": "Sí, sí."
+        },
+        {
+          "segundo": 166,
+          "rol": "agente",
+          "texto": "Se lo podemos enviar por Shalom, a la sede de jirón Mayro número trescientos cuarenta y cuatro, a una cuadra del parque San Pedro, con un adelanto de veinte soles. Al llegar a la agencia cancela el restante descontando el adelanto. El pedido llega aproximadamente..."
+        },
+        {
+          "segundo": 183,
+          "rol": "cliente",
+          "texto": "Gracias."
+        },
+        {
+          "segundo": 184,
+          "rol": "agente",
+          "texto": "El pedido llega aproximadamente en veinticuatro a cuarenta y ocho horas después del envío. ¿Estaría bien?"
+        },
+        {
+          "segundo": 193,
+          "rol": "cliente",
+          "texto": "Está bien."
+        },
+        {
+          "segundo": 194,
+          "rol": "agente",
+          "texto": "Perfecto. Por favor, ¿me indica su nombre y el DNI de la persona que realizará el recojo en la agencia?"
+        },
+        {
+          "segundo": 203,
+          "rol": "cliente",
+          "texto": "Nada, Lina González."
+        },
+        {
+          "segundo": 205,
+          "rol": "agente",
+          "texto": "Gracias, Lina. ¿Me podría indicar el número de DNI para el recojo, por favor?"
+        },
+        {
+          "segundo": 209,
+          "rol": "cliente",
+          "texto": "Ya, ya. 22410732."
+        },
+        {
+          "segundo": 217,
+          "rol": "agente",
+          "texto": "Muchas gracias. Le escribiré a su WhatsApp para enviarle los números de cuenta, para que pueda realizar su..."
+        },
+        {
+          "segundo": 223,
+          "rol": "cliente",
+          "texto": "Da, da."
+        },
+        {
+          "segundo": 225,
+          "rol": "agente",
+          "texto": "Le escribiré a su WhatsApp para enviarle los números de cuenta, para que pueda realizar su adelanto. Que tenga un excelente día, Dina."
+        },
+        {
+          "segundo": 226,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 226,
+          "rol": "cliente",
+          "texto": "No, está bien, gracias."
+        },
+        {
+          "segundo": 239,
+          "rol": "agente",
+          "texto": "Muchas gracias a usted. Que tenga un excelente día."
+        },
+        {
+          "segundo": 243,
+          "rol": "cliente",
+          "texto": "Gracias, gracias."
+        },
+        {
+          "segundo": 245,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 246,
+          "rol": "sistema",
+          "texto": "[end_call: La cliente se despidió, esperé más de cinco segundos en silencio.]"
+        }
+      ],
       "ciclo_dia": 1,
       "ciclo_x": 2,
-      "courier": "",
-      "categoria": "SIN RESPUESTA"
+      "courier": "Shalom",
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_0301m9y1s4dvfwzty0vthb91m78j",
