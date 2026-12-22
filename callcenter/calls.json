@@ -1,22 +1,22 @@
 {
-  "generado_lima": "2026-12-22 18:05:22 Lima (UTC-5)",
-  "generado_unix": 1797980722,
+  "generado_lima": "2026-12-22 18:06:14 Lima (UTC-5)",
+  "generado_unix": 1797980774,
   "ultima_llamada": {
-    "id": "conv_5201mafzzm29ebj9wbwnf5b35gry",
-    "cliente": "Maribel",
-    "pedido_id": "46260",
-    "fecha_hora_lima": "22/12/2026 6:04:32 pm",
-    "texto": "22/12/2026 6:04:32 pm Lima"
+    "id": "conv_2101mag00m81eksaybskw637k72m",
+    "cliente": "Jorge",
+    "pedido_id": "46263",
+    "fecha_hora_lima": "22/12/2026 6:05:21 pm",
+    "texto": "22/12/2026 6:05:21 pm Lima"
   },
   "ultima_ronda": {
     "fecha": "22/12/2026",
     "inicio_lima": "6:01:42 pm",
-    "fin_lima": "6:04:32 pm",
-    "llamadas": 6,
-    "texto": "22/12/2026 6:01–6:04 pm Lima · 6 llamadas"
+    "fin_lima": "6:05:21 pm",
+    "llamadas": 7,
+    "texto": "22/12/2026 6:01–6:05 pm Lima · 7 llamadas"
   },
   "conteos": {
-    "llamadas": 2316,
+    "llamadas": 2317,
     "confirmados": 68,
     "seguimiento": 38,
     "cola": 45
@@ -46,43 +46,43 @@
   "twilio": {
     "numero_salida": "+51 928 416 727",
     "saldo_usd": 17.83,
-    "saldo_nota": "En vivo desde Twilio · saldo al 22/12/2026 6:04 p. m. Lima",
+    "saldo_nota": "En vivo desde Twilio · saldo al 22/12/2026 6:05 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-22 18:04:42 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-22 18:05:33 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-22",
     "hoy": {
-      "total": 49,
-      "conectables": 48,
+      "total": 50,
+      "conectables": 49,
       "confirmadas": 3,
       "reprogramadas": 0,
       "canceladas": 2,
-      "no_contesta": 43,
+      "no_contesta": 44,
       "errores": 1,
       "tasa_confirmacion_pct": 6,
       "monto_confirmado": 415.8
     },
     "semana": {
-      "total": 1155,
-      "conectables": 1117,
+      "total": 1156,
+      "conectables": 1118,
       "confirmadas": 70,
       "reprogramadas": 7,
       "canceladas": 10,
-      "no_contesta": 1008,
+      "no_contesta": 1009,
       "errores": 38,
       "tasa_confirmacion_pct": 6,
       "monto_confirmado": 8480.0
     },
     "total_historico": {
-      "total": 2316,
-      "conectables": 2182,
+      "total": 2317,
+      "conectables": 2183,
       "confirmadas": 144,
       "reprogramadas": 20,
       "canceladas": 28,
-      "no_contesta": 1928,
+      "no_contesta": 1929,
       "errores": 134,
       "tasa_confirmacion_pct": 7,
       "monto_confirmado": 21379.3
@@ -652,12 +652,12 @@
       "fecha_entrega": "—",
       "courier": "Shalom",
       "envio_texto": "Agencia (adelanto) · Huánuco",
-      "ciclo": "D1/X4",
-      "proximo": "D1 · Ronda 5",
-      "ultima_llamada": "22/12/2026 5:29:39 pm",
+      "ciclo": "D1/X5",
+      "proximo": "D1 · Ronda 6",
+      "ultima_llamada": "22/12/2026 6:05:21 pm",
       "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 5",
-      "_conv": "conv_1601mafxzqvjfmrt433fqex2fbp2"
+      "estado": "Pendiente · D1 · Ronda 6",
+      "_conv": "conv_2101mag00m81eksaybskw637k72m"
     },
     {
       "pedido_id": "46265",
@@ -821,6 +821,90 @@
     }
   ],
   "llamadas": [
+    {
+      "id": "conv_2101mag00m81eksaybskw637k72m",
+      "fecha_unix": 1797980721,
+      "fecha_iso": "2026-12-22",
+      "fecha_corta": "22/12/2026",
+      "hora_lima": "6:05:21 pm",
+      "fecha_hora_lima": "22/12/2026 6:05:21 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Jorge",
+      "celular": "+51986127499",
+      "celular_digits": "51986127499",
+      "celular_mask": "+51 986 *** 499",
+      "celular_ult4": "7499",
+      "pedido_id": "46263",
+      "producto": "un collar A mi esposa con proyección Te amo",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Huánuco",
+      "agencia": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Huánuco",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 19,
+      "duracion_texto": "19 s",
+      "resumen": "La conversación comienza con saludos y una breve dificultad de conexión. La agente Sofía se comunica con el usuario para confirmar un pedido específico: un collar denominado \"A mi esposa\", cuyo destino es Huánuco.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0314,
+      "audio_url": "audio/conv_2101mag00m81eksaybskw637k72m.mp3",
+      "transcripcion": [
+        {
+          "segundo": 1,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Aló. Sí, mamá, ¿qué tal?"
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "Hola, buenas..."
+        },
+        {
+          "segundo": 5,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 6,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 9,
+          "rol": "cliente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 10,
+          "rol": "agente",
+          "texto": "Hola, le saluda Sofía. Le llamo para confirmar su pedido del collar A mi esposa para Huánuco, ¿correcto?"
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 5,
+      "courier": "Shalom",
+      "categoria": "SIN RESPUESTA"
+    },
     {
       "id": "conv_5201mafzzm29ebj9wbwnf5b35gry",
       "fecha_unix": 1797980672,
