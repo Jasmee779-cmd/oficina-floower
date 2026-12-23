@@ -1,7 +1,22 @@
 {
-  "actualizado_lima": "2026-12-23 11:59:55 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-23 12:15:59 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
+    {
+      "pedido_id": "46198",
+      "nombre": "Amador",
+      "celular": "51977741279",
+      "producto": "un collar Libro Eterno A mi nieta",
+      "total": "S/99.90",
+      "destino": "Jirón Buenaventura Sepúlveda 1407, Los Cipreses, Cercado de Lima",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-23",
+      "courier": "Contraentrega",
+      "ciclo": "D2/X7",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "46274",
       "nombre": "Consuelo",
@@ -59,21 +74,6 @@
       "fecha": "2026-12-22",
       "courier": "Contraentrega",
       "ciclo": "D1/X1",
-      "nota": "Confirmó contraentrega por llamada de Sofía.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "46198",
-      "nombre": "Amador",
-      "celular": "51977741279",
-      "producto": "un collar Libro Eterno A mi nieta",
-      "total": "S/99.90",
-      "destino": "Jirón Buenaventura Sepúlveda 1407, Los Cipreses, Cercado de Lima",
-      "tipo": "contraentrega",
-      "fecha_entrega": "",
-      "fecha": "2026-12-21",
-      "courier": "Contraentrega",
-      "ciclo": "D1/X3",
       "nota": "Confirmó contraentrega por llamada de Sofía.",
       "origen": "llamada"
     },
