@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-22 20:16:07 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-22 20:33:20 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -14,6 +14,21 @@
       "fecha": "2026-12-22",
       "courier": "Contraentrega",
       "ciclo": "D1/X1",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46262",
+      "nombre": "Roy",
+      "celular": "51901130132",
+      "producto": "tres anillos Feng Shui Pixiu de la riqueza",
+      "total": "S/178",
+      "destino": "Paradero capilla, una cuadra a la derecha, portón rojo, Ate",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-22",
+      "courier": "Contraentrega",
+      "ciclo": "D2/X8",
       "nota": "Confirmó contraentrega por llamada de Sofía.",
       "origen": "llamada"
     },
@@ -449,21 +464,6 @@
       "fecha": "2026-12-19",
       "courier": "Contraentrega",
       "ciclo": "D1/X2",
-      "nota": "Confirmó contraentrega por llamada de Sofía.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "46042",
-      "nombre": "Roy",
-      "celular": "51901130132",
-      "producto": "tres anillos Feng Shui Pixiu de la riqueza",
-      "total": "S/178",
-      "destino": "Km 15 de la carretera central, paradero capilla, una cuadra a la derecha, portón rojo",
-      "tipo": "contraentrega",
-      "fecha_entrega": "",
-      "fecha": "2026-12-19",
-      "courier": "Contraentrega",
-      "ciclo": "D1/X1",
       "nota": "Confirmó contraentrega por llamada de Sofía.",
       "origen": "llamada"
     },
@@ -1158,6 +1158,20 @@
     }
   ],
   "seguimiento": [
+    {
+      "pedido_id": "46269",
+      "nombre": "Consuelo",
+      "celular": "51959538015",
+      "producto": "un brazalete Pixiu Premium de la riqueza y protección",
+      "total": "S/99",
+      "destino": "Shalom · Nazca",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-22",
+      "courier": "Shalom",
+      "ciclo": "D1/X12",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "46264",
       "nombre": "Lourdes",
