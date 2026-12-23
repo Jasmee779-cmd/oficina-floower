@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-23 13:00:58 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-23 13:14:48 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -14,6 +14,21 @@
       "fecha": "2026-12-23",
       "courier": "Contraentrega",
       "ciclo": "D2/X7",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46102",
+      "nombre": "Carlos",
+      "celular": "51942854375",
+      "producto": "un collar Corazón Grabado Para mi esposa, con presentación premium y dedicatoria personalizada",
+      "total": "S/109",
+      "destino": "Pasaje Los Tucanes J-16, urbanización Palomares, Rímac",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-23",
+      "courier": "Contraentrega",
+      "ciclo": "D3/X24",
       "nota": "Confirmó contraentrega por llamada de Sofía.",
       "origen": "llamada"
     },
