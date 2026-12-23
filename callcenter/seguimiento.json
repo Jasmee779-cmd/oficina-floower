@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-23 13:38:13 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-23 13:49:31 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -1227,20 +1227,6 @@
       "fecha": "2026-12-23",
       "courier": "Shalom",
       "ciclo": "D2/X7",
-      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "46099",
-      "nombre": "Gustavo",
-      "celular": "51943562917",
-      "producto": "un anillo Feng Shui Pixiu de la riqueza y una pulsera Feng Shui Premium",
-      "total": "S/133",
-      "destino": "Shalom · Cañete",
-      "pendiente": "Aceptó adelanto · falta pago",
-      "fecha": "2026-12-23",
-      "courier": "Shalom",
-      "ciclo": "D2/X8",
       "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
       "origen": "llamada"
     },
