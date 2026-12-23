@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-23 11:43:03 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-23 11:49:18 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -1174,6 +1174,20 @@
   ],
   "seguimiento": [
     {
+      "pedido_id": "46201",
+      "nombre": "Marco",
+      "celular": "51956444315",
+      "producto": "un collar A mi esposa con proyección Te amo, con dedicatoria personalizada",
+      "total": "S/109",
+      "destino": "Agencia (adelanto) · Ica",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-23",
+      "courier": "Shalom",
+      "ciclo": "D2/X3",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
+    },
+    {
       "pedido_id": "46137",
       "nombre": "Eduardo",
       "celular": "51982156222",
@@ -1296,20 +1310,6 @@
       "fecha": "2026-12-22",
       "courier": "",
       "ciclo": "D2/X7",
-      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "46201",
-      "nombre": "Marco",
-      "celular": "51956444315",
-      "producto": "un collar A mi esposa con proyección Te amo, con dedicatoria personalizada",
-      "total": "S/109",
-      "destino": "Shalom · Ica",
-      "pendiente": "Aceptó adelanto · falta pago",
-      "fecha": "2026-12-21",
-      "courier": "Shalom",
-      "ciclo": "D1/X1",
       "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
       "origen": "llamada"
     },
