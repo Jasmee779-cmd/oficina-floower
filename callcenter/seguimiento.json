@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-22 21:59:20 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-23 08:13:19 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -1549,62 +1549,6 @@
       "courier": "Shalom",
       "ciclo": "D3/X12",
       "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "46120",
-      "nombre": "Máximo",
-      "celular": "51964381481",
-      "producto": "dos anillos Feng Shui Pixiu de la riqueza y una pulsera Feng Shui Premium",
-      "total": "S/172",
-      "destino": "Contraentrega · Lima",
-      "pendiente": "Reprogramado",
-      "fecha": "2026-12-20",
-      "courier": "Contraentrega",
-      "ciclo": "D1/X5",
-      "nota": "Pidió otra fecha: jueves o viernes de la siguiente semana.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "46114",
-      "nombre": "Dora",
-      "celular": "51997971545",
-      "producto": "un brazalete A mi hijo, con grabado personalizado",
-      "total": "S/109",
-      "destino": "Contraentrega · Lima",
-      "pendiente": "Consulta pendiente",
-      "fecha": "2026-12-20",
-      "courier": "Contraentrega",
-      "ciclo": "D1/X3",
-      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "46072",
-      "nombre": "Saúl",
-      "celular": "51991325577",
-      "producto": "un collar Libro Eterno A mi nieta",
-      "total": "S/99.90",
-      "destino": "Shalom · Ilo",
-      "pendiente": "Aceptó adelanto · falta pago",
-      "fecha": "2026-12-20",
-      "courier": "Shalom",
-      "ciclo": "D2/X3",
-      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "46051",
-      "nombre": "Arturo",
-      "celular": "51994609735",
-      "producto": "cuatro anillos Feng Shui Pixiu de la riqueza y una pulsera Feng Shui Premium",
-      "total": "S/261",
-      "destino": "Contraentrega · Lima",
-      "pendiente": "Consulta pendiente",
-      "fecha": "2026-12-20",
-      "courier": "Contraentrega",
-      "ciclo": "D2/X6",
-      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
       "origen": "llamada"
     },
     {
