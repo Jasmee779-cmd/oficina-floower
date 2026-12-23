@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-22 20:59:16 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-22 21:08:43 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -29,6 +29,21 @@
       "fecha": "2026-12-22",
       "courier": "Contraentrega",
       "ciclo": "D2/X8",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46260",
+      "nombre": "Maribel",
+      "celular": "51985544650",
+      "producto": "un brazalete A mi hijo",
+      "total": "S/99",
+      "destino": "Manzana 1, lote 20, urbanización El Álamo, Comas",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-22",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X8",
       "nota": "Confirmó contraentrega por llamada de Sofía.",
       "origen": "llamada"
     },

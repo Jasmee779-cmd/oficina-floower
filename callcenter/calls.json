@@ -1,25 +1,25 @@
 {
-  "generado_lima": "2026-12-22 20:59:16 Lima (UTC-5)",
-  "generado_unix": 1797991156,
+  "generado_lima": "2026-12-22 21:08:43 Lima (UTC-5)",
+  "generado_unix": 1797991723,
   "ultima_llamada": {
-    "id": "conv_5401mag8jd7nfy9t9pz0c6fsnjxa",
-    "cliente": "Oscar",
-    "pedido_id": "39703",
-    "fecha_hora_lima": "22/12/2026 8:35:07 pm",
-    "texto": "22/12/2026 8:35:07 pm Lima"
+    "id": "conv_9301maga2rcxfe6trmk0jy59350g",
+    "cliente": "Maribel",
+    "pedido_id": "46260",
+    "fecha_hora_lima": "22/12/2026 9:01:14 pm",
+    "texto": "22/12/2026 9:01:14 pm Lima"
   },
   "ultima_ronda": {
     "fecha": "22/12/2026",
-    "inicio_lima": "7:51:06 pm",
-    "fin_lima": "8:35:07 pm",
-    "llamadas": 63,
-    "texto": "22/12/2026 7:51–8:35 pm Lima · 63 llamadas"
+    "inicio_lima": "9:01:14 pm",
+    "fin_lima": "9:01:14 pm",
+    "llamadas": 1,
+    "texto": "22/12/2026 9:01–9:01 pm Lima · 1 llamada"
   },
   "conteos": {
-    "llamadas": 2410,
-    "confirmados": 77,
+    "llamadas": 2411,
+    "confirmados": 78,
     "seguimiento": 41,
-    "cola": 45
+    "cola": 44
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
   "agente": {
@@ -45,47 +45,47 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 14.48,
-    "saldo_nota": "En vivo desde Twilio · saldo al 22/12/2026 8:58 p. m. Lima",
+    "saldo_usd": 14.16,
+    "saldo_nota": "En vivo desde Twilio · saldo al 22/12/2026 9:08 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-22 20:58:36 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-22 21:08:03 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-22",
     "hoy": {
-      "total": 143,
-      "conectables": 142,
-      "confirmadas": 8,
+      "total": 144,
+      "conectables": 143,
+      "confirmadas": 9,
       "reprogramadas": 0,
       "canceladas": 2,
       "no_contesta": 131,
       "errores": 1,
       "tasa_confirmacion_pct": 6,
-      "monto_confirmado": 992.7
+      "monto_confirmado": 1091.7
     },
     "semana": {
-      "total": 1249,
-      "conectables": 1211,
-      "confirmadas": 80,
+      "total": 1250,
+      "conectables": 1212,
+      "confirmadas": 81,
       "reprogramadas": 8,
       "canceladas": 10,
       "no_contesta": 1088,
       "errores": 38,
       "tasa_confirmacion_pct": 7,
-      "monto_confirmado": 11370.1
+      "monto_confirmado": 11469.1
     },
     "total_historico": {
-      "total": 2410,
-      "conectables": 2276,
-      "confirmadas": 155,
+      "total": 2411,
+      "conectables": 2277,
+      "confirmadas": 156,
       "reprogramadas": 21,
       "canceladas": 28,
       "no_contesta": 2007,
       "errores": 134,
       "tasa_confirmacion_pct": 7,
-      "monto_confirmado": 24518.4
+      "monto_confirmado": 24617.4
     }
   },
   "confirmados_extra": {
@@ -692,22 +692,6 @@
       "_conv": "conv_9401madmhfsged382f83rcs69qkr"
     },
     {
-      "pedido_id": "46260",
-      "cliente": "Maribel",
-      "celular": "+51985544650",
-      "producto": "un brazalete A mi hijo",
-      "monto_texto": "S/99",
-      "fecha_entrega": "el miércoles 23 de diciembre",
-      "courier": "Contraentrega",
-      "envio_texto": "Contraentrega · Lima",
-      "ciclo": "D1/X7",
-      "proximo": "D1 · Ronda 8",
-      "ultima_llamada": "22/12/2026 6:04:32 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 8",
-      "_conv": "conv_5201mafzzm29ebj9wbwnf5b35gry"
-    },
-    {
       "pedido_id": "46263",
       "cliente": "Jorge",
       "celular": "+51986127499",
@@ -821,6 +805,270 @@
     }
   ],
   "llamadas": [
+    {
+      "id": "conv_9301maga2rcxfe6trmk0jy59350g",
+      "fecha_unix": 1797991274,
+      "fecha_iso": "2026-12-22",
+      "fecha_corta": "22/12/2026",
+      "hora_lima": "9:01:14 pm",
+      "fecha_hora_lima": "22/12/2026 9:01:14 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Maribel",
+      "celular": "+51985544650",
+      "celular_digits": "51985544650",
+      "celular_mask": "+51 985 *** 650",
+      "celular_ult4": "4650",
+      "pedido_id": "46260",
+      "producto": "un brazalete A mi hijo",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "Manzana 1, lote 20, urbanización El Álamo, Comas",
+      "fecha_entrega": "el miércoles 23 de diciembre",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 189,
+      "duracion_texto": "3 min 9 s",
+      "resumen": "El agente confirmó un pedido de un brazalete de correa de cuero con nudo infinito bañado en plata. Se acordó grabar gratuitamente el nombre \"Mathías\" en el broche metálico del brazalete, un servicio que normalmente costaría diez soles adicionales. La tarjeta dedicatoria se personalizó para decir \"nieto Mathías\" en lugar de \"hijo\". La dirección de entrega se verificó y corrigió a Manzana P uno, lote veinte, urbanización El Álamo, Comas, con referencia a una cuadra del colegio Amauta en la calle 33. El costo total del pedido es de 99 soles y la entrega está programada para el 23 de diciembre, con coordinación previa por WhatsApp.",
+      "titulo": "Confirmación Pedido Brazalete",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.3377,
+      "audio_url": "audio/conv_9301maga2rcxfe6trmk0jy59350g.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Aló. ¿Sí?"
+        },
+        {
+          "segundo": 3,
+          "rol": "agente",
+          "texto": "Hola, le llamo para..."
+        },
+        {
+          "segundo": 4,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 5,
+          "rol": "agente",
+          "texto": "Hola, le llamo para confirmar su pedido del brazalete A mi hijo para Comas, ¿correcto?"
+        },
+        {
+          "segundo": 12,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 13,
+          "rol": "agente",
+          "texto": "Perfecto. Le comento que es un brazalete de correa de cuero con un nudo infinito bañado en plata, de acero inoxidable, con una tarjeta con mensaje especial para su hijo. Su pedido está siendo alistado hoy para entregarse mañana miércoles veintitrés de diciembre..."
+        },
+        {
+          "segundo": 30,
+          "rol": "cliente",
+          "texto": "Dígame, pero ¿viene grabado?"
+        },
+        {
+          "segundo": 34,
+          "rol": "agente",
+          "texto": "Sí, se puede grabar en el brazalete, en el broche metálico, por diez soles adicionales. Por ser su primera compra, le puedo hacer la excepción sin cobrarle esos diez soles adicionales, manteniendo el total de noventa y nueve soles. ¿Qué nombre desea grabar?"
+        },
+        {
+          "segundo": 53,
+          "rol": "cliente",
+          "texto": "Matías."
+        },
+        {
+          "segundo": 55,
+          "rol": "agente",
+          "texto": "Entonces sería Matías, ¿correcto?"
+        },
+        {
+          "segundo": 58,
+          "rol": "cliente",
+          "texto": "Exacto, con th. Matías con T y H."
+        },
+        {
+          "segundo": 63,
+          "rol": "agente",
+          "texto": "Entiendo, entonces sería Mathías, ¿correcto?"
+        },
+        {
+          "segundo": 67,
+          "rol": "cliente",
+          "texto": "Mathías, ajá."
+        },
+        {
+          "segundo": 69,
+          "rol": "agente",
+          "texto": "Perfecto,..."
+        },
+        {
+          "segundo": 69,
+          "rol": "cliente",
+          "texto": "Y no es para, no es para mi hijo, sino es para mi nieto. La frase que diga para mi nieto."
+        },
+        {
+          "segundo": 77,
+          "rol": "agente",
+          "texto": "Entiendo perfectam..."
+        },
+        {
+          "segundo": 78,
+          "rol": "cliente",
+          "texto": "Porque tengo entendido que le ponen en la-- en la cajita le ponen, ¿no? Una dedicación."
+        },
+        {
+          "segundo": 84,
+          "rol": "agente",
+          "texto": "Exacto, podemos colocar el nombre de su nieto en la tarjeta dedicatoria donde dice Hijo, para que quede como usted desea. Entonces, el nombre para la dedicatoria será Mathías, ¿correcto?"
+        },
+        {
+          "segundo": 97,
+          "rol": "cliente",
+          "texto": "Exacto. Para mi nieto Mathías."
+        },
+        {
+          "segundo": 102,
+          "rol": "agente",
+          "texto": "Perfecto, queda anotado. ¿Me confirma si los datos de entrega son correctos? La dirección es Manzana uno, lote veinte, urbanización El Álamo,..."
+        },
+        {
+          "segundo": 110,
+          "rol": "cliente",
+          "texto": "Manzana P, manzana P un-- manzana P uno."
+        },
+        {
+          "segundo": 117,
+          "rol": "agente",
+          "texto": "Entendido, entonces la dirección es manzana P uno, lote veinte, urbanización El Álamo,..."
+        },
+        {
+          "segundo": 123,
+          "rol": "cliente",
+          "texto": "Exacto."
+        },
+        {
+          "segundo": 124,
+          "rol": "agente",
+          "texto": "¿Y me confirma la re..."
+        },
+        {
+          "segundo": 124,
+          "rol": "cliente",
+          "texto": "Exacto."
+        },
+        {
+          "segundo": 126,
+          "rol": "agente",
+          "texto": "¿Y me confirma la referencia, por favor? En el pedido figura «En ubicación..."
+        },
+        {
+          "segundo": 130,
+          "rol": "cliente",
+          "texto": "A una cuadra de Co-"
+        },
+        {
+          "segundo": 132,
+          "rol": "agente",
+          "texto": "¿A una cuadra de qué..."
+        },
+        {
+          "segundo": 132,
+          "rol": "cliente",
+          "texto": "Correcto."
+        },
+        {
+          "segundo": 134,
+          "rol": "agente",
+          "texto": "¿Me indica la referencia..."
+        },
+        {
+          "segundo": 135,
+          "rol": "cliente",
+          "texto": "Del colegio Amauta."
+        },
+        {
+          "segundo": 137,
+          "rol": "agente",
+          "texto": "Entendido, entonces..."
+        },
+        {
+          "segundo": 137,
+          "rol": "cliente",
+          "texto": "A una cuadra del colegio Amauta, en la calle 33."
+        },
+        {
+          "segundo": 141,
+          "rol": "agente",
+          "texto": "Entonces queda en manzana P uno, lote veinte, urbanización El Álamo, Comas,..."
+        },
+        {
+          "segundo": 145,
+          "rol": "cliente",
+          "texto": "Ajá."
+        },
+        {
+          "segundo": 145,
+          "rol": "cliente",
+          "texto": "Dime, en, en la pulsera, en la pulsera también viene grabado el nombre?"
+        },
+        {
+          "segundo": 152,
+          "rol": "agente",
+          "texto": "Sí, el nombre Mathías también irá grabado en el broche metálico del brazalete. Entonces, para confirmar, la dirección es manzana P uno, lote veinte, urbanización El Álamo, Comas, referencia a una cuadra del colegio Amauta, en la calle treinta y tres, ¿es correcto?"
+        },
+        {
+          "segundo": 172,
+          "rol": "cliente",
+          "texto": "Exacto."
+        },
+        {
+          "segundo": 173,
+          "rol": "agente",
+          "texto": "El total es de noventa y nueve soles, la entrega es mañana miércoles veintitrés de diciembre y el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias, Maribel. Que tenga un excelente día."
+        },
+        {
+          "segundo": 186,
+          "rol": "cliente",
+          "texto": "Bien, gracias."
+        },
+        {
+          "segundo": 188,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 188,
+          "rol": "sistema",
+          "texto": "[end_call: La clienta se despidió y han pasado más de cinco segundos.]"
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 8,
+      "courier": "Contraentrega",
+      "categoria": "CONFIRMADO"
+    },
     {
       "id": "conv_5401mag8jd7nfy9t9pz0c6fsnjxa",
       "fecha_unix": 1797989707,
