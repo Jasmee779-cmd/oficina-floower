@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-23 11:21:09 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-23 11:33:48 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -1188,6 +1188,20 @@
       "origen": "llamada"
     },
     {
+      "pedido_id": "46135",
+      "nombre": "Silvia",
+      "celular": "51958721598",
+      "producto": "dos brazaletes A mi hijo",
+      "total": "S/158",
+      "destino": "Shalom · Arequipa",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-23",
+      "courier": "Shalom",
+      "ciclo": "D2/X7",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
+    },
+    {
       "pedido_id": "46269",
       "nombre": "Consuelo",
       "celular": "51959538015",
@@ -1353,20 +1367,6 @@
       "courier": "Shalom",
       "ciclo": "D1/X5",
       "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "46135",
-      "nombre": "Silvia",
-      "celular": "51958721598",
-      "producto": "dos brazaletes A mi hijo",
-      "total": "S/158",
-      "destino": "Agencia (adelanto) · Arequipa",
-      "pendiente": "Consulta pendiente",
-      "fecha": "2026-12-21",
-      "courier": "Shalom",
-      "ciclo": "D1/X4",
-      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
       "origen": "llamada"
     },
     {
