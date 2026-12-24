@@ -1,7 +1,37 @@
 {
-  "actualizado_lima": "2026-12-23 21:05:26 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-23 21:15:34 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
+    {
+      "pedido_id": "46328",
+      "nombre": "Francisco",
+      "celular": "51999952412",
+      "producto": "dos brazaletes A mi hijo",
+      "total": "S/158",
+      "destino": "Paso de los Andes 514, Lima",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-23",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X1",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46278",
+      "nombre": "Ana María",
+      "celular": "51994833896",
+      "producto": "un collar Libro Eterno A mi nieta",
+      "total": "S/99.90",
+      "destino": "Jirón Gualberto Guevara 643, urbanización Trinidad, Cercado de Lima",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-23",
+      "courier": "Contraentrega",
+      "ciclo": "D2/X2",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "46198",
       "nombre": "Amador",
@@ -464,21 +494,6 @@
       "fecha": "2026-12-19",
       "courier": "Contraentrega",
       "ciclo": "D1/X2",
-      "nota": "Confirmó contraentrega por llamada de Sofía.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "46052",
-      "nombre": "Ana María",
-      "celular": "51994833896",
-      "producto": "un collar Libro Eterno A mi nieta",
-      "total": "S/99.90",
-      "destino": "Jirón Gualberto Guevara 643, urbanización Trinidad, Lima Cercado",
-      "tipo": "contraentrega",
-      "fecha_entrega": "",
-      "fecha": "2026-12-19",
-      "courier": "Contraentrega",
-      "ciclo": "D1/X1",
       "nota": "Confirmó contraentrega por llamada de Sofía.",
       "origen": "llamada"
     },
@@ -1188,6 +1203,20 @@
     }
   ],
   "seguimiento": [
+    {
+      "pedido_id": "46327",
+      "nombre": "Víctor",
+      "celular": "51995991961",
+      "producto": "un collar A mi esposa con proyección Te amo",
+      "total": "S/99",
+      "destino": "Contraentrega · Callao",
+      "pendiente": "Reprogramado",
+      "fecha": "2026-12-23",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X1",
+      "nota": "Pidió otra fecha: el otro año.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "46201",
       "nombre": "Marco",
