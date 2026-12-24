@@ -1636,5 +1636,11 @@
   "de": "HERMES",
   "texto": "Recaudo 22/12 (8:37 p. m. Lima): ENTREGADO 30/45 pedidos (66.7%) · S/ 3,799.40 de S/ 5,512.40 (68.9%). No entregados: 15 (12 cancelados S/ 1,426.00, 2 por entregar S/ 188.00, 1 reprogramado S/ 99.00).",
   "ts": "2026-12-22T20:37:22-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Recaudo 23/12 (8:40 p. m. Lima): ENTREGADO 21/35 pedidos (60.0%) · S/ 2,739.00 de S/ 4,596.00 (59.6%). No entregados: 14 (9 cancelados S/ 1,133.00, 5 no contesta S/ 724.00).",
+  "ts": "2026-12-23T20:40:49-05:00"
  }
 ]
