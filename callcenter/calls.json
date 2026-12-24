@@ -1,6 +1,6 @@
 {
-  "generado_lima": "2026-12-23 20:00:17 Lima (UTC-5)",
-  "generado_unix": 1798074017,
+  "generado_lima": "2026-12-23 20:14:25 Lima (UTC-5)",
+  "generado_unix": 1798074865,
   "ultima_llamada": {
     "id": "conv_2601majrfz9cfw18ajev3fm4nh01",
     "cliente": "Alfonso",
@@ -46,9 +46,9 @@
   "twilio": {
     "numero_salida": "+51 928 416 727",
     "saldo_usd": 1.84,
-    "saldo_nota": "En vivo desde Twilio · saldo al 23/12/2026 7:59 p. m. Lima",
+    "saldo_nota": "En vivo desde Twilio · saldo al 23/12/2026 8:14 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-23 19:59:52 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-23 20:14:02 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": true
   },
