@@ -1642,5 +1642,11 @@
   "de": "HERMES",
   "texto": "Recaudo 23/12 (8:40 p. m. Lima): ENTREGADO 21/35 pedidos (60.0%) · S/ 2,739.00 de S/ 4,596.00 (59.6%). No entregados: 14 (9 cancelados S/ 1,133.00, 5 no contesta S/ 724.00).",
   "ts": "2026-12-23T20:40:49-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Recaudo 24/12 (8:42 p. m. Lima): ENTREGADO 35/44 pedidos (79.5%) · S/ 5,369.80 de S/ 6,430.60 (83.5%) — Lima 33 (S/ 5,111.80), Callao 1 (S/ 169.00), Provincias 1 (S/ 89.00). No entregados: 9 (S/ 1,060.80) — 4 CANCELADO (S/ 445.90), 2 RECHAZADO (S/ 258.90), 3 NO CONTESTA (S/ 356.00).",
+  "ts": "2026-12-24T20:42:22-05:00"
  }
 ]
