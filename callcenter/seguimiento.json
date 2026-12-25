@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-24 22:01:41 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-25 08:11:01 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -1270,76 +1270,6 @@
       "fecha": "2026-12-23",
       "courier": "",
       "ciclo": "D3/X11",
-      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "46269",
-      "nombre": "Consuelo",
-      "celular": "51959538015",
-      "producto": "un brazalete Pixiu Premium de la riqueza y protección",
-      "total": "S/99",
-      "destino": "Shalom · Nazca",
-      "pendiente": "Aceptó adelanto · falta pago",
-      "fecha": "2026-12-22",
-      "courier": "Shalom",
-      "ciclo": "D1/X12",
-      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "46264",
-      "nombre": "Lourdes",
-      "celular": "51968901111",
-      "producto": "un brazalete A mi hijo con grabado personalizado y una pulsera Corazón Infinito A mi hija",
-      "total": "S/168.40",
-      "destino": "Shalom · Trujillo",
-      "pendiente": "Aceptó adelanto · falta pago",
-      "fecha": "2026-12-22",
-      "courier": "Shalom",
-      "ciclo": "D1/X1",
-      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante. Promete pagar: ahorita lo hago.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "39703",
-      "nombre": "Oscar",
-      "celular": "51920108170",
-      "producto": "dos kits de antena con decodificador",
-      "total": "S/200",
-      "destino": "Shalom · Cajabamba",
-      "pendiente": "Aceptó adelanto · falta pago",
-      "fecha": "2026-12-22",
-      "courier": "Shalom",
-      "ciclo": "D2/X2",
-      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "39694",
-      "nombre": "Steven",
-      "celular": "51927474417",
-      "producto": "Cortina LED Inteligente NovaLux de 3 por 3 metros",
-      "total": "S/249",
-      "destino": "Olva Courier · Iquitos",
-      "pendiente": "Consulta pendiente",
-      "fecha": "2026-12-22",
-      "courier": "Olva",
-      "ciclo": "D1/X2",
-      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "",
-      "nombre": "—",
-      "celular": "51939275600",
-      "producto": "—",
-      "total": "—",
-      "destino": "—",
-      "pendiente": "Aceptó adelanto · falta pago",
-      "fecha": "2026-12-22",
-      "courier": "",
-      "ciclo": "D1/X5",
       "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
       "origen": "llamada"
     },
