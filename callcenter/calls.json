@@ -1,10 +1,10 @@
 {
-  "generado_lima": "2026-12-26 15:44:14 Lima (UTC-5)",
-  "generado_unix": 1798317854,
+  "generado_lima": "2026-12-26 15:47:00 Lima (UTC-5)",
+  "generado_unix": 1798318020,
   "ultima_llamada": {
     "id": "conv_0501mat1gdbvf60vtxc6rzz2seqy",
-    "cliente": "—",
-    "pedido_id": "—",
+    "cliente": "Justo",
+    "pedido_id": "39700",
     "fecha_hora_lima": "26/12/2026 3:43:55 pm",
     "texto": "26/12/2026 3:43:55 pm Lima"
   },
@@ -19,7 +19,7 @@
     "llamadas": 2804,
     "confirmados": 80,
     "seguimiento": 10,
-    "cola": 21
+    "cola": 20
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
   "agente": {
@@ -45,10 +45,10 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 19.46,
-    "saldo_nota": "En vivo desde Twilio · saldo al 26/12/2026 3:43 p. m. Lima",
+    "saldo_usd": 19.45,
+    "saldo_nota": "En vivo desde Twilio · saldo al 26/12/2026 3:46 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-26 15:43:53 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-26 15:46:34 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
@@ -59,8 +59,8 @@
       "conectables": 40,
       "confirmadas": 0,
       "reprogramadas": 0,
-      "canceladas": 0,
-      "no_contesta": 40,
+      "canceladas": 1,
+      "no_contesta": 39,
       "errores": 32,
       "tasa_confirmacion_pct": 0,
       "monto_confirmado": 0
@@ -70,8 +70,8 @@
       "conectables": 1065,
       "confirmadas": 55,
       "reprogramadas": 2,
-      "canceladas": 15,
-      "no_contesta": 982,
+      "canceladas": 16,
+      "no_contesta": 981,
       "errores": 85,
       "tasa_confirmacion_pct": 5,
       "monto_confirmado": 7552.3
@@ -81,8 +81,8 @@
       "conectables": 2618,
       "confirmadas": 164,
       "reprogramadas": 22,
-      "canceladas": 37,
-      "no_contesta": 2328,
+      "canceladas": 38,
+      "no_contesta": 2327,
       "errores": 186,
       "tasa_confirmacion_pct": 6,
       "monto_confirmado": 25484.2
@@ -242,22 +242,6 @@
       "ultimo_resultado": "NO CONTESTA",
       "estado": "Pendiente · D1 · Ronda 4",
       "_conv": "conv_8601masxg08pfss8f16fkex104y3"
-    },
-    {
-      "pedido_id": "—",
-      "cliente": "—",
-      "celular": "+51980250803",
-      "producto": "—",
-      "monto_texto": "—",
-      "fecha_entrega": "—",
-      "courier": "",
-      "envio_texto": "",
-      "ciclo": "D2/X9",
-      "proximo": "D2 · Ronda 7",
-      "ultima_llamada": "26/12/2026 3:43:55 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D2 · Ronda 7",
-      "_conv": "conv_0501mat1gdbvf60vtxc6rzz2seqy"
     },
     {
       "pedido_id": "—",
@@ -446,27 +430,27 @@
       "fecha_hora_lima": "26/12/2026 3:43:55 pm",
       "canal": "Teléfono Twilio",
       "source": "twilio",
-      "cliente": "—",
+      "cliente": "Justo",
       "celular": "+51980250803",
       "celular_digits": "51980250803",
       "celular_mask": "+51 980 *** 803",
       "celular_ult4": "0803",
-      "pedido_id": "—",
-      "producto": "—",
-      "monto_num": null,
-      "monto_texto": "—",
+      "pedido_id": "39700",
+      "producto": "un kit de antena con decodificador",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
       "direccion": "—",
       "fecha_entrega": "—",
-      "ciudad": "",
+      "ciudad": "Ayacucho",
       "agencia": "",
-      "tipo_envio": "",
-      "envio_texto": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Ayacucho",
       "acepta_adelanto": null,
-      "resultado": "NO CONTESTA",
+      "resultado": "CANCELADO",
       "es_prueba": false,
-      "duracion_secs": 0,
-      "duracion_texto": "0 s",
-      "resumen": "Sin resumen disponible.",
+      "duracion_secs": 150,
+      "duracion_texto": "2 min 30 s",
+      "resumen": "La agente de Flower Tuani Shop contactó al usuario para confirmar un pedido de un kit de antena con decodificador para Huamanga, con un costo total de S/119 y un adelanto de S/20. El usuario confirmó el pedido, pero expresó su preocupación debido a una estafa anterior con un producto similar y pago adelantado. Insistió en la entrega a domicilio y pagar al recibir el producto.\n\nLa agente explicó que la política de la tienda para envíos a provincia es a través de agencias como Shalom u Olva Courier, requiriendo un adelanto por seguridad. A pesar de la oferta de envío por Olva Courier, el usuario reiteró su exigencia de entrega a domicilio y pago contra entrega, finalizando la llamada.",
       "titulo": "Llamada de confirmación",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
@@ -475,15 +459,66 @@
       "fecha_adelanto_prometida": null,
       "nota": "",
       "nueva_fecha": null,
-      "motivo_cancelacion": null,
-      "terminacion": "",
-      "costo_usd": 0.0,
-      "audio_url": null,
-      "transcripcion": [],
+      "motivo_cancelacion": "Insiste en entrega a domicilio por mala experiencia previa con agencia.",
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.2462,
+      "audio_url": "audio/conv_0501mat1gdbvf60vtxc6rzz2seqy.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 3,
+          "rol": "agente",
+          "texto": "Hola, le saluda Sofía de Flower Tuani Shop. Le llamo para confirmar su pedido de un kit de antena con decodificador para Huamanga, ¿correcto?"
+        },
+        {
+          "segundo": 13,
+          "rol": "cliente",
+          "texto": "¿Cuál, cuál me dice?"
+        },
+        {
+          "segundo": 15,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido de un kit de antena con decodificador para Huamanga, ¿es correcto?"
+        },
+        {
+          "segundo": 22,
+          "rol": "cliente",
+          "texto": "Sí, sí."
+        },
+        {
+          "segundo": 25,
+          "rol": "agente",
+          "texto": "Excelente. Le comento que este kit le permite disfrutar de canales sin mensualidad de cable, hasta cien canales según la señal de su zona, incluidos deportes y novelas, con una imagen cuatro K. El total por el kit de antena con decodificador es de ciento diecinueve soles. El adelanto de este pedido por agencia Shalom es de veinte soles; el saldo de noventa y nueve soles lo abona cuando el pedido llegue a su ciudad. ¿Me confirma la sede Shalom donde recogerá y su número de DNI?"
+        },
+        {
+          "segundo": 59,
+          "rol": "cliente",
+          "texto": "Señorita, escúcheme. Hace un tiempo, hace par de días, casi una semana, me llamaron. Yo encontré en la, en el aviso, propaganda que tiene en las redes, donde la entrega era en domicilio. Yo quisiera de esa manera, porque ya una fecha anterior, ya me hicieron ya una estafa, ¿no? De que era el mismo precio, todo, y mandé el adelanto. Me pidieron cancelar pa que me manden en clave. Y al momento de que me entregaron, me han entregado nada.Una cosa que no sirve para nada, señorita. Por eso no. Si es por Shalom, por esto, por, por entrega, no. Si me entrega en domicilio, sí, gustosamente, llega y cancelo."
+        },
+        {
+          "segundo": 105,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente su preocupación y lamento mucho la mala experiencia que tuvo anteriormente. Por políticas de seguridad de la tienda, en provincia realizamos los envíos a través de agencias de confianza como Shalom u Olva Courier, ya que nos permite asegurar que el producto llegue a su destino de forma correcta. Si usted desea, podemos enviarlo por Olva Courier con un adelanto de veinte soles, y al recoger cancela el restante descontando ese adelanto; yo le confirmaría por WhatsApp la agencia o la entrega de Olva. ¿Estaría bien?"
+        },
+        {
+          "segundo": 141,
+          "rol": "cliente",
+          "texto": "No, no sé si me está o no me está escuchando. Si me, me hace llegar a domicilio, cancelo gustosamente. ¿Ya? Me va a escuchar. Gracias."
+        }
+      ],
       "ciclo_dia": 2,
       "ciclo_x": 9,
-      "courier": "",
-      "categoria": "SIN RESPUESTA"
+      "courier": "Shalom",
+      "categoria": "CANCELADO"
     },
     {
       "id": "conv_8601masxg08pfss8f16fkex104y3",
