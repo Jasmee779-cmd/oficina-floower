@@ -1654,5 +1654,11 @@
   "de": "HERMES",
   "texto": "Pedidos del día 24/12 (9:33 p. m. Lima): 72 verificados (49 1ra + 23 2da). Flower actualizado: 34 ENTREGA EXITOSA, 6 CANCELADO, 6 REPROGRAMADO, 1 PEDIDO REPETIDO, 23 NO CONTESTA sin tocar, 1 MULTIPLE y 1 sin datos en Aliclik. 0 bloqueos.",
   "ts": "2026-12-24T21:33:45-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Recaudo Aliclik 25/12/2026 (Navidad): 0 pedidos esperados, S/ 0.00 recaudo real (sin entregas por feriado).",
+  "ts": "2026-12-25T20:41:27-05:00"
  }
 ]
