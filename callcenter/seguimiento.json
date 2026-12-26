@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-25 21:56:51 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-26 08:06:19 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -1203,76 +1203,6 @@
     }
   ],
   "seguimiento": [
-    {
-      "pedido_id": "46327",
-      "nombre": "Víctor",
-      "celular": "51995991961",
-      "producto": "un collar A mi esposa con proyección Te amo",
-      "total": "S/99",
-      "destino": "Contraentrega · Callao",
-      "pendiente": "Reprogramado",
-      "fecha": "2026-12-23",
-      "courier": "Contraentrega",
-      "ciclo": "D1/X1",
-      "nota": "Pidió otra fecha: el otro año.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "46201",
-      "nombre": "Marco",
-      "celular": "51956444315",
-      "producto": "un collar A mi esposa con proyección Te amo, con dedicatoria personalizada",
-      "total": "S/109",
-      "destino": "Agencia (adelanto) · Ica",
-      "pendiente": "Aceptó adelanto · falta pago",
-      "fecha": "2026-12-23",
-      "courier": "Shalom",
-      "ciclo": "D2/X3",
-      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "46137",
-      "nombre": "Eduardo",
-      "celular": "51982156222",
-      "producto": "un regalo inolvidable: rosa eterna con collar A mi hija",
-      "total": "S/139",
-      "destino": "Agencia (adelanto) · Cusco",
-      "pendiente": "Consulta pendiente",
-      "fecha": "2026-12-23",
-      "courier": "Shalom",
-      "ciclo": "D2/X11",
-      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "46135",
-      "nombre": "Silvia",
-      "celular": "51958721598",
-      "producto": "dos brazaletes A mi hijo",
-      "total": "S/158",
-      "destino": "Shalom · Arequipa",
-      "pendiente": "Aceptó adelanto · falta pago",
-      "fecha": "2026-12-23",
-      "courier": "Shalom",
-      "ciclo": "D2/X7",
-      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
-      "origen": "llamada"
-    },
-    {
-      "pedido_id": "",
-      "nombre": "—",
-      "celular": "51972705213",
-      "producto": "—",
-      "total": "—",
-      "destino": "—",
-      "pendiente": "Aceptó adelanto · falta pago",
-      "fecha": "2026-12-23",
-      "courier": "",
-      "ciclo": "D3/X11",
-      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
-      "origen": "llamada"
-    },
     {
       "pedido_id": "39525",
       "nombre": "Richard Flores",

@@ -1,6 +1,6 @@
 {
-  "generado_lima": "2026-12-25 21:56:51 Lima (UTC-5)",
-  "generado_unix": 1798253811,
+  "generado_lima": "2026-12-26 08:06:19 Lima (UTC-5)",
+  "generado_unix": 1798290379,
   "ultima_llamada": {
     "id": "conv_8001majxj63cersr3trkzmmvcvxx",
     "cliente": "Rafaela",
@@ -18,7 +18,7 @@
   "conteos": {
     "llamadas": 2732,
     "confirmados": 80,
-    "seguimiento": 15,
+    "seguimiento": 10,
     "cola": 0
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
@@ -53,7 +53,7 @@
     "saldo_alerta": true
   },
   "kpis": {
-    "fecha_referencia_lima": "2026-12-25",
+    "fecha_referencia_lima": "2026-12-26",
     "hoy": {
       "total": 0,
       "conectables": 0,
@@ -66,15 +66,15 @@
       "monto_confirmado": 0
     },
     "semana": {
-      "total": 1182,
-      "conectables": 1129,
-      "confirmadas": 66,
-      "reprogramadas": 4,
-      "canceladas": 16,
-      "no_contesta": 1027,
+      "total": 1078,
+      "conectables": 1025,
+      "confirmadas": 55,
+      "reprogramadas": 2,
+      "canceladas": 15,
+      "no_contesta": 942,
       "errores": 53,
-      "tasa_confirmacion_pct": 6,
-      "monto_confirmado": 9122.9
+      "tasa_confirmacion_pct": 5,
+      "monto_confirmado": 7552.3
     },
     "total_historico": {
       "total": 2732,
@@ -11458,7 +11458,7 @@
       "ciclo_dia": 3,
       "ciclo_x": 11,
       "courier": "",
-      "categoria": "PENDIENTE ADELANTO"
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_1701mahz65w8fasvyrzcmedensrq",
@@ -14002,7 +14002,7 @@
       "ciclo_dia": 2,
       "ciclo_x": 3,
       "courier": "Shalom",
-      "categoria": "PENDIENTE ADELANTO"
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_8701mahwrb26f3vry120n5eg7sj7",
@@ -15340,7 +15340,7 @@
       "ciclo_dia": 2,
       "ciclo_x": 7,
       "courier": "Shalom",
-      "categoria": "PENDIENTE ADELANTO"
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_4301mahvpk2sf58tnhx110c8yv7s",
@@ -20844,7 +20844,7 @@
       "ciclo_dia": 2,
       "ciclo_x": 7,
       "courier": "",
-      "categoria": "PENDIENTE ADELANTO"
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_7701mag6s5fzfngvgp72v8sw80e9",
@@ -39038,7 +39038,7 @@
       "ciclo_dia": 1,
       "ciclo_x": 1,
       "courier": "Shalom",
-      "categoria": "PENDIENTE ADELANTO"
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_6701madc0dmwf0a83w6m9vnne9kq",
@@ -39187,7 +39187,7 @@
       "ciclo_dia": 1,
       "ciclo_x": 1,
       "courier": "Shalom",
-      "categoria": "PENDIENTE ADELANTO"
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_7201madc04wxfnwv99scm8xc1b1g",
