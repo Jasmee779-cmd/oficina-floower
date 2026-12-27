@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-27 14:53:23 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-27 15:04:53 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -1218,6 +1218,20 @@
     }
   ],
   "seguimiento": [
+    {
+      "pedido_id": "46472",
+      "nombre": "Pascual",
+      "celular": "51933412130",
+      "producto": "un regalo especial: rosa eterna con collar A mi hija",
+      "total": "S/149",
+      "destino": "Contraentrega · Lima",
+      "pendiente": "Consulta pendiente",
+      "fecha": "2026-12-27",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X2",
+      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "46466",
       "nombre": "Flora",
