@@ -1,6 +1,6 @@
 {
-  "generado_lima": "2026-12-27 13:06:34 Lima (UTC-5)",
-  "generado_unix": 1798394794,
+  "generado_lima": "2026-12-27 13:17:40 Lima (UTC-5)",
+  "generado_unix": 1798395460,
   "ultima_llamada": {
     "id": "conv_3601matj6eapf9f82mqfzfcbrmmp",
     "cliente": "Mell",
@@ -46,9 +46,9 @@
   "twilio": {
     "numero_salida": "+51 928 416 727",
     "saldo_usd": 13.22,
-    "saldo_nota": "En vivo desde Twilio · saldo al 27/12/2026 1:06 p. m. Lima",
+    "saldo_nota": "En vivo desde Twilio · saldo al 27/12/2026 1:17 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-27 13:06:10 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-27 13:17:17 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
