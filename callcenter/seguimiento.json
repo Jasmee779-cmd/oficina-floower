@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-27 14:36:25 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-27 14:53:23 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -1218,6 +1218,34 @@
     }
   ],
   "seguimiento": [
+    {
+      "pedido_id": "46466",
+      "nombre": "Flora",
+      "celular": "51940959125",
+      "producto": "un brazalete Pixiu Premium de la riqueza y protección",
+      "total": "S/99",
+      "destino": "Shalom · Huancayo",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-27",
+      "courier": "Shalom",
+      "ciclo": "D1/X2",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46464",
+      "nombre": "Augusto",
+      "celular": "51947000840",
+      "producto": "un brazalete Pixiu Premium de la riqueza y protección",
+      "total": "S/99",
+      "destino": "Shalom · Chiclayo",
+      "pendiente": "Consulta pendiente",
+      "fecha": "2026-12-27",
+      "courier": "Shalom",
+      "ciclo": "D1/X1",
+      "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "46459",
       "nombre": "Edgar",

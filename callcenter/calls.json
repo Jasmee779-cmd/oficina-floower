@@ -1,25 +1,25 @@
 {
-  "generado_lima": "2026-12-27 14:36:25 Lima (UTC-5)",
-  "generado_unix": 1798400185,
+  "generado_lima": "2026-12-27 14:53:23 Lima (UTC-5)",
+  "generado_unix": 1798401203,
   "ultima_llamada": {
-    "id": "conv_8601mawg0jgtepv8mbvm6rj51sa3",
-    "cliente": "Armando",
-    "pedido_id": "39718",
-    "fecha_hora_lima": "27/12/2026 2:35:43 pm",
-    "texto": "27/12/2026 2:35:43 pm Lima"
+    "id": "conv_7801mawgzmvhf99tp11gsearm83f",
+    "cliente": "Anavely",
+    "pedido_id": "46468",
+    "fecha_hora_lima": "27/12/2026 2:52:32 pm",
+    "texto": "27/12/2026 2:52:32 pm Lima"
   },
   "ultima_ronda": {
     "fecha": "27/12/2026",
     "inicio_lima": "1:53:26 pm",
-    "fin_lima": "2:35:43 pm",
-    "llamadas": 55,
-    "texto": "27/12/2026 1:53–2:35 pm Lima · 55 llamadas"
+    "fin_lima": "2:52:32 pm",
+    "llamadas": 66,
+    "texto": "27/12/2026 1:53–2:52 pm Lima · 66 llamadas"
   },
   "conteos": {
-    "llamadas": 2960,
+    "llamadas": 2971,
     "confirmados": 81,
-    "seguimiento": 15,
-    "cola": 39
+    "seguimiento": 17,
+    "cola": 44
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
   "agente": {
@@ -45,47 +45,47 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 11.24,
-    "saldo_nota": "En vivo desde Twilio · saldo al 27/12/2026 2:35 p. m. Lima",
+    "saldo_usd": 10.27,
+    "saldo_nota": "En vivo desde Twilio · saldo al 27/12/2026 2:52 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-27 14:35:41 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-27 14:52:46 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-27",
     "hoy": {
-      "total": 55,
-      "conectables": 55,
-      "confirmadas": 0,
+      "total": 66,
+      "conectables": 66,
+      "confirmadas": 1,
       "reprogramadas": 0,
       "canceladas": 2,
-      "no_contesta": 51,
+      "no_contesta": 60,
       "errores": 0,
-      "tasa_confirmacion_pct": 0,
-      "monto_confirmado": 0
+      "tasa_confirmacion_pct": 2,
+      "monto_confirmado": 99.0
     },
     "semana": {
-      "total": 1106,
-      "conectables": 1041,
-      "confirmadas": 49,
+      "total": 1117,
+      "conectables": 1052,
+      "confirmadas": 50,
       "reprogramadas": 2,
       "canceladas": 17,
-      "no_contesta": 961,
+      "no_contesta": 970,
       "errores": 65,
       "tasa_confirmacion_pct": 5,
-      "monto_confirmado": 7128.0
+      "monto_confirmado": 7227.0
     },
     "total_historico": {
-      "total": 2960,
-      "conectables": 2774,
-      "confirmadas": 168,
+      "total": 2971,
+      "conectables": 2785,
+      "confirmadas": 169,
       "reprogramadas": 23,
       "canceladas": 40,
-      "no_contesta": 2473,
+      "no_contesta": 2482,
       "errores": 186,
       "tasa_confirmacion_pct": 6,
-      "monto_confirmado": 26091.2
+      "monto_confirmado": 26190.2
     }
   },
   "confirmados_extra": {
@@ -700,12 +700,92 @@
       "fecha_entrega": "—",
       "courier": "Shalom",
       "envio_texto": "Agencia (adelanto) · Huari",
+      "ciclo": "D1/X2",
+      "proximo": "D1 · Ronda 3",
+      "ultima_llamada": "27/12/2026 2:39:17 pm",
+      "ultimo_resultado": "NO CONTESTA",
+      "estado": "Pendiente · D1 · Ronda 3",
+      "_conv": "conv_3301mawg757cee2s5d23gfwez24b"
+    },
+    {
+      "pedido_id": "46462",
+      "cliente": "Alfredo",
+      "celular": "+51921736010",
+      "producto": "un brazalete Pixiu Premium de la riqueza y protección",
+      "monto_texto": "S/99",
+      "fecha_entrega": "—",
+      "courier": "Shalom",
+      "envio_texto": "Agencia (adelanto) · Cusco",
       "ciclo": "D1/X1",
       "proximo": "D1 · Ronda 2",
-      "ultima_llamada": "27/12/2026 2:19:55 pm",
+      "ultima_llamada": "27/12/2026 2:40:07 pm",
       "ultimo_resultado": "NO CONTESTA",
       "estado": "Pendiente · D1 · Ronda 2",
-      "_conv": "conv_6601mawf3yg0fqs8jvfje1cr0gmb"
+      "_conv": "conv_5201mawg8g4te7qsk3tswd1h2em1"
+    },
+    {
+      "pedido_id": "46463",
+      "cliente": "Efraín",
+      "celular": "+51978282296",
+      "producto": "un collar A mi esposa con proyección Te amo",
+      "monto_texto": "S/99",
+      "fecha_entrega": "—",
+      "courier": "Shalom",
+      "envio_texto": "Agencia (adelanto) · Marcona",
+      "ciclo": "D1/X1",
+      "proximo": "D1 · Ronda 2",
+      "ultima_llamada": "27/12/2026 2:41:03 pm",
+      "ultimo_resultado": "NO CONTESTA",
+      "estado": "Pendiente · D1 · Ronda 2",
+      "_conv": "conv_8001mawga9vte9qs762ykz562aw5"
+    },
+    {
+      "pedido_id": "46465",
+      "cliente": "Alexia",
+      "celular": "+51921260895",
+      "producto": "un collar A mi esposa con proyección Te amo, con dedicatoria personalizada, y una pulsera Corazón Infinito A mi hija",
+      "monto_texto": "S/168.40",
+      "fecha_entrega": "—",
+      "courier": "Shalom",
+      "envio_texto": "Agencia (adelanto) · Talara",
+      "ciclo": "D1/X1",
+      "proximo": "D1 · Ronda 2",
+      "ultima_llamada": "27/12/2026 2:45:03 pm",
+      "ultimo_resultado": "NO CONTESTA",
+      "estado": "Pendiente · D1 · Ronda 2",
+      "_conv": "conv_4001mawghd68fawrqbjehgsnqff1"
+    },
+    {
+      "pedido_id": "46467",
+      "cliente": "Regulo",
+      "celular": "+51986490990",
+      "producto": "un collar Libro Eterno A mi nieta o nieto",
+      "monto_texto": "S/99.90",
+      "fecha_entrega": "mañana lunes 28 de diciembre, de 10 de la mañana a 6 de la tarde",
+      "courier": "Contraentrega",
+      "envio_texto": "Contraentrega · Lima",
+      "ciclo": "D1/X2",
+      "proximo": "D1 · Ronda 3",
+      "ultima_llamada": "27/12/2026 2:51:15 pm",
+      "ultimo_resultado": "NO CONTESTA",
+      "estado": "Pendiente · D1 · Ronda 3",
+      "_conv": "conv_3301mawgx9zjfsk8rde0nzv6qhzm"
+    },
+    {
+      "pedido_id": "46468",
+      "cliente": "Anavely",
+      "celular": "+51987886986",
+      "producto": "un brazalete Pixiu Premium de la riqueza y protección",
+      "monto_texto": "S/99",
+      "fecha_entrega": "—",
+      "courier": "Shalom",
+      "envio_texto": "Agencia (adelanto) · Saposoa",
+      "ciclo": "D1/X2",
+      "proximo": "D1 · Ronda 3",
+      "ultima_llamada": "27/12/2026 2:52:32 pm",
+      "ultimo_resultado": "NO CONTESTA",
+      "estado": "Pendiente · D1 · Ronda 3",
+      "_conv": "conv_7801mawgzmvhf99tp11gsearm83f"
     },
     {
       "pedido_id": "—",
@@ -725,6 +805,1027 @@
     }
   ],
   "llamadas": [
+    {
+      "id": "conv_7801mawgzmvhf99tp11gsearm83f",
+      "fecha_unix": 1798401152,
+      "fecha_iso": "2026-12-27",
+      "fecha_corta": "27/12/2026",
+      "hora_lima": "2:52:32 pm",
+      "fecha_hora_lima": "27/12/2026 2:52:32 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Anavely",
+      "celular": "+51987886986",
+      "celular_digits": "51987886986",
+      "celular_mask": "+51 987 *** 986",
+      "celular_ult4": "6986",
+      "pedido_id": "46468",
+      "producto": "un brazalete Pixiu Premium de la riqueza y protección",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Saposoa",
+      "agencia": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Saposoa",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 2,
+      "courier": "Shalom",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_6401mawgyeq1exvrk26jk28agne0",
+      "fecha_unix": 1798401113,
+      "fecha_iso": "2026-12-27",
+      "fecha_corta": "27/12/2026",
+      "hora_lima": "2:51:53 pm",
+      "fecha_hora_lima": "27/12/2026 2:51:53 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Anavely",
+      "celular": "+51987886986",
+      "celular_digits": "51987886986",
+      "celular_mask": "+51 987 *** 986",
+      "celular_ult4": "6986",
+      "pedido_id": "46468",
+      "producto": "un brazalete Pixiu Premium de la riqueza y protección",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Saposoa",
+      "agencia": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Saposoa",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 1,
+      "courier": "Shalom",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_3301mawgx9zjfsk8rde0nzv6qhzm",
+      "fecha_unix": 1798401075,
+      "fecha_iso": "2026-12-27",
+      "fecha_corta": "27/12/2026",
+      "hora_lima": "2:51:15 pm",
+      "fecha_hora_lima": "27/12/2026 2:51:15 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Regulo",
+      "celular": "+51986490990",
+      "celular_digits": "51986490990",
+      "celular_mask": "+51 986 *** 990",
+      "celular_ult4": "0990",
+      "pedido_id": "46467",
+      "producto": "un collar Libro Eterno A mi nieta o nieto",
+      "monto_num": 99.9,
+      "monto_texto": "S/99.90",
+      "direccion": "Flores de Naranjal, manzana A, lote 9, San Martín de Porres",
+      "fecha_entrega": "mañana lunes 28 de diciembre, de 10 de la mañana a 6 de la tarde",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 2,
+      "courier": "Contraentrega",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_0201mawgw33zfayvjpy188hjc56f",
+      "fecha_unix": 1798401035,
+      "fecha_iso": "2026-12-27",
+      "fecha_corta": "27/12/2026",
+      "hora_lima": "2:50:35 pm",
+      "fecha_hora_lima": "27/12/2026 2:50:35 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Regulo",
+      "celular": "+51986490990",
+      "celular_digits": "51986490990",
+      "celular_mask": "+51 986 *** 990",
+      "celular_ult4": "0990",
+      "pedido_id": "46467",
+      "producto": "un collar Libro Eterno A mi nieta o nieto",
+      "monto_num": 99.9,
+      "monto_texto": "S/99.90",
+      "direccion": "Flores de Naranjal, manzana A, lote 9, San Martín de Porres",
+      "fecha_entrega": "mañana lunes 28 de diciembre, de 10 de la mañana a 6 de la tarde",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 1,
+      "courier": "Contraentrega",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_6501mawgmmpqfewavagm23298wxj",
+      "fecha_unix": 1798400801,
+      "fecha_iso": "2026-12-27",
+      "fecha_corta": "27/12/2026",
+      "hora_lima": "2:46:41 pm",
+      "fecha_hora_lima": "27/12/2026 2:46:41 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Flora",
+      "celular": "+51940959125",
+      "celular_digits": "51940959125",
+      "celular_mask": "+51 940 *** 125",
+      "celular_ult4": "9125",
+      "pedido_id": "46466",
+      "producto": "un brazalete Pixiu Premium de la riqueza y protección",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Huancayo",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Huancayo",
+      "acepta_adelanto": true,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 209,
+      "duracion_texto": "3 min 29 s",
+      "resumen": "La agente contactó a Flora Mosquera Vilches para confirmar su pedido de un brazalete Pixiu Premium original. Se verificó la dirección de entrega en Plaza Independencia, Pilcomayo, Huancayo, Junín. El envío se realizará por la agencia Shalom Pilcomayo, con un adelanto de 20 soles y el saldo restante de 99 soles al recibir el producto. La agente enviará los datos bancarios por WhatsApp para el pago inicial.",
+      "titulo": "Confirmación Pedido Brazalete",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.4515,
+      "audio_url": "audio/conv_6501mawgmmpqfewavagm23298wxj.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 0,
+          "rol": "cliente",
+          "texto": "Aló, buenas tardes."
+        },
+        {
+          "segundo": 3,
+          "rol": "agente",
+          "texto": "Buenas tardes. Le..."
+        },
+        {
+          "segundo": 4,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 5,
+          "rol": "agente",
+          "texto": "¿Hola? Le llamo para confirmar su..."
+        },
+        {
+          "segundo": 7,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 8,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido del brazalete Pixiu Premium, ¿correcto?"
+        },
+        {
+          "segundo": 16,
+          "rol": "cliente",
+          "texto": "Sí, señorita, pero que sea la original."
+        },
+        {
+          "segundo": 19,
+          "rol": "agente",
+          "texto": "Es el brazalete Pixiu Premium..."
+        },
+        {
+          "segundo": 20,
+          "rol": "cliente",
+          "texto": "Oca."
+        },
+        {
+          "segundo": 22,
+          "rol": "agente",
+          "texto": "¿En qué ciudad y distrito se encuentra?"
+        },
+        {
+          "segundo": 23,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 23,
+          "rol": "cliente",
+          "texto": "Ahí está en Pico Mayo."
+        },
+        {
+          "segundo": 29,
+          "rol": "agente",
+          "texto": "¿En qué ciudad y distrito se encuentra? Me comentó Pilcomayo, ¿es en Huancayo, Junín?"
+        },
+        {
+          "segundo": 34,
+          "rol": "cliente",
+          "texto": "Pilcomayo pertenece a Huancayo."
+        },
+        {
+          "segundo": 37,
+          "rol": "agente",
+          "texto": "Entiendo,..."
+        },
+        {
+          "segundo": 38,
+          "rol": "cliente",
+          "texto": "Mhm. Departamento Junín."
+        },
+        {
+          "segundo": 41,
+          "rol": "agente",
+          "texto": "Perfecto, muchas gracias por la..."
+        },
+        {
+          "segundo": 43,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 45,
+          "rol": "agente",
+          "texto": "Como su pedido es para provincia, lo enviamos por la agencia Shalom con un adelanto de veinte soles. Cuando llegue a..."
+        },
+        {
+          "segundo": 45,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 45,
+          "rol": "cliente",
+          "texto": "Pero Shalom Pircomayo, por favor. Shalom Pircomayo."
+        },
+        {
+          "segundo": 57,
+          "rol": "agente",
+          "texto": "Entiendo, le..."
+        },
+        {
+          "segundo": 58,
+          "rol": "cliente",
+          "texto": "En ahí, ahí cerca de mi casa hay una agencia que, que llama Pilcomayo."
+        },
+        {
+          "segundo": 64,
+          "rol": "agente",
+          "texto": "Comprendo..."
+        },
+        {
+          "segundo": 64,
+          "rol": "cliente",
+          "texto": "Está bien."
+        },
+        {
+          "segundo": 66,
+          "rol": "agente",
+          "texto": "Entiendo. Como su..."
+        },
+        {
+          "segundo": 66,
+          "rol": "cliente",
+          "texto": "Mhm. Le escucho."
+        },
+        {
+          "segundo": 72,
+          "rol": "agente",
+          "texto": "Como su pedido es para provincia, se lo enviamos por la agencia Shalom, con un adelanto de veinte soles. Cuando llegue a destino, cancela..."
+        },
+        {
+          "segundo": 78,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 78,
+          "rol": "cliente",
+          "texto": "Yeah."
+        },
+        {
+          "segundo": 82,
+          "rol": "agente",
+          "texto": "Cuando llegue a destino,..."
+        },
+        {
+          "segundo": 83,
+          "rol": "cliente",
+          "texto": "Cuando llegue al destino, yo le cancelo, le envío todo, señorita. ¿Está okey?"
+        },
+        {
+          "segundo": 88,
+          "rol": "agente",
+          "texto": "Exacto, cuando llegue a destino cancela el saldo restante. Para gestionar su envío, ¿me indica su nombre, por favor?"
+        },
+        {
+          "segundo": 90,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 90,
+          "rol": "cliente",
+          "texto": "Flora Mosquera Vilches."
+        },
+        {
+          "segundo": 99,
+          "rol": "agente",
+          "texto": "Muchas gracias, Flora. ¿Me confirma si los datos de entrega son correctos? La dirección es en Pilcomayo, Huancayo, Junín. ¿Me indica una referencia..."
+        },
+        {
+          "segundo": 102,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 102,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 110,
+          "rol": "agente",
+          "texto": "¿Me indica una referencia..."
+        },
+        {
+          "segundo": 111,
+          "rol": "cliente",
+          "texto": "Proa, Independencia, Fricomayo, cerca de las residencias Altos del Valle."
+        },
+        {
+          "segundo": 117,
+          "rol": "agente",
+          "texto": "Entendido..."
+        },
+        {
+          "segundo": 118,
+          "rol": "cliente",
+          "texto": "Residencias Altos del Valle, sí."
+        },
+        {
+          "segundo": 121,
+          "rol": "agente",
+          "texto": "Muchas gracias. Entonces queda en Independencia, Pilcomayo, Huancayo, Junín,..."
+        },
+        {
+          "segundo": 123,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 123,
+          "rol": "cliente",
+          "texto": "Ya. Sí."
+        },
+        {
+          "segundo": 128,
+          "rol": "agente",
+          "texto": "¿Me confirma si los datos de entrega son correctos? La dirección es en Independencia, Pilcomayo, Huancayo, Junín, referencia cerca a..."
+        },
+        {
+          "segundo": 135,
+          "rol": "cliente",
+          "texto": "Sí, Plaza Independencia, Pilcomayo. Plaza."
+        },
+        {
+          "segundo": 140,
+          "rol": "agente",
+          "texto": "Entendido, entonces queda en la Plaza Independencia, en Pilcomayo, Huancayo, Junín. ¿Es..."
+        },
+        {
+          "segundo": 146,
+          "rol": "cliente",
+          "texto": "Sí, Huancayo."
+        },
+        {
+          "segundo": 148,
+          "rol": "agente",
+          "texto": "¿Es correcto?"
+        },
+        {
+          "segundo": 151,
+          "rol": "cliente",
+          "texto": "Sí, señorita."
+        },
+        {
+          "segundo": 153,
+          "rol": "agente",
+          "texto": "Perfecto. Es un brazalete Pixiu Premium de la riqueza y protección. El total es de noventa y..."
+        },
+        {
+          "segundo": 158,
+          "rol": "cliente",
+          "texto": "Na--"
+        },
+        {
+          "segundo": 160,
+          "rol": "agente",
+          "texto": "El total es de noventa y..."
+        },
+        {
+          "segundo": 161,
+          "rol": "cliente",
+          "texto": "Nueve."
+        },
+        {
+          "segundo": 162,
+          "rol": "agente",
+          "texto": "Exacto,..."
+        },
+        {
+          "segundo": 163,
+          "rol": "cliente",
+          "texto": "Sí, más un regalo que dijo que iba a enviar."
+        },
+        {
+          "segundo": 167,
+          "rol": "agente",
+          "texto": "Como le comentaba, el total es de noventa y nueve soles. Le escribiré a su WhatsApp para enviarle los números de cuenta, para que pueda realizar su adelanto. Que tenga un excelente día."
+        },
+        {
+          "segundo": 177,
+          "rol": "cliente",
+          "texto": "Ya. ¿Cuánto de adelanto?"
+        },
+        {
+          "segundo": 180,
+          "rol": "agente",
+          "texto": "El adelanto es de veinte soles. Le escribiré a su WhatsApp para enviarle los números de cuenta,..."
+        },
+        {
+          "segundo": 185,
+          "rol": "cliente",
+          "texto": "Pero descuentan cuando me entregan, ¿no?"
+        },
+        {
+          "segundo": 188,
+          "rol": "agente",
+          "texto": "Así es, al recoger cancela el saldo restante descontando el adelanto. Le escribiré a su WhatsApp para enviarle los números de cuenta, para que pueda realizar su adelanto. Que tenga un..."
+        },
+        {
+          "segundo": 194,
+          "rol": "cliente",
+          "texto": "Okey."
+        },
+        {
+          "segundo": 194,
+          "rol": "cliente",
+          "texto": "Ya. Ya, señorita, gracias."
+        },
+        {
+          "segundo": 202,
+          "rol": "agente",
+          "texto": "Muchas gracias, Flora. Que tenga un excelente día..."
+        },
+        {
+          "segundo": 204,
+          "rol": "cliente",
+          "texto": "Ya, igual mañana. Mmm, ¿okey?"
+        },
+        {
+          "segundo": 208,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 209,
+          "rol": "sistema",
+          "texto": "[end_call: La llamada ha finalizado y el cliente se ha despedido.]"
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 2,
+      "courier": "Shalom",
+      "categoria": "PENDIENTE ADELANTO"
+    },
+    {
+      "id": "conv_6801mawgkcwsekwvvx7bd9w44cxv",
+      "fecha_unix": 1798400750,
+      "fecha_iso": "2026-12-27",
+      "fecha_corta": "27/12/2026",
+      "hora_lima": "2:45:50 pm",
+      "fecha_hora_lima": "27/12/2026 2:45:50 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Flora",
+      "celular": "+51940959125",
+      "celular_digits": "51940959125",
+      "celular_mask": "+51 940 *** 125",
+      "celular_ult4": "9125",
+      "pedido_id": "46466",
+      "producto": "un brazalete Pixiu Premium de la riqueza y protección",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Huancayo",
+      "agencia": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Huancayo",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 1,
+      "courier": "Shalom",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_4001mawghd68fawrqbjehgsnqff1",
+      "fecha_unix": 1798400703,
+      "fecha_iso": "2026-12-27",
+      "fecha_corta": "27/12/2026",
+      "hora_lima": "2:45:03 pm",
+      "fecha_hora_lima": "27/12/2026 2:45:03 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Alexia",
+      "celular": "+51921260895",
+      "celular_digits": "51921260895",
+      "celular_mask": "+51 921 *** 895",
+      "celular_ult4": "0895",
+      "pedido_id": "46465",
+      "producto": "un collar A mi esposa con proyección Te amo, con dedicatoria personalizada, y una pulsera Corazón Infinito A mi hija",
+      "monto_num": 168.4,
+      "monto_texto": "S/168.40",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Talara",
+      "agencia": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Talara",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 30,
+      "duracion_texto": "30 s",
+      "resumen": "Sin transcripción ni audio útil (llamada no conectada o sin respuesta).",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0401,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 1,
+      "courier": "Shalom",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_2501mawgbx9cftarnf6vaame2zhe",
+      "fecha_unix": 1798400523,
+      "fecha_iso": "2026-12-27",
+      "fecha_corta": "27/12/2026",
+      "hora_lima": "2:42:03 pm",
+      "fecha_hora_lima": "27/12/2026 2:42:03 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Augusto",
+      "celular": "+51947000840",
+      "celular_digits": "51947000840",
+      "celular_mask": "+51 947 *** 840",
+      "celular_ult4": "0840",
+      "pedido_id": "46464",
+      "producto": "un brazalete Pixiu Premium de la riqueza y protección",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Chiclayo",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Chiclayo",
+      "acepta_adelanto": null,
+      "resultado": "CONSULTA PENDIENTE",
+      "es_prueba": false,
+      "duracion_secs": 135,
+      "duracion_texto": "2 min 15 s",
+      "resumen": "El agente contactó al usuario para confirmar un pedido de un brazalete Pixiu Premium para Chiclayo. Se explicó que el pago sería un adelanto de veinte soles para el envío por agencia Shalom y el saldo restante de setenta y nueve soles al recoger el producto, cuyo costo total es de noventa y nueve soles. El usuario mostró confusión sobre el desglose del pago y el costo total con envío. Finalmente, el usuario solicitó dejar el pedido en espera, ya que desea adquirir dos unidades adicionales y su esposa está de viaje. El agente acordó coordinar los detalles por WhatsApp.",
+      "titulo": "Pedido Brazalete Pixiu",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.2131,
+      "audio_url": "audio/conv_2501mawgbx9cftarnf6vaame2zhe.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 3,
+          "rol": "cliente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 6,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 8,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 9,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido de el brazalete Pixiu Premium para Chiclayo, ¿correcto?"
+        },
+        {
+          "segundo": 17,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 19,
+          "rol": "agente",
+          "texto": "Perfecto. Es un brazalete Pixiu Premium de la riqueza y protección. Como se encuentra en Chiclayo, el envío se realiza por agencia Shalom con un adelanto de veinte soles; cuando llegue a destino cancela el saldo restante. ¿Estaría bien?"
+        },
+        {
+          "segundo": 37,
+          "rol": "cliente",
+          "texto": "Entonces, pagaaa, eh, ¿cómo se llama? Por enviar."
+        },
+        {
+          "segundo": 42,
+          "rol": "agente",
+          "texto": "El envío se realiza por la..."
+        },
+        {
+          "segundo": 44,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 46,
+          "rol": "agente",
+          "texto": "El envío..."
+        },
+        {
+          "segundo": 46,
+          "rol": "cliente",
+          "texto": "No, sí. O sea, ¿cuánto sale en total?"
+        },
+        {
+          "segundo": 50,
+          "rol": "agente",
+          "texto": "El monto total es de noventa y nueve soles. Ese monto corresponde a una unidad del brazalete Pixiu Premium. ¿Desea llevar solo una unidad por ese precio?"
+        },
+        {
+          "segundo": 61,
+          "rol": "cliente",
+          "texto": "Sí, pero, eh, ¿ahí está incluido también el, el, el envío?"
+        },
+        {
+          "segundo": 66,
+          "rol": "agente",
+          "texto": "El monto de noventa y nueve soles es por el brazalete. El adelanto de veinte soles es para gestionar el envío por la agencia Shalom, y cuando llegue a destino cancela..."
+        },
+        {
+          "segundo": 75,
+          "rol": "cliente",
+          "texto": "O sea, ¿cuánto faltaría cancelar?"
+        },
+        {
+          "segundo": 80,
+          "rol": "agente",
+          "texto": "Al recoger en la agencia, cancela el saldo restante de setenta y nueve soles. ¿Está de acuerdo con ello?"
+        },
+        {
+          "segundo": 88,
+          "rol": "cliente",
+          "texto": "El total saldría como en-- ¿y todo cuánto me dice?"
+        },
+        {
+          "segundo": 93,
+          "rol": "agente",
+          "texto": "El monto total del brazalete es de noventa y nueve soles. Usted realiza un..."
+        },
+        {
+          "segundo": 97,
+          "rol": "cliente",
+          "texto": "Con envíe."
+        },
+        {
+          "segundo": 99,
+          "rol": "agente",
+          "texto": "El monto total del producto es noventa y nueve soles. Usted realiza un adelanto de veinte soles para el envío y, cuando el pedido llegue a destino, cancela los setenta y nueve soles restantes. ¿Está de acuerdo con ello?"
+        },
+        {
+          "segundo": 115,
+          "rol": "cliente",
+          "texto": "Mire, ve, señ-- dé-déjelo en stand-by. Yo vo'a, vo'a querer dos más, sino que mi señora está de viaje. Le he dicho que espere. Yo después le confirmo, por favor, ¿okey?"
+        },
+        {
+          "segundo": 125,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente. Le escribiré por WhatsApp para coordinar los detalles. Que tenga un..."
+        },
+        {
+          "segundo": 127,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 127,
+          "rol": "cliente",
+          "texto": "Ya, ya, yo-- ya, gracias."
+        },
+        {
+          "segundo": 134,
+          "rol": "agente",
+          "texto": "Que..."
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 1,
+      "courier": "Shalom",
+      "categoria": "CONSULTA PENDIENTE"
+    },
+    {
+      "id": "conv_8001mawga9vte9qs762ykz562aw5",
+      "fecha_unix": 1798400463,
+      "fecha_iso": "2026-12-27",
+      "fecha_corta": "27/12/2026",
+      "hora_lima": "2:41:03 pm",
+      "fecha_hora_lima": "27/12/2026 2:41:03 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Efraín",
+      "celular": "+51978282296",
+      "celular_digits": "51978282296",
+      "celular_mask": "+51 978 *** 296",
+      "celular_ult4": "2296",
+      "pedido_id": "46463",
+      "producto": "un collar A mi esposa con proyección Te amo",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Marcona",
+      "agencia": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Marcona",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 16,
+      "duracion_texto": "16 s",
+      "resumen": "Sin transcripción ni audio útil (llamada no conectada o sin respuesta).",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0209,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 1,
+      "courier": "Shalom",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_5201mawg8g4te7qsk3tswd1h2em1",
+      "fecha_unix": 1798400407,
+      "fecha_iso": "2026-12-27",
+      "fecha_corta": "27/12/2026",
+      "hora_lima": "2:40:07 pm",
+      "fecha_hora_lima": "27/12/2026 2:40:07 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Alfredo",
+      "celular": "+51921736010",
+      "celular_digits": "51921736010",
+      "celular_mask": "+51 921 *** 010",
+      "celular_ult4": "6010",
+      "pedido_id": "46462",
+      "producto": "un brazalete Pixiu Premium de la riqueza y protección",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Cusco",
+      "agencia": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Cusco",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 30,
+      "duracion_texto": "30 s",
+      "resumen": "Sin transcripción ni audio útil (llamada no conectada o sin respuesta).",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0401,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 1,
+      "courier": "Shalom",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_3301mawg757cee2s5d23gfwez24b",
+      "fecha_unix": 1798400357,
+      "fecha_iso": "2026-12-27",
+      "fecha_corta": "27/12/2026",
+      "hora_lima": "2:39:17 pm",
+      "fecha_hora_lima": "27/12/2026 2:39:17 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Antonio",
+      "celular": "+51926192012",
+      "celular_digits": "51926192012",
+      "celular_mask": "+51 926 *** 012",
+      "celular_ult4": "2012",
+      "pedido_id": "46461",
+      "producto": "dos brazaletes Pixiu Premium de la riqueza y protección",
+      "monto_num": 149.0,
+      "monto_texto": "S/149",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Huari",
+      "agencia": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Huari",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 12,
+      "duracion_texto": "12 s",
+      "resumen": "La conversación inicia con una llamada del agente. El agente contacta al usuario para confirmar un pedido específico. El pedido consiste en dos brazaletes Pixiu Premium. La confirmación es para un destinatario llamado Huari.",
+      "titulo": "Confirmación pedido Pixiu",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.019,
+      "audio_url": "audio/conv_3301mawg757cee2s5d23gfwez24b.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 0,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 2,
+          "rol": "agente",
+          "texto": "Hola, le llamo para confirmar su pedido de los dos brazaletes Pixiu Premium para Huari, ¿correcto?"
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 2,
+      "courier": "Shalom",
+      "categoria": "SIN RESPUESTA"
+    },
     {
       "id": "conv_8601mawg0jgtepv8mbvm6rj51sa3",
       "fecha_unix": 1798400143,
@@ -755,7 +1856,7 @@
       "duracion_secs": 4,
       "duracion_texto": "4 s",
       "resumen": "El agente inició la conversación con un saludo, esperando una respuesta del usuario.",
-      "titulo": "Llamada de confirmación",
+      "titulo": "Inicio de Conversación",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
