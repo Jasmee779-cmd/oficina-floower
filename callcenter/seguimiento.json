@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-27 15:06:37 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-27 15:22:20 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -1218,6 +1218,20 @@
     }
   ],
   "seguimiento": [
+    {
+      "pedido_id": "46473",
+      "nombre": "María Lucrecia",
+      "celular": "51967797308",
+      "producto": "un anillo Feng Shui Pixiu de la riqueza",
+      "total": "S/89",
+      "destino": "Shalom · Piura",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-27",
+      "courier": "Shalom",
+      "ciclo": "D1/X2",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante. Promete pagar: en cuanto le lleguen los datos.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "46472",
       "nombre": "Pascual",
