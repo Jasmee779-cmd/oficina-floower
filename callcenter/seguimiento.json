@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-27 16:57:01 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-27 17:14:59 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -29,6 +29,21 @@
       "fecha": "2026-12-27",
       "courier": "Contraentrega",
       "ciclo": "D2/X7",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "39728",
+      "nombre": "Emilio",
+      "celular": "51995603592",
+      "producto": "un kit de antena con decodificador",
+      "total": "S/119",
+      "destino": "Avenida Buena Vista 400, departamento E 102, San Borja",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-27",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X5",
       "nota": "Confirmó contraentrega por llamada de Sofía.",
       "origen": "llamada"
     },
