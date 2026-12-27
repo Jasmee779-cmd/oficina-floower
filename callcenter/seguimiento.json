@@ -1,7 +1,22 @@
 {
-  "actualizado_lima": "2026-12-27 15:46:51 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-27 15:57:39 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
+    {
+      "pedido_id": "39734",
+      "nombre": "Carolina",
+      "celular": "51932656655",
+      "producto": "2 kits de antena con decodificador",
+      "total": "S/200",
+      "destino": "Jirón Cápac Yupanqui 1545, Lince",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-27",
+      "courier": "Contraentrega",
+      "ciclo": "D2/X7",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "39717",
       "nombre": "Luis",
@@ -1286,6 +1301,20 @@
       "courier": "Shalom",
       "ciclo": "D1/X1",
       "nota": "Contestó sin cerrar; revisar resumen de la llamada.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46455",
+      "nombre": "Alfert",
+      "celular": "51940194496",
+      "producto": "un collar A mi esposa con proyección Te amo",
+      "total": "S/99",
+      "destino": "Shalom · Iquitos",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-27",
+      "courier": "Shalom",
+      "ciclo": "D1/X2",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
       "origen": "llamada"
     },
     {

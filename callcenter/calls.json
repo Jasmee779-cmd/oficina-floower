@@ -1,25 +1,25 @@
 {
-  "generado_lima": "2026-12-27 15:46:51 Lima (UTC-5)",
-  "generado_unix": 1798404411,
+  "generado_lima": "2026-12-27 15:57:39 Lima (UTC-5)",
+  "generado_unix": 1798405059,
   "ultima_llamada": {
-    "id": "conv_3601mawm1w70e3a8q09znvp3aq1r",
-    "cliente": "Michael Ángel",
-    "pedido_id": "46453",
-    "fecha_hora_lima": "27/12/2026 3:46:10 pm",
-    "texto": "27/12/2026 3:46:10 pm Lima"
+    "id": "conv_8201mawmnqh3epmvm312z1f013y1",
+    "cliente": "—",
+    "pedido_id": "—",
+    "fecha_hora_lima": "27/12/2026 3:57:11 pm",
+    "texto": "27/12/2026 3:57:11 pm Lima"
   },
   "ultima_ronda": {
     "fecha": "27/12/2026",
     "inicio_lima": "1:53:26 pm",
-    "fin_lima": "3:46:10 pm",
-    "llamadas": 121,
-    "texto": "27/12/2026 1:53–3:46 pm Lima · 121 llamadas"
+    "fin_lima": "3:57:11 pm",
+    "llamadas": 129,
+    "texto": "27/12/2026 1:53–3:57 pm Lima · 129 llamadas"
   },
   "conteos": {
-    "llamadas": 3026,
-    "confirmados": 81,
-    "seguimiento": 20,
-    "cola": 52
+    "llamadas": 3034,
+    "confirmados": 82,
+    "seguimiento": 21,
+    "cola": 50
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
   "agente": {
@@ -45,47 +45,47 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 7.69,
-    "saldo_nota": "En vivo desde Twilio · saldo al 27/12/2026 3:46 p. m. Lima",
+    "saldo_usd": 7.19,
+    "saldo_nota": "En vivo desde Twilio · saldo al 27/12/2026 3:57 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-27 15:46:21 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-27 15:57:08 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-27",
     "hoy": {
-      "total": 121,
-      "conectables": 121,
-      "confirmadas": 3,
+      "total": 129,
+      "conectables": 129,
+      "confirmadas": 5,
       "reprogramadas": 0,
       "canceladas": 2,
-      "no_contesta": 112,
+      "no_contesta": 118,
       "errores": 0,
-      "tasa_confirmacion_pct": 2,
-      "monto_confirmado": 188.0
+      "tasa_confirmacion_pct": 4,
+      "monto_confirmado": 487.0
     },
     "semana": {
-      "total": 1172,
-      "conectables": 1107,
-      "confirmadas": 52,
+      "total": 1180,
+      "conectables": 1115,
+      "confirmadas": 54,
       "reprogramadas": 2,
       "canceladas": 17,
-      "no_contesta": 1022,
+      "no_contesta": 1028,
       "errores": 65,
       "tasa_confirmacion_pct": 5,
-      "monto_confirmado": 7316.0
+      "monto_confirmado": 7615.0
     },
     "total_historico": {
-      "total": 3026,
-      "conectables": 2840,
-      "confirmadas": 171,
+      "total": 3034,
+      "conectables": 2848,
+      "confirmadas": 173,
       "reprogramadas": 23,
       "canceladas": 40,
-      "no_contesta": 2534,
+      "no_contesta": 2540,
       "errores": 186,
       "tasa_confirmacion_pct": 6,
-      "monto_confirmado": 26279.2
+      "monto_confirmado": 26578.2
     }
   },
   "confirmados_extra": {
@@ -404,38 +404,6 @@
       "_conv": "conv_6401mawfh2j0e1dvd3kqsajnvg9x"
     },
     {
-      "pedido_id": "39733",
-      "cliente": "Victoria",
-      "celular": "+51992512232",
-      "producto": "2 Regalos Inolvidables de rosa eterna y collar A mi hija",
-      "monto_texto": "S/199",
-      "fecha_entrega": "—",
-      "courier": "Shalom",
-      "envio_texto": "Agencia (adelanto) · Huaraz",
-      "ciclo": "D1/X1",
-      "proximo": "D1 · Ronda 2",
-      "ultima_llamada": "27/12/2026 2:23:34 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 2",
-      "_conv": "conv_7301mawfa8vwecbr0174j0t4fn0g"
-    },
-    {
-      "pedido_id": "39734",
-      "cliente": "Carolina",
-      "celular": "+51932656655",
-      "producto": "2 kits de antena con decodificador",
-      "monto_texto": "S/200",
-      "fecha_entrega": "el lunes 28 de diciembre",
-      "courier": "Contraentrega",
-      "envio_texto": "Contraentrega · Lima",
-      "ciclo": "D2/X5",
-      "proximo": "D2 · Ronda 3",
-      "ultima_llamada": "27/12/2026 2:22:54 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D2 · Ronda 3",
-      "_conv": "conv_2401mawf8qq9e1ct9nmvs9fb35rn"
-    },
-    {
       "pedido_id": "46435",
       "cliente": "José Luis",
       "celular": "+51981272158",
@@ -572,28 +540,12 @@
       "fecha_entrega": "—",
       "courier": "Shalom",
       "envio_texto": "Agencia (adelanto) · Huaraz",
-      "ciclo": "D1/X3",
-      "proximo": "D1 · Ronda 4",
-      "ultima_llamada": "27/12/2026 3:46:10 pm",
+      "ciclo": "D1/X4",
+      "proximo": "D1 · Ronda 5",
+      "ultima_llamada": "27/12/2026 3:46:49 pm",
       "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 4",
-      "_conv": "conv_3601mawm1w70e3a8q09znvp3aq1r"
-    },
-    {
-      "pedido_id": "46455",
-      "cliente": "Alfert",
-      "celular": "+51940194496",
-      "producto": "un collar A mi esposa con proyección Te amo",
-      "monto_texto": "S/99",
-      "fecha_entrega": "—",
-      "courier": "Shalom",
-      "envio_texto": "Agencia (adelanto) · Iquitos",
-      "ciclo": "D1/X1",
-      "proximo": "D1 · Ronda 2",
-      "ultima_llamada": "27/12/2026 2:13:24 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 2",
-      "_conv": "conv_2601maweqq8xe2h8pg75818pknrd"
+      "estado": "Pendiente · D1 · Ronda 5",
+      "_conv": "conv_9101mawm32adecmakmpq1dr4spgp"
     },
     {
       "pedido_id": "46456",
@@ -604,12 +556,12 @@
       "fecha_entrega": "mañana lunes 28 de diciembre, de 10 de la mañana a 6 de la tarde",
       "courier": "Contraentrega",
       "envio_texto": "Contraentrega · Lima",
-      "ciclo": "D1/X1",
-      "proximo": "D1 · Ronda 2",
-      "ultima_llamada": "27/12/2026 2:14:15 pm",
+      "ciclo": "D1/X3",
+      "proximo": "D1 · Ronda 4",
+      "ultima_llamada": "27/12/2026 3:50:14 pm",
       "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 2",
-      "_conv": "conv_9001mawes3pce1ht86swq4p5vcf5"
+      "estado": "Pendiente · D1 · Ronda 4",
+      "_conv": "conv_0901mawm99x8fywtqwe9jrrf40a8"
     },
     {
       "pedido_id": "46457",
@@ -886,6 +838,22 @@
     {
       "pedido_id": "—",
       "cliente": "—",
+      "celular": "+51992512232",
+      "producto": "—",
+      "monto_texto": "—",
+      "fecha_entrega": "—",
+      "courier": "",
+      "envio_texto": "",
+      "ciclo": "D1/X3",
+      "proximo": "D1 · Ronda 4",
+      "ultima_llamada": "27/12/2026 3:57:11 pm",
+      "ultimo_resultado": "NO CONTESTA",
+      "estado": "Pendiente · D1 · Ronda 4",
+      "_conv": "conv_8201mawmnqh3epmvm312z1f013y1"
+    },
+    {
+      "pedido_id": "—",
+      "cliente": "—",
       "celular": "+51939745284",
       "producto": "—",
       "monto_texto": "—",
@@ -933,6 +901,634 @@
     }
   ],
   "llamadas": [
+    {
+      "id": "conv_8201mawmnqh3epmvm312z1f013y1",
+      "fecha_unix": 1798405031,
+      "fecha_iso": "2026-12-27",
+      "fecha_corta": "27/12/2026",
+      "hora_lima": "3:57:11 pm",
+      "fecha_hora_lima": "27/12/2026 3:57:11 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "—",
+      "celular": "+51992512232",
+      "celular_digits": "51992512232",
+      "celular_mask": "+51 992 *** 232",
+      "celular_ult4": "2232",
+      "pedido_id": "—",
+      "producto": "—",
+      "monto_num": null,
+      "monto_texto": "—",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "",
+      "agencia": "",
+      "tipo_envio": "",
+      "envio_texto": "",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 3,
+      "courier": "",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_1801mawmmf5qezwbzx7jrerh0f2v",
+      "fecha_unix": 1798404980,
+      "fecha_iso": "2026-12-27",
+      "fecha_corta": "27/12/2026",
+      "hora_lima": "3:56:20 pm",
+      "fecha_hora_lima": "27/12/2026 3:56:20 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Victoria",
+      "celular": "+51992512232",
+      "celular_digits": "51992512232",
+      "celular_mask": "+51 992 *** 232",
+      "celular_ult4": "2232",
+      "pedido_id": "39733",
+      "producto": "2 Regalos Inolvidables de rosa eterna y collar A mi hija",
+      "monto_num": 199.0,
+      "monto_texto": "S/199",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Huaraz",
+      "agencia": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Huaraz",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 2,
+      "courier": "Shalom",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_0101mawmga0rfzvrbwy2r44rbhsg",
+      "fecha_unix": 1798404852,
+      "fecha_iso": "2026-12-27",
+      "fecha_corta": "27/12/2026",
+      "hora_lima": "3:54:12 pm",
+      "fecha_hora_lima": "27/12/2026 3:54:12 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Carolina",
+      "celular": "+51932656655",
+      "celular_digits": "51932656655",
+      "celular_mask": "+51 932 *** 655",
+      "celular_ult4": "6655",
+      "pedido_id": "39734",
+      "producto": "2 kits de antena con decodificador",
+      "monto_num": 200.0,
+      "monto_texto": "S/200",
+      "direccion": "Jirón Cápac Yupanqui 1545, Lince",
+      "fecha_entrega": "el lunes 28 de diciembre",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 104,
+      "duracion_texto": "1 min 44 s",
+      "resumen": "La agente llamó para confirmar el pedido de la usuaria, Carolina, de dos kits de antena con decodificador para Lima. Se confirmó que el kit incluye todo lo necesario para canales HD y que el total es de 200 soles, pagaderos contraentrega sin adelanto ni DNI. La entrega es de lunes a sábado, de 10 am a 6 pm, en Jirón Cápac Yupanqui 1545, Lince, frente al hospital Rebagliati. La usuaria solicitó que el motorizado avise una hora antes de llegar, lo cual la agente confirmó que indicaría.",
+      "titulo": "Confirmación Pedido Antena Decodificador",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.1899,
+      "audio_url": "audio/conv_0101mawmga0rfzvrbwy2r44rbhsg.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 4,
+          "rol": "cliente",
+          "texto": "Dígame, ¿qué quiere?"
+        },
+        {
+          "segundo": 6,
+          "rol": "agente",
+          "texto": "Hola, le llamo para confirmar su pedido de los 2 kits de antena con decodificador para Lima, ¿correcto?"
+        },
+        {
+          "segundo": 13,
+          "rol": "cliente",
+          "texto": "Ah, ya. Sí, sí, señorita. Sí."
+        },
+        {
+          "segundo": 16,
+          "rol": "agente",
+          "texto": "Excelente. Le..."
+        },
+        {
+          "segundo": 17,
+          "rol": "cliente",
+          "texto": "Con el decodificador y el-- el decodificador y la antena, el control y los dos cables, ¿no?"
+        },
+        {
+          "segundo": 24,
+          "rol": "agente",
+          "texto": "Así es, el kit incluye todo lo necesario para que disfrute de los canales en alta definición. El total por..."
+        },
+        {
+          "segundo": 26,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 26,
+          "rol": "cliente",
+          "texto": "Ya. Okey, está bien, está bien."
+        },
+        {
+          "segundo": 33,
+          "rol": "agente",
+          "texto": "El total por los 2 kits de antena con decodificador es de doscientos soles. Es pago contraentrega sin adelanto y sin pedir DNI; el motorizado lleva..."
+        },
+        {
+          "segundo": 39,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 39,
+          "rol": "cliente",
+          "texto": "Ya. Está bien."
+        },
+        {
+          "segundo": 45,
+          "rol": "agente",
+          "texto": "Perfecto. ¿Me confirma si los datos de..."
+        },
+        {
+          "segundo": 46,
+          "rol": "cliente",
+          "texto": "¿A-a qué hora va a ir?"
+        },
+        {
+          "segundo": 48,
+          "rol": "agente",
+          "texto": "Las entregas contraentrega en..."
+        },
+        {
+          "segundo": 49,
+          "rol": "cliente",
+          "texto": "Sí, sí es."
+        },
+        {
+          "segundo": 51,
+          "rol": "agente",
+          "texto": "Las entregas contraentrega en Lima son de lunes a sábado, de diez de la mañana a seis de la tarde. ¿Me confirma si los datos de entrega son correctos? La dirección es Jirón Cápac Yupanqui mil quinientos cuarenta y cinco, en Lince, frente al hospital Rebagliati. ¿Es correcto?"
+        },
+        {
+          "segundo": 69,
+          "rol": "cliente",
+          "texto": "Ah, exacto. Correcto."
+        },
+        {
+          "segundo": 72,
+          "rol": "agente",
+          "texto": "Perfecto. Esté pendiente a su celular, el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias, Carolina. Que tenga un..."
+        },
+        {
+          "segundo": 80,
+          "rol": "cliente",
+          "texto": "Ya, y, y-- ya, que me confirme para que él llegue-- me avise una hora antes de llegar a la casa. Que me avise una hora antes de que vaya, para yo poder estar ahí o mi hijo."
+        },
+        {
+          "segundo": 92,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente, le indicaré al motorizado que le avise una hora antes de llegar. Muchas gracias, Carolina. Que tenga un excelente día..."
+        },
+        {
+          "segundo": 94,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 94,
+          "rol": "cliente",
+          "texto": "Ya, está bien. Ya, está bien. Gracias."
+        },
+        {
+          "segundo": 103,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 103,
+          "rol": "sistema",
+          "texto": "[end_call: Cliente se despidió y esperé más de cinco segundos.]"
+        }
+      ],
+      "ciclo_dia": 2,
+      "ciclo_x": 7,
+      "courier": "Contraentrega",
+      "categoria": "CONFIRMADO"
+    },
+    {
+      "id": "conv_8701mawmejyhf2z9h1h6k0xm1wyw",
+      "fecha_unix": 1798404805,
+      "fecha_iso": "2026-12-27",
+      "fecha_corta": "27/12/2026",
+      "hora_lima": "3:53:25 pm",
+      "fecha_hora_lima": "27/12/2026 3:53:25 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Carolina",
+      "celular": "+51932656655",
+      "celular_digits": "51932656655",
+      "celular_mask": "+51 932 *** 655",
+      "celular_ult4": "6655",
+      "pedido_id": "39734",
+      "producto": "2 kits de antena con decodificador",
+      "monto_num": 200.0,
+      "monto_texto": "S/200",
+      "direccion": "Jirón Cápac Yupanqui 1545, Lince",
+      "fecha_entrega": "el lunes 28 de diciembre",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 10,
+      "duracion_texto": "10 s",
+      "resumen": "El agente inició la llamada con dos saludos. El usuario respondió con un mensaje automático, lo que llevó al agente a finalizar la llamada por falta de respuesta de una persona real.",
+      "titulo": "Llamada finalizada sin respuesta",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.0167,
+      "audio_url": "audio/conv_8701mawmejyhf2z9h1h6k0xm1wyw.mp3",
+      "transcripcion": [
+        {
+          "segundo": 1,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Tono, grave su mensaje."
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "¿Hola?"
+        },
+        {
+          "segundo": 9,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 9,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 10,
+          "rol": "sistema",
+          "texto": "[end_call: No hubo respuesta de una persona real tras dos intentos de saludo.]"
+        }
+      ],
+      "ciclo_dia": 2,
+      "ciclo_x": 6,
+      "courier": "Contraentrega",
+      "categoria": "BUZÓN DE VOZ"
+    },
+    {
+      "id": "conv_0901mawm99x8fywtqwe9jrrf40a8",
+      "fecha_unix": 1798404614,
+      "fecha_iso": "2026-12-27",
+      "fecha_corta": "27/12/2026",
+      "hora_lima": "3:50:14 pm",
+      "fecha_hora_lima": "27/12/2026 3:50:14 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Edy",
+      "celular": "+51981004301",
+      "celular_digits": "51981004301",
+      "celular_mask": "+51 981 *** 301",
+      "celular_ult4": "4301",
+      "pedido_id": "46456",
+      "producto": "dos regalos especiales: rosa eterna con collar A mi hija",
+      "monto_num": 259.0,
+      "monto_texto": "S/259",
+      "direccion": "Pasaje Guardia Civil 80, Santa Clara, Ate",
+      "fecha_entrega": "mañana lunes 28 de diciembre, de 10 de la mañana a 6 de la tarde",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 3,
+      "courier": "Contraentrega",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_8601mawm7y0jexgt01s4hhayht3y",
+      "fecha_unix": 1798404583,
+      "fecha_iso": "2026-12-27",
+      "fecha_corta": "27/12/2026",
+      "hora_lima": "3:49:43 pm",
+      "fecha_hora_lima": "27/12/2026 3:49:43 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Edy",
+      "celular": "+51981004301",
+      "celular_digits": "51981004301",
+      "celular_mask": "+51 981 *** 301",
+      "celular_ult4": "4301",
+      "pedido_id": "46456",
+      "producto": "dos regalos especiales: rosa eterna con collar A mi hija",
+      "monto_num": 259.0,
+      "monto_texto": "S/259",
+      "direccion": "Pasaje Guardia Civil 80, Santa Clara, Ate",
+      "fecha_entrega": "mañana lunes 28 de diciembre, de 10 de la mañana a 6 de la tarde",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 6,
+      "duracion_texto": "6 s",
+      "resumen": "La conversación se inició con el agente saludando al usuario con \"¿Aló?\". No se estableció ninguna interacción o tema adicional.",
+      "titulo": "Saludo inicial",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0078,
+      "audio_url": "audio/conv_8601mawm7y0jexgt01s4hhayht3y.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 2,
+      "courier": "Contraentrega",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_8701mawm47a3e77bazq66rc5p6dy",
+      "fecha_unix": 1798404461,
+      "fecha_iso": "2026-12-27",
+      "fecha_corta": "27/12/2026",
+      "hora_lima": "3:47:41 pm",
+      "fecha_hora_lima": "27/12/2026 3:47:41 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Alfert",
+      "celular": "+51940194496",
+      "celular_digits": "51940194496",
+      "celular_mask": "+51 940 *** 496",
+      "celular_ult4": "4496",
+      "pedido_id": "46455",
+      "producto": "un collar A mi esposa con proyección Te amo",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Iquitos",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Iquitos",
+      "acepta_adelanto": true,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 81,
+      "duracion_texto": "1 min 21 s",
+      "resumen": "El agente contactó al usuario para confirmar el pedido del collar \"A mi esposa\". El usuario preguntó sobre el proceso de envío y pago, mencionando que esperaba un mensaje por WhatsApp. El agente explicó que para Iquitos, el envío se realiza por la agencia Shalom con un adelanto de veinte soles, y el saldo se cancela al recibir el pedido. Una asesora se comunicará por WhatsApp para enviar los números de cuenta y coordinar los detalles, a lo que el usuario accedió.",
+      "titulo": "Confirmación Pedido y Envío",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.1419,
+      "audio_url": "audio/conv_8701mawm47a3e77bazq66rc5p6dy.mp3",
+      "transcripcion": [
+        {
+          "segundo": 1,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 4,
+          "rol": "cliente",
+          "texto": "Aló, buenas tardes."
+        },
+        {
+          "segundo": 5,
+          "rol": "agente",
+          "texto": "Buenas tardes, l..."
+        },
+        {
+          "segundo": 5,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 7,
+          "rol": "agente",
+          "texto": "Le llamo para conf..."
+        },
+        {
+          "segundo": 8,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 10,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido del collar A mi esposa, ¿correcto?"
+        },
+        {
+          "segundo": 17,
+          "rol": "cliente",
+          "texto": "Ah, sí, sí. Eh, estaba esperando una-- un mensajito por WhatsApp. No me, no me han enviado el mensaje, quería saber si será un adelanto o cómo, cómo hacen el, el envío."
+        },
+        {
+          "segundo": 29,
+          "rol": "agente",
+          "texto": "Entiendo, le pido disculpas por la demora. ¿En qué ciudad y distrito se encuentra para poder confirmarle los detalles del envío?"
+        },
+        {
+          "segundo": 31,
+          "rol": "cliente",
+          "texto": "Ajá."
+        },
+        {
+          "segundo": 31,
+          "rol": "cliente",
+          "texto": "En Iquitos, estoy en Iquitos."
+        },
+        {
+          "segundo": 42,
+          "rol": "agente",
+          "texto": "Perfecto,..."
+        },
+        {
+          "segundo": 42,
+          "rol": "cliente",
+          "texto": "Por Shalom, ¿qué, qué reseñas por la agencia Shalom?"
+        },
+        {
+          "segundo": 47,
+          "rol": "agente",
+          "texto": "Para Iquitos, el envío lo realizamos por la agencia Shalom con un adelanto de veinte soles. Cuando el pedido llegue a destino, usted cancela el saldo restante y una asesora asignada le notificará. Le escribiré por WhatsApp en un momento para enviarle los números de cuenta y coordinar los detalles, ¿le parece bien?"
+        },
+        {
+          "segundo": 67,
+          "rol": "cliente",
+          "texto": "Sí, sí, señorita. Mejor. Me manda, pues."
+        },
+        {
+          "segundo": 70,
+          "rol": "agente",
+          "texto": "Está bien, le escribiré a su WhatsApp para enviarle los números de cuenta, para que pueda realizar su adelanto. Que tenga un excelente día."
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 2,
+      "courier": "Shalom",
+      "categoria": "PENDIENTE ADELANTO"
+    },
+    {
+      "id": "conv_9101mawm32adecmakmpq1dr4spgp",
+      "fecha_unix": 1798404409,
+      "fecha_iso": "2026-12-27",
+      "fecha_corta": "27/12/2026",
+      "hora_lima": "3:46:49 pm",
+      "fecha_hora_lima": "27/12/2026 3:46:49 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Michael Ángel",
+      "celular": "+51937584349",
+      "celular_digits": "51937584349",
+      "celular_mask": "+51 937 *** 349",
+      "celular_ult4": "4349",
+      "pedido_id": "46453",
+      "producto": "un collar A mi esposa con proyección Te amo, con dedicatoria personalizada",
+      "monto_num": 109.0,
+      "monto_texto": "S/109",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Huaraz",
+      "agencia": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Huaraz",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 4,
+      "courier": "Shalom",
+      "categoria": "SIN RESPUESTA"
+    },
     {
       "id": "conv_3601mawm1w70e3a8q09znvp3aq1r",
       "fecha_unix": 1798404370,
