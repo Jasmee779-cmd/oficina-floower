@@ -7,9 +7,9 @@
  },
  {
   "id": "ali",
-  "estado": "trabajando",
-  "tarea": "subir pedido manual",
-  "ts": "2026-12-27T16:00:34-05:00"
+  "estado": "libre",
+  "tarea": "",
+  "ts": "2026-12-27T16:06:24-05:00"
  },
  {
   "id": "ali2",
