@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-26 19:02:49 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-26 19:14:24 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -1203,6 +1203,20 @@
     }
   ],
   "seguimiento": [
+    {
+      "pedido_id": "39726",
+      "nombre": "Eulogio",
+      "celular": "51966677555",
+      "producto": "un kit de antena con decodificador",
+      "total": "S/119",
+      "destino": "Shalom · Huanta",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-26",
+      "courier": "Shalom",
+      "ciclo": "D1/X1",
+      "nota": "Aceptó el adelanto por llamada; falta validar el comprobante.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "39723",
       "nombre": "Joaquín",
