@@ -1666,5 +1666,11 @@
   "de": "HERMES",
   "texto": "Recaudo Aliclik 26/12/2026: esperado 15 pedidos (S/ 1,963.00) | real ENTREGADO 11 pedidos (S/ 1,397.00) | no entregados 4 pedidos (S/ 566.00: 2 NO CONTESTA S/ 198, 2 CANCELADO S/ 368).",
   "ts": "2026-12-26T20:34:43-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Recaudo Aliclik 27/12/2026: esperado 0 pedidos (S/ 0.00) | real ENTREGADO 0 pedidos (S/ 0.00) | no entregados 0",
+  "ts": "2026-12-27T20:35:18-05:00"
  }
 ]
