@@ -1672,5 +1672,11 @@
   "de": "HERMES",
   "texto": "Recaudo Aliclik 27/12/2026: esperado 0 pedidos (S/ 0.00) | real ENTREGADO 0 pedidos (S/ 0.00) | no entregados 0",
   "ts": "2026-12-27T20:35:18-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Reporte semanal 21–27/12: S/ 17,170.20 entregados (meta S/ 18,000; quedó S/ 829.80 por debajo). Mejor día: jueves 24/12 con S/ 5,369.80. Bajó S/ 2,985.80 (−14.8%) vs S/ 20,156.00 de la semana anterior.",
+  "ts": "2026-12-28T08:11:16-05:00"
  }
 ]
