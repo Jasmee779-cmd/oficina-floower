@@ -1678,5 +1678,11 @@
   "de": "HERMES",
   "texto": "Reporte semanal 21–27/12: S/ 17,170.20 entregados (meta S/ 18,000; quedó S/ 829.80 por debajo). Mejor día: jueves 24/12 con S/ 5,369.80. Bajó S/ 2,985.80 (−14.8%) vs S/ 20,156.00 de la semana anterior.",
   "ts": "2026-12-28T08:11:16-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Recaudo lun 28/12: esperado 29 pedidos S/3,543.30; ENTREGADO 22 pedidos S/2,672.90 (75%). No entregados 7 por S/870: 5 RECHAZADO, 1 NO CONTESTA, 1 CANCELADO.",
+  "ts": "2026-12-28T20:41:29-05:00"
  }
 ]
