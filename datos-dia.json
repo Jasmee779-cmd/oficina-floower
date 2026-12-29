@@ -1,9 +1,1 @@
-{
- "fecha": "2026-12-28",
- "recaudo": 2672.9,
- "masivos": 11,
- "masivos_monto": 1339.0,
- "pedidos": 0,
- "moneda": "PEN",
- "ts": "2026-12-28T20:41:40-05:00"
-}
+{"fecha": "2026-12-29", "recaudo": 0, "masivos": 0, "masivos_monto": 0, "pedidos": 0, "moneda": "PEN", "ts": "2026-12-29T00:57:23-05:00"}
