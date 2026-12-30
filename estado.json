@@ -7,9 +7,9 @@
  },
  {
   "id": "ali",
-  "estado": "trabajando",
-  "tarea": "subida 1 fila urgente",
-  "ts": "2026-12-30T08:03:11-05:00"
+  "estado": "libre",
+  "tarea": "",
+  "ts": "2026-12-30T08:18:37-05:00"
  },
  {
   "id": "ali2",
