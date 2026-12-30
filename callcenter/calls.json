@@ -1,25 +1,25 @@
 {
-  "generado_lima": "2026-12-29 21:31:15 Lima (UTC-5)",
-  "generado_unix": 1798597875,
+  "generado_lima": "2026-12-29 21:38:06 Lima (UTC-5)",
+  "generado_unix": 1798598286,
   "ultima_llamada": {
-    "id": "conv_7301mb2chwawec1tyethv80hemfq",
-    "cliente": "Paul",
-    "pedido_id": "46540",
-    "fecha_hora_lima": "29/12/2026 9:30:33 pm",
-    "texto": "29/12/2026 9:30:33 pm Lima"
+    "id": "conv_7201mb2cqhmhfa89kgkgcx95eqkw",
+    "cliente": "Ana",
+    "pedido_id": "46541",
+    "fecha_hora_lima": "29/12/2026 9:33:58 pm",
+    "texto": "29/12/2026 9:33:58 pm Lima"
   },
   "ultima_ronda": {
     "fecha": "29/12/2026",
     "inicio_lima": "8:42:30 pm",
-    "fin_lima": "9:30:33 pm",
-    "llamadas": 66,
-    "texto": "29/12/2026 8:42–9:30 pm Lima · 66 llamadas"
+    "fin_lima": "9:33:58 pm",
+    "llamadas": 70,
+    "texto": "29/12/2026 8:42–9:33 pm Lima · 70 llamadas"
   },
   "conteos": {
-    "llamadas": 3347,
-    "confirmados": 88,
+    "llamadas": 3351,
+    "confirmados": 89,
     "seguimiento": 28,
-    "cola": 25
+    "cola": 24
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
   "agente": {
@@ -45,47 +45,47 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 12.8,
-    "saldo_nota": "En vivo desde Twilio · saldo al 29/12/2026 9:30 p. m. Lima",
+    "saldo_usd": 12.63,
+    "saldo_nota": "En vivo desde Twilio · saldo al 29/12/2026 9:37 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-29 21:30:35 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-29 21:37:35 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-29",
     "hoy": {
-      "total": 151,
-      "conectables": 151,
-      "confirmadas": 5,
+      "total": 155,
+      "conectables": 155,
+      "confirmadas": 6,
       "reprogramadas": 0,
       "canceladas": 2,
-      "no_contesta": 142,
+      "no_contesta": 145,
       "errores": 0,
-      "tasa_confirmacion_pct": 3,
-      "monto_confirmado": 585.9
+      "tasa_confirmacion_pct": 4,
+      "monto_confirmado": 743.9
     },
     "semana": {
-      "total": 936,
-      "conectables": 883,
-      "confirmadas": 29,
+      "total": 940,
+      "conectables": 887,
+      "confirmadas": 30,
       "reprogramadas": 3,
       "canceladas": 16,
-      "no_contesta": 825,
+      "no_contesta": 828,
       "errores": 53,
       "tasa_confirmacion_pct": 3,
-      "monto_confirmado": 3200.7
+      "monto_confirmado": 3358.7
     },
     "total_historico": {
-      "total": 3347,
-      "conectables": 3160,
-      "confirmadas": 185,
+      "total": 3351,
+      "conectables": 3164,
+      "confirmadas": 186,
       "reprogramadas": 24,
       "canceladas": 44,
-      "no_contesta": 2832,
+      "no_contesta": 2835,
       "errores": 187,
       "tasa_confirmacion_pct": 6,
-      "monto_confirmado": 27818.1
+      "monto_confirmado": 27976.1
     }
   },
   "confirmados_extra": {
@@ -428,28 +428,12 @@
       "fecha_entrega": "mañana miércoles 30 de diciembre, de 10 de la mañana a 6 de la tarde",
       "courier": "Contraentrega",
       "envio_texto": "Contraentrega · Lima",
-      "ciclo": "D1/X4",
-      "proximo": "D1 · Ronda 5",
-      "ultima_llamada": "29/12/2026 9:30:33 pm",
+      "ciclo": "D1/X6",
+      "proximo": "D1 · Ronda 7",
+      "ultima_llamada": "29/12/2026 9:32:28 pm",
       "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 5",
-      "_conv": "conv_7301mb2chwawec1tyethv80hemfq"
-    },
-    {
-      "pedido_id": "46541",
-      "cliente": "Ana",
-      "celular": "+51988734471",
-      "producto": "dos brazaletes A mi hijo",
-      "monto_texto": "S/158",
-      "fecha_entrega": "mañana miércoles 30 de diciembre, de 10 de la mañana a 6 de la tarde",
-      "courier": "Contraentrega",
-      "envio_texto": "Contraentrega · Lima",
-      "ciclo": "D1/X3",
-      "proximo": "D1 · Ronda 4",
-      "ultima_llamada": "29/12/2026 7:52:26 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 4",
-      "_conv": "conv_5801mb26y7yhe9496c5f3evnghq5"
+      "estado": "Pendiente · D1 · Ronda 7",
+      "_conv": "conv_8901mb2cms48fjaa5m3vczdmk82e"
     },
     {
       "pedido_id": "46542",
@@ -501,6 +485,394 @@
     }
   ],
   "llamadas": [
+    {
+      "id": "conv_7201mb2cqhmhfa89kgkgcx95eqkw",
+      "fecha_unix": 1798598038,
+      "fecha_iso": "2026-12-29",
+      "fecha_corta": "29/12/2026",
+      "hora_lima": "9:33:58 pm",
+      "fecha_hora_lima": "29/12/2026 9:33:58 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Ana",
+      "celular": "+51988734471",
+      "celular_digits": "51988734471",
+      "celular_mask": "+51 988 *** 471",
+      "celular_ult4": "4471",
+      "pedido_id": "46541",
+      "producto": "dos brazaletes A mi hijo",
+      "monto_num": 158.0,
+      "monto_texto": "S/158",
+      "direccion": "Avenida José Carlos Mariátegui 697, Ate",
+      "fecha_entrega": "mañana miércoles 30 de diciembre, de 10 de la mañana a 6 de la tarde",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 204,
+      "duracion_texto": "3 min 24 s",
+      "resumen": "El agente confirmó un pedido de dos brazaletes para el hijo del usuario en Lima. Los brazaletes son de correa de cuero con nudo infinito bañado en plata, de acero inoxidable y una tarjeta con mensaje especial. La entrega está programada para el 30 de diciembre, entre las 10 AM y 6 PM, en Avenida José Carlos Mariátegui 697, Ate, Lima, datos que el usuario confirmó. Los nombres a grabar en los brazaletes son \"Jeff\" (J-E-F-F) y \"Alexis\" (A-L-E-X-I-S). El costo total es de 158 soles. El usuario solicitó que el motorizado avise con antelación por WhatsApp, lo cual el agente confirmó que se realizará.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.3772,
+      "audio_url": "audio/conv_7201mb2cqhmhfa89kgkgcx95eqkw.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 3,
+          "rol": "agente",
+          "texto": "Hola, le llamo para confirmar su pedido de los dos brazaletes A mi hijo para Lima, ¿correcto?"
+        },
+        {
+          "segundo": 10,
+          "rol": "cliente",
+          "texto": "Correcto."
+        },
+        {
+          "segundo": 12,
+          "rol": "agente",
+          "texto": "Excelente. Le comento..."
+        },
+        {
+          "segundo": 12,
+          "rol": "cliente",
+          "texto": "Mhm. Sí, diga."
+        },
+        {
+          "segundo": 17,
+          "rol": "agente",
+          "texto": "Es un brazalete de correa de cuero con un nudo infinito bañado en plata, de acero inoxidable y una tarjeta con mensaje especial para su hijo. Su pedido está siendo alistado hoy para entregarse mañana miércoles treinta de diciembre, entre las diez de la mañana y las seis de la tarde. ¿Me confirma si los datos de entrega son correctos? La dirección es Avenida José Carlos Mariátegui seiscientos noventa y siete, en Ate; la referencia es a tres cuadras de la municipalidad de Ate, esquina Triunfo con Mariátegui, frente a la pollería Galponcito, y el distrito es Ate, Lima."
+        },
+        {
+          "segundo": 56,
+          "rol": "cliente",
+          "texto": "Sí, confirmo."
+        },
+        {
+          "segundo": 58,
+          "rol": "agente",
+          "texto": "Perfecto. Por favor, ¿me indica el nombre a grabar en los brazaletes? Recuerde que es de corrido, de preferencia un nombre."
+        },
+        {
+          "segundo": 68,
+          "rol": "cliente",
+          "texto": "¿Cómo dice?"
+        },
+        {
+          "segundo": 69,
+          "rol": "agente",
+          "texto": "Le comentaba que, como el pedido incluye el grabado en los brazaletes, por favor dígame el nombre que desea que grabemos en ellos. Puede ser un nombre de..."
+        },
+        {
+          "segundo": 75,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 75,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 80,
+          "rol": "agente",
+          "texto": "Entiendo. Por favor, dígame el..."
+        },
+        {
+          "segundo": 80,
+          "rol": "cliente",
+          "texto": "No, eh, en, en-- ya, en una es Jeff y en el otro es Alexis."
+        },
+        {
+          "segundo": 87,
+          "rol": "agente",
+          "texto": "Entonces sería Jeff en uno y Alexis en el otro, ¿correcto?"
+        },
+        {
+          "segundo": 91,
+          "rol": "cliente",
+          "texto": "Exacto."
+        },
+        {
+          "segundo": 93,
+          "rol": "agente",
+          "texto": "Perfecto, queda anotado. El total por los dos brazaletes es de ciento cincuenta y ocho soles, la entrega es mañana..."
+        },
+        {
+          "segundo": 96,
+          "rol": "cliente",
+          "texto": "Ya."
+        },
+        {
+          "segundo": 96,
+          "rol": "cliente",
+          "texto": "Mhm. Okey, pero, este, el-- la palabra JEF es J-E-F-F."
+        },
+        {
+          "segundo": 109,
+          "rol": "agente",
+          "texto": "Entendido, entonces sería Jeff, escrito con doble F, y Alexis, ¿correcto?"
+        },
+        {
+          "segundo": 116,
+          "rol": "cliente",
+          "texto": "Alexis con equis."
+        },
+        {
+          "segundo": 118,
+          "rol": "agente",
+          "texto": "Entendido, entonces sería Jeff con doble F y Alexis con equis, ¿correcto? El total por..."
+        },
+        {
+          "segundo": 124,
+          "rol": "cliente",
+          "texto": "Aló. Sí."
+        },
+        {
+          "segundo": 126,
+          "rol": "agente",
+          "texto": "El total por..."
+        },
+        {
+          "segundo": 127,
+          "rol": "cliente",
+          "texto": "Sí, diga."
+        },
+        {
+          "segundo": 128,
+          "rol": "agente",
+          "texto": "El total por los dos brazaletes es de ciento cincuenta y ocho soles, la entrega es mañana miércoles treinta de diciembre, entre las diez de la mañana y las seis de la tarde, y el motorizado le..."
+        },
+        {
+          "segundo": 139,
+          "rol": "cliente",
+          "texto": "What?"
+        },
+        {
+          "segundo": 140,
+          "rol": "agente",
+          "texto": "Disculpe,..."
+        },
+        {
+          "segundo": 141,
+          "rol": "cliente",
+          "texto": "Sí, diga."
+        },
+        {
+          "segundo": 143,
+          "rol": "agente",
+          "texto": "El total por los dos brazaletes..."
+        },
+        {
+          "segundo": 144,
+          "rol": "cliente",
+          "texto": "El motoriz-- el mo-- sí, sí, sí, sí, ya sería, pero el, el señor motorizado que me avise con tiempo, porque yo, yo tengo que-- yo salgo con mi negocio. Entonces, tiene que avisarme por lo menos, eh, si no es una hora, media hora antes."
+        },
+        {
+          "segundo": 161,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente, no se preocupe. El motorizado le escribirá por WhatsApp para coordinar la hora y así pueda estar atenta. El total por los dos brazaletes es de ciento cincuenta y ocho soles, la entrega es mañana..."
+        },
+        {
+          "segundo": 171,
+          "rol": "cliente",
+          "texto": "Okey."
+        },
+        {
+          "segundo": 171,
+          "rol": "cliente",
+          "texto": "Mhm. ¿Aló?"
+        },
+        {
+          "segundo": 183,
+          "rol": "agente",
+          "texto": "Sí, le escucho. Le decía que el total por los dos brazaletes es de ciento cincuenta y ocho soles, la entrega es mañana miércoles treinta de diciembre, entre las diez de la mañana y las seis de la tarde, y el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias, Ana. Que tenga un excelente día."
+        },
+        {
+          "segundo": 201,
+          "rol": "cliente",
+          "texto": "Hasta luego."
+        },
+        {
+          "segundo": 203,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 203,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió y esperé más de cinco segundos en silencio.]"
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 5,
+      "courier": "Contraentrega",
+      "categoria": "CONFIRMADO"
+    },
+    {
+      "id": "conv_5101mb2cpb25e1gsj64sxnfm0fpf",
+      "fecha_unix": 1798597979,
+      "fecha_iso": "2026-12-29",
+      "fecha_corta": "29/12/2026",
+      "hora_lima": "9:32:59 pm",
+      "fecha_hora_lima": "29/12/2026 9:32:59 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Ana",
+      "celular": "+51988734471",
+      "celular_digits": "51988734471",
+      "celular_mask": "+51 988 *** 471",
+      "celular_ult4": "4471",
+      "pedido_id": "46541",
+      "producto": "dos brazaletes A mi hijo",
+      "monto_num": 158.0,
+      "monto_texto": "S/158",
+      "direccion": "Avenida José Carlos Mariátegui 697, Ate",
+      "fecha_entrega": "mañana miércoles 30 de diciembre, de 10 de la mañana a 6 de la tarde",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 4,
+      "courier": "Contraentrega",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_8901mb2cms48fjaa5m3vczdmk82e",
+      "fecha_unix": 1798597948,
+      "fecha_iso": "2026-12-29",
+      "fecha_corta": "29/12/2026",
+      "hora_lima": "9:32:28 pm",
+      "fecha_hora_lima": "29/12/2026 9:32:28 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Paul",
+      "celular": "+51948673052",
+      "celular_digits": "51948673052",
+      "celular_mask": "+51 948 *** 052",
+      "celular_ult4": "3052",
+      "pedido_id": "46540",
+      "producto": "un collar Corazón Grabado Para mi esposa, con presentación premium",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "Jorge Chávez, Villa María del Triunfo",
+      "fecha_entrega": "mañana miércoles 30 de diciembre, de 10 de la mañana a 6 de la tarde",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 9,
+      "duracion_texto": "9 s",
+      "resumen": "Sin transcripción ni audio útil (llamada no conectada o sin respuesta).",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0118,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 6,
+      "courier": "Contraentrega",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_3101mb2ck31pfvzsjv0bxyj0cdbz",
+      "fecha_unix": 1798597884,
+      "fecha_iso": "2026-12-29",
+      "fecha_corta": "29/12/2026",
+      "hora_lima": "9:31:24 pm",
+      "fecha_hora_lima": "29/12/2026 9:31:24 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Paul",
+      "celular": "+51948673052",
+      "celular_digits": "51948673052",
+      "celular_mask": "+51 948 *** 052",
+      "celular_ult4": "3052",
+      "pedido_id": "46540",
+      "producto": "un collar Corazón Grabado Para mi esposa, con presentación premium",
+      "monto_num": 99.0,
+      "monto_texto": "S/99",
+      "direccion": "Jorge Chávez, Villa María del Triunfo",
+      "fecha_entrega": "mañana miércoles 30 de diciembre, de 10 de la mañana a 6 de la tarde",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 30,
+      "duracion_texto": "30 s",
+      "resumen": "Sin transcripción ni audio útil (llamada no conectada o sin respuesta).",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0401,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 5,
+      "courier": "Contraentrega",
+      "categoria": "SIN RESPUESTA"
+    },
     {
       "id": "conv_7301mb2chwawec1tyethv80hemfq",
       "fecha_unix": 1798597833,

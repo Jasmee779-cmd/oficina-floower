@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-29 21:31:15 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-29 21:38:06 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -14,6 +14,21 @@
       "fecha": "2026-12-29",
       "courier": "Contraentrega",
       "ciclo": "D1/X2",
+      "nota": "Confirmó contraentrega por llamada de Sofía.",
+      "origen": "llamada"
+    },
+    {
+      "pedido_id": "46541",
+      "nombre": "Ana",
+      "celular": "51988734471",
+      "producto": "dos brazaletes A mi hijo",
+      "total": "S/158",
+      "destino": "Avenida José Carlos Mariátegui 697, Ate",
+      "tipo": "contraentrega",
+      "fecha_entrega": "",
+      "fecha": "2026-12-29",
+      "courier": "Contraentrega",
+      "ciclo": "D1/X5",
       "nota": "Confirmó contraentrega por llamada de Sofía.",
       "origen": "llamada"
     },
