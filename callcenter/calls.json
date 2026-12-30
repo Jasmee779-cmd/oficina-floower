@@ -1,25 +1,25 @@
 {
-  "generado_lima": "2026-12-30 13:09:49 Lima (UTC-5)",
-  "generado_unix": 1798654189,
+  "generado_lima": "2026-12-30 13:25:00 Lima (UTC-5)",
+  "generado_unix": 1798655100,
   "ultima_llamada": {
-    "id": "conv_7301mb2fhqxef6hrhp4eyhyd2kne",
-    "cliente": "Paul",
-    "pedido_id": "46540",
-    "fecha_hora_lima": "29/12/2026 10:23:13 pm",
-    "texto": "29/12/2026 10:23:13 pm Lima"
+    "id": "conv_7901mb433na3fyms2yk0n2kch3e0",
+    "cliente": "Jhancarlos",
+    "pedido_id": "39725",
+    "fecha_hora_lima": "30/12/2026 1:23:58 pm",
+    "texto": "30/12/2026 1:23:58 pm Lima"
   },
   "ultima_ronda": {
-    "fecha": "29/12/2026",
-    "inicio_lima": "8:42:30 pm",
-    "fin_lima": "10:23:13 pm",
-    "llamadas": 108,
-    "texto": "29/12/2026 8:42–10:23 pm Lima · 108 llamadas"
+    "fecha": "30/12/2026",
+    "inicio_lima": "1:15:50 pm",
+    "fin_lima": "1:23:58 pm",
+    "llamadas": 7,
+    "texto": "30/12/2026 1:15–1:23 pm Lima · 7 llamadas"
   },
   "conteos": {
-    "llamadas": 3389,
+    "llamadas": 3396,
     "confirmados": 89,
-    "seguimiento": 15,
-    "cola": 31
+    "seguimiento": 17,
+    "cola": 34
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
   "agente": {
@@ -45,47 +45,47 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 10.92,
-    "saldo_nota": "En vivo desde Twilio · saldo al 30/12/2026 1:09 p. m. Lima",
+    "saldo_usd": 10.44,
+    "saldo_nota": "En vivo desde Twilio · saldo al 30/12/2026 1:24 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-30 13:09:10 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-30 13:24:15 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-30",
     "hoy": {
-      "total": 0,
-      "conectables": 0,
-      "confirmadas": 0,
-      "reprogramadas": 0,
+      "total": 7,
+      "conectables": 7,
+      "confirmadas": 1,
+      "reprogramadas": 1,
       "canceladas": 0,
-      "no_contesta": 0,
+      "no_contesta": 5,
       "errores": 0,
-      "tasa_confirmacion_pct": 0,
-      "monto_confirmado": 0
+      "tasa_confirmacion_pct": 14,
+      "monto_confirmado": 119.0
     },
     "semana": {
-      "total": 657,
-      "conectables": 624,
-      "confirmadas": 22,
-      "reprogramadas": 2,
+      "total": 664,
+      "conectables": 631,
+      "confirmadas": 23,
+      "reprogramadas": 3,
       "canceladas": 9,
-      "no_contesta": 582,
+      "no_contesta": 587,
       "errores": 33,
       "tasa_confirmacion_pct": 4,
-      "monto_confirmado": 2491.9
+      "monto_confirmado": 2610.9
     },
     "total_historico": {
-      "total": 3389,
-      "conectables": 3202,
-      "confirmadas": 186,
-      "reprogramadas": 24,
+      "total": 3396,
+      "conectables": 3209,
+      "confirmadas": 187,
+      "reprogramadas": 25,
       "canceladas": 46,
-      "no_contesta": 2870,
+      "no_contesta": 2875,
       "errores": 187,
       "tasa_confirmacion_pct": 6,
-      "monto_confirmado": 27976.1
+      "monto_confirmado": 28095.1
     }
   },
   "confirmados_extra": {
@@ -99,6 +99,54 @@
     ]
   },
   "cola": [
+    {
+      "pedido_id": "39725",
+      "cliente": "Jhancarlos",
+      "celular": "+51998198132",
+      "producto": "un Regalo Inolvidable de rosa eterna y collar A mi hija",
+      "monto_texto": "S/139",
+      "fecha_entrega": "—",
+      "courier": "Shalom",
+      "envio_texto": "Agencia (adelanto) · Olmos",
+      "ciclo": "D3/X18",
+      "proximo": "D3 · solo mensaje (Confirmaciones / Supervisor)",
+      "ultima_llamada": "30/12/2026 1:23:58 pm",
+      "ultimo_resultado": "NO CONTESTA",
+      "estado": "Pendiente · D3 · solo mensaje (Confirmaciones / Supervisor)",
+      "_conv": "conv_7901mb433na3fyms2yk0n2kch3e0"
+    },
+    {
+      "pedido_id": "39727",
+      "cliente": "Marilu",
+      "celular": "+51916331710",
+      "producto": "un Regalo Inolvidable de rosa eterna y collar A mi hija",
+      "monto_texto": "S/139",
+      "fecha_entrega": "el jueves 31 de diciembre",
+      "courier": "Contraentrega",
+      "envio_texto": "Contraentrega · Lima",
+      "ciclo": "D3/X12",
+      "proximo": "D3 · solo mensaje (Confirmaciones / Supervisor)",
+      "ultima_llamada": "30/12/2026 1:21:25 pm",
+      "ultimo_resultado": "NO CONTESTA",
+      "estado": "Pendiente · D3 · solo mensaje (Confirmaciones / Supervisor)",
+      "_conv": "conv_0801mb42yz3xembrqnmjk8r6vd1g"
+    },
+    {
+      "pedido_id": "39729",
+      "cliente": "Santiago",
+      "celular": "+51920077960",
+      "producto": "un kit de antena con decodificador",
+      "monto_texto": "S/119",
+      "fecha_entrega": "—",
+      "courier": "Shalom",
+      "envio_texto": "Agencia (adelanto) · Juliaca",
+      "ciclo": "D2/X8",
+      "proximo": "D2 · Ronda 3",
+      "ultima_llamada": "30/12/2026 1:20:17 pm",
+      "ultimo_resultado": "NO CONTESTA",
+      "estado": "Pendiente · D2 · Ronda 3",
+      "_conv": "conv_7401mb42wwngee2tpmawjt08jkcn"
+    },
     {
       "pedido_id": "46492",
       "cliente": "Julio",
@@ -597,6 +645,584 @@
     }
   ],
   "llamadas": [
+    {
+      "id": "conv_7901mb433na3fyms2yk0n2kch3e0",
+      "fecha_unix": 1798655038,
+      "fecha_iso": "2026-12-30",
+      "fecha_corta": "30/12/2026",
+      "hora_lima": "1:23:58 pm",
+      "fecha_hora_lima": "30/12/2026 1:23:58 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Jhancarlos",
+      "celular": "+51998198132",
+      "celular_digits": "51998198132",
+      "celular_mask": "+51 998 *** 132",
+      "celular_ult4": "8132",
+      "pedido_id": "39725",
+      "producto": "un Regalo Inolvidable de rosa eterna y collar A mi hija",
+      "monto_num": 139.0,
+      "monto_texto": "S/139",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Olmos",
+      "agencia": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Olmos",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 3,
+      "ciclo_x": 18,
+      "courier": "Shalom",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_0501mb42zzjfe7bbc69xvn5p6tbj",
+      "fecha_unix": 1798654933,
+      "fecha_iso": "2026-12-30",
+      "fecha_corta": "30/12/2026",
+      "hora_lima": "1:22:13 pm",
+      "fecha_hora_lima": "30/12/2026 1:22:13 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Eulogio",
+      "celular": "+51966677555",
+      "celular_digits": "51966677555",
+      "celular_mask": "+51 966 *** 555",
+      "celular_ult4": "7555",
+      "pedido_id": "39726",
+      "producto": "un kit de antena con decodificador",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Huanta",
+      "agencia": "Shalom",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Shalom · Huanta",
+      "acepta_adelanto": true,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 85,
+      "duracion_texto": "1 min 25 s",
+      "resumen": "El agente contactó al usuario para confirmar un pedido de un kit de antena con decodificador. El usuario se encuentra en Huanta, Ayacucho. Se le informó que el envío se realizará a través de la agencia Shalom a la sede de Huanta, ubicada en Jirón Gervasio Santillana 976. El costo total es de 119 soles, requiriendo un adelanto de 20 soles y el saldo de 99 soles al recibir el pedido. El usuario confirmó el depósito y el agente solicitó el comprobante por WhatsApp para validar y coordinar el envío, indicando que le enviaría los números de cuenta desde un número de la tienda.",
+      "titulo": "Confirmación Pedido Antena Huanta",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.1361,
+      "audio_url": "audio/conv_0501mb42zzjfe7bbc69xvn5p6tbj.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "cliente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 4,
+          "rol": "agente",
+          "texto": "¿Hola? Le llamo para confirmar su pedido de un kit de antena con decodificador, ¿correcto?"
+        },
+        {
+          "segundo": 11,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 12,
+          "rol": "agente",
+          "texto": "¿En qué ciudad y distrito se encuentra?"
+        },
+        {
+          "segundo": 16,
+          "rol": "cliente",
+          "texto": "Yo me encuentro en la ciudad de Huanta, distrito de Huanta, provincia de Huanta, distrito de Huanta, Ayacucho."
+        },
+        {
+          "segundo": 24,
+          "rol": "agente",
+          "texto": "Perfecto, Eulogio. Le comento que el envío se realiza por la agencia Shalom, a la sede de Huanta, ubicada en el jirón Gervasio Santillana novecientos setenta y seis, cruce con jirón Revolución. El kit de antena con decodificador tiene un precio de ciento diecinueve soles. Para gestionar su envío, requerimos un adelanto de veinte soles y el saldo de noventa y nueve soles lo abona cuando el pedido llegue a su ciudad. ¿Estaría bien?"
+        },
+        {
+          "segundo": 53,
+          "rol": "cliente",
+          "texto": "Ya, y-- y ese es el depósito ya, de 20 soles."
+        },
+        {
+          "segundo": 59,
+          "rol": "agente",
+          "texto": "Está bien, lo reviso. Por favor, compártame por WhatsApp la captura de su comprobante de adelanto para validarlo y poder coordinar su envío. Enseguida le escribo por..."
+        },
+        {
+          "segundo": 69,
+          "rol": "cliente",
+          "texto": "Ahí está el número."
+        },
+        {
+          "segundo": 71,
+          "rol": "agente",
+          "texto": "Entiendo, le voy a..."
+        },
+        {
+          "segundo": 72,
+          "rol": "cliente",
+          "texto": "A este número."
+        },
+        {
+          "segundo": 73,
+          "rol": "agente",
+          "texto": "Le voy a escribir desde un número de la tienda para enviarle los números de cuenta. Muchas gracias, Eulogio. Que tenga un excelente día."
+        },
+        {
+          "segundo": 80,
+          "rol": "cliente",
+          "texto": "Yeah, yeah. Yes. Yes, hello."
+        },
+        {
+          "segundo": 84,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 84,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió y esperé más de cinco segundos en silencio.]"
+        }
+      ],
+      "ciclo_dia": 2,
+      "ciclo_x": 2,
+      "courier": "Shalom",
+      "categoria": "PENDIENTE ADELANTO"
+    },
+    {
+      "id": "conv_0801mb42yz3xembrqnmjk8r6vd1g",
+      "fecha_unix": 1798654885,
+      "fecha_iso": "2026-12-30",
+      "fecha_corta": "30/12/2026",
+      "hora_lima": "1:21:25 pm",
+      "fecha_hora_lima": "30/12/2026 1:21:25 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Marilu",
+      "celular": "+51916331710",
+      "celular_digits": "51916331710",
+      "celular_mask": "+51 916 *** 710",
+      "celular_ult4": "1710",
+      "pedido_id": "39727",
+      "producto": "un Regalo Inolvidable de rosa eterna y collar A mi hija",
+      "monto_num": 139.0,
+      "monto_texto": "S/139",
+      "direccion": "Jirón Los Laureles con pasaje Los Cedros, Progreso, Carabayllo, kilómetro 19",
+      "fecha_entrega": "el jueves 31 de diciembre",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 3,
+      "ciclo_x": 12,
+      "courier": "Contraentrega",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_7601mb42xvy3fanss9hte5z6yjk5",
+      "fecha_unix": 1798654849,
+      "fecha_iso": "2026-12-30",
+      "fecha_corta": "30/12/2026",
+      "hora_lima": "1:20:49 pm",
+      "fecha_hora_lima": "30/12/2026 1:20:49 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Marilu",
+      "celular": "+51916331710",
+      "celular_digits": "51916331710",
+      "celular_mask": "+51 916 *** 710",
+      "celular_ult4": "1710",
+      "pedido_id": "39727",
+      "producto": "un Regalo Inolvidable de rosa eterna y collar A mi hija",
+      "monto_num": 139.0,
+      "monto_texto": "S/139",
+      "direccion": "Jirón Los Laureles con pasaje Los Cedros, Progreso, Carabayllo, kilómetro 19",
+      "fecha_entrega": "el jueves 31 de diciembre",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 3,
+      "ciclo_x": 11,
+      "courier": "Contraentrega",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_7401mb42wwngee2tpmawjt08jkcn",
+      "fecha_unix": 1798654817,
+      "fecha_iso": "2026-12-30",
+      "fecha_corta": "30/12/2026",
+      "hora_lima": "1:20:17 pm",
+      "fecha_hora_lima": "30/12/2026 1:20:17 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Santiago",
+      "celular": "+51920077960",
+      "celular_digits": "51920077960",
+      "celular_mask": "+51 920 *** 960",
+      "celular_ult4": "7960",
+      "pedido_id": "39729",
+      "producto": "un kit de antena con decodificador",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Juliaca",
+      "agencia": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Juliaca",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 2,
+      "ciclo_x": 8,
+      "courier": "Shalom",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_4901mb42vth9fn6tfr5ewjqsj6zg",
+      "fecha_unix": 1798654782,
+      "fecha_iso": "2026-12-30",
+      "fecha_corta": "30/12/2026",
+      "hora_lima": "1:19:42 pm",
+      "fecha_hora_lima": "30/12/2026 1:19:42 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Santiago",
+      "celular": "+51920077960",
+      "celular_digits": "51920077960",
+      "celular_mask": "+51 920 *** 960",
+      "celular_ult4": "7960",
+      "pedido_id": "39729",
+      "producto": "un kit de antena con decodificador",
+      "monto_num": 119.0,
+      "monto_texto": "S/119",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Juliaca",
+      "agencia": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Juliaca",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 2,
+      "ciclo_x": 7,
+      "courier": "Shalom",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_3601mb42m90yfpd9qfc0zrc3sapt",
+      "fecha_unix": 1798654550,
+      "fecha_iso": "2026-12-30",
+      "fecha_corta": "30/12/2026",
+      "hora_lima": "1:15:50 pm",
+      "fecha_hora_lima": "30/12/2026 1:15:50 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Victoria",
+      "celular": "+51992512232",
+      "celular_digits": "51992512232",
+      "celular_mask": "+51 992 *** 232",
+      "celular_ult4": "2232",
+      "pedido_id": "39733",
+      "producto": "2 Regalos Inolvidables de rosa eterna y collar A mi hija",
+      "monto_num": 199.0,
+      "monto_texto": "S/199",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Huaraz",
+      "agencia": "Olva Courier",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Olva Courier · Huaraz",
+      "acepta_adelanto": true,
+      "resultado": "REPROGRAMADO",
+      "es_prueba": false,
+      "duracion_secs": 212,
+      "duracion_texto": "3 min 32 s",
+      "resumen": "El agente contacta al usuario para confirmar un pedido de dos \"Regalos Inolvidables de rosa eterna y collar A mi hija\" con destino a Huaraz. El usuario, que trabaja en un hospital, solicita recoger el pedido al día siguiente por la tarde, lo cual es confirmado por el agente para envío vía Olva Courier.\n\nInicialmente, el usuario confunde este pedido con otro de una pulsera. El agente aclara que son pedidos independientes y solicita el DNI del usuario para el pedido actual, el cual es proporcionado (31666485).\n\nFinalmente, el agente explica que el pago para este pedido es un adelanto de 20 soles y el saldo de 179 soles al recoger, y que enviará los números de cuenta por WhatsApp para el adelanto.",
+      "titulo": "Confirmación y aclaración de",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": "Mañana en la tarde",
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.4125,
+      "audio_url": "audio/conv_3601mb42m90yfpd9qfc0zrc3sapt.mp3",
+      "transcripcion": [
+        {
+          "segundo": 1,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Buenas tardes."
+        },
+        {
+          "segundo": 3,
+          "rol": "agente",
+          "texto": "Buenas tardes. Le llamo de la tienda..."
+        },
+        {
+          "segundo": 5,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 6,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido de los 2 Regalos Inolvidables de rosa eterna y collar A mi hija para Huaraz, ¿correcto?"
+        },
+        {
+          "segundo": 15,
+          "rol": "cliente",
+          "texto": "Sí, sí, sí, yo sé, lo que-- a mí me tocó trabajar ahora y no puedo salir. Voy a hacerlo después. Mañana. ¿Hasta cuándo me dan plazo para recoger, por favor?"
+        },
+        {
+          "segundo": 28,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente, no se preocupe. El envío se..."
+        },
+        {
+          "segundo": 31,
+          "rol": "cliente",
+          "texto": "No he podido salir ni, ni recoger. Ay, yo trabajo en un hospital y se me complica las cosas para-- pero mañana en la tarde, ¿podría recoger, por favor? Todavía tengo libre mañana."
+        },
+        {
+          "segundo": 48,
+          "rol": "agente",
+          "texto": "Está bien, no se preocupe. Su pedido está siendo alistado para que pueda recogerlo mañana en la tarde. ¿Me indica su número de..."
+        },
+        {
+          "segundo": 55,
+          "rol": "cliente",
+          "texto": "En Olva, en Olva es, ¿no? En Olva. En Olva me lo ha ven-- me lo ha mandado, ¿no?"
+        },
+        {
+          "segundo": 62,
+          "rol": "agente",
+          "texto": "El envío..."
+        },
+        {
+          "segundo": 63,
+          "rol": "cliente",
+          "texto": "En Olva Courier, perdón. Sí."
+        },
+        {
+          "segundo": 66,
+          "rol": "agente",
+          "texto": "Entiendo, se..."
+        },
+        {
+          "segundo": 66,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 68,
+          "rol": "agente",
+          "texto": "Se lo enviaremos por Olva Courier, con un adelanto de veinte soles; al recoger cancela el restante descontando el adelanto. Le confirmo por WhatsApp la..."
+        },
+        {
+          "segundo": 77,
+          "rol": "cliente",
+          "texto": "Pero ya le hemos esto-- ya le-- yo ya le he enviado de, de-- ay, disculpa, me está llamando de otro, otro producto."
+        },
+        {
+          "segundo": 86,
+          "rol": "agente",
+          "texto": "No se preocupe, entiendo la confusión. Para poder gestionar su pedido de los dos Regalos Inolvidables de rosa eterna y collar A mi hija, ¿me podría indicar su número de DNI de ocho dígitos, por favor?"
+        },
+        {
+          "segundo": 102,
+          "rol": "cliente",
+          "texto": "Eso. Disculpe, n-no sé, eh, de ese número me llamaron de la pulsera."
+        },
+        {
+          "segundo": 110,
+          "rol": "agente",
+          "texto": "Entiendo, no se preocupe. Para continuar con la gestión de su pedido de los dos Regalos Inolvidables de rosa eterna y collar A mi hija, ¿me podría facilitar su número de DNI de ocho dígitos, por favor?"
+        },
+        {
+          "segundo": 123,
+          "rol": "cliente",
+          "texto": "31."
+        },
+        {
+          "segundo": 125,
+          "rol": "agente",
+          "texto": "¿Me podría dictar el número completo de su DNI de ocho dígitos, por favor?..."
+        },
+        {
+          "segundo": 130,
+          "rol": "cliente",
+          "texto": "Ya. Tre-- anote. 31666485."
+        },
+        {
+          "segundo": 139,
+          "rol": "agente",
+          "texto": "Muchas gracias. Confirmo su número de DNI: tres uno seis seis seis cuatro ocho cinco, ¿correcto?"
+        },
+        {
+          "segundo": 147,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 148,
+          "rol": "agente",
+          "texto": "Perfecto. Le..."
+        },
+        {
+          "segundo": 149,
+          "rol": "cliente",
+          "texto": "Disculpe, una-- a-a-a esto, co-- acláreme bien. Ese es el-- yo hice pedido de la pulsera. La pulsera sí ya envié los, los 20 soles y ya me están a esto-- está para recoger. Ya me mandaron. ¿Y ese es otro o qué va? ¿Qué ha pasado?"
+        },
+        {
+          "segundo": 168,
+          "rol": "agente",
+          "texto": "Entiendo, Victoria. Este pedido es por los dos Regalos Inolvidables de rosa eterna y collar A mi hija, que es independiente al de la pulsera. Como le comentaba, para este pedido el adelanto es de veinte soles y el saldo de ciento setenta y nueve soles lo abona al recoger. Le escribiré a su WhatsApp para enviarle los números de cuenta, para que pueda realizar su adelanto. Que tenga un excelente día."
+        },
+        {
+          "segundo": 192,
+          "rol": "cliente",
+          "texto": "Ah, ¿es ese? Ah, ¿es otro?"
+        },
+        {
+          "segundo": 197,
+          "rol": "agente",
+          "texto": "Sí, es un pedido independiente. Le escribiré a su WhatsApp para enviarle los números de cuenta, para que pueda realizar su adelanto. Que tenga un excelente día."
+        },
+        {
+          "segundo": 210,
+          "rol": "cliente",
+          "texto": "Gracias."
+        },
+        {
+          "segundo": 211,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 212,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió y esperé el tiempo necesario.]"
+        }
+      ],
+      "ciclo_dia": 2,
+      "ciclo_x": 4,
+      "courier": "Olva",
+      "categoria": "REPROGRAMADO"
+    },
     {
       "id": "conv_7301mb2fhqxef6hrhp4eyhyd2kne",
       "fecha_unix": 1798600993,
@@ -21087,7 +21713,7 @@
       "ciclo_dia": 1,
       "ciclo_x": 3,
       "courier": "",
-      "categoria": "CONFIRMADO"
+      "categoria": "PENDIENTE ADELANTO"
     },
     {
       "id": "conv_1801mawmmf5qezwbzx7jrerh0f2v",
@@ -30323,7 +30949,7 @@
       "ciclo_dia": 1,
       "ciclo_x": 1,
       "courier": "Shalom",
-      "categoria": "CONFIRMADO"
+      "categoria": "PENDIENTE ADELANTO"
     },
     {
       "id": "conv_3901matad75pekd8b2x0g1nve6zf",
