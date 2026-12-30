@@ -1,25 +1,25 @@
 {
-  "generado_lima": "2026-12-29 19:54:51 Lima (UTC-5)",
-  "generado_unix": 1798592091,
+  "generado_lima": "2026-12-29 19:59:22 Lima (UTC-5)",
+  "generado_unix": 1798592362,
   "ultima_llamada": {
-    "id": "conv_4501mb270sa4es7t1h8d1vhr1cbe",
-    "cliente": "Sara",
-    "pedido_id": "46542",
-    "fecha_hora_lima": "29/12/2026 7:54:07 pm",
-    "texto": "29/12/2026 7:54:07 pm Lima"
+    "id": "conv_6401mb279hete2vsg7y8yjww8dhc",
+    "cliente": "Breidy",
+    "pedido_id": "46545",
+    "fecha_hora_lima": "29/12/2026 7:58:37 pm",
+    "texto": "29/12/2026 7:58:37 pm Lima"
   },
   "ultima_ronda": {
     "fecha": "29/12/2026",
     "inicio_lima": "6:54:41 pm",
-    "fin_lima": "7:54:07 pm",
-    "llamadas": 77,
-    "texto": "29/12/2026 6:54–7:54 pm Lima · 77 llamadas"
+    "fin_lima": "7:58:37 pm",
+    "llamadas": 81,
+    "texto": "29/12/2026 6:54–7:58 pm Lima · 81 llamadas"
   },
   "conteos": {
-    "llamadas": 3273,
-    "confirmados": 87,
+    "llamadas": 3277,
+    "confirmados": 88,
     "seguimiento": 25,
-    "cola": 24
+    "cola": 25
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
   "agente": {
@@ -45,47 +45,47 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 16.44,
-    "saldo_nota": "En vivo desde Twilio · saldo al 29/12/2026 7:54 p. m. Lima",
+    "saldo_usd": 16.02,
+    "saldo_nota": "En vivo desde Twilio · saldo al 29/12/2026 7:58 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-29 19:54:21 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-29 19:58:49 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-29",
     "hoy": {
-      "total": 77,
-      "conectables": 77,
-      "confirmadas": 3,
+      "total": 81,
+      "conectables": 81,
+      "confirmadas": 4,
       "reprogramadas": 0,
       "canceladas": 1,
-      "no_contesta": 73,
+      "no_contesta": 76,
       "errores": 0,
-      "tasa_confirmacion_pct": 4,
-      "monto_confirmado": 367.9
+      "tasa_confirmacion_pct": 5,
+      "monto_confirmado": 476.9
     },
     "semana": {
-      "total": 862,
-      "conectables": 809,
-      "confirmadas": 27,
+      "total": 866,
+      "conectables": 813,
+      "confirmadas": 28,
       "reprogramadas": 3,
       "canceladas": 15,
-      "no_contesta": 756,
+      "no_contesta": 759,
       "errores": 53,
       "tasa_confirmacion_pct": 3,
-      "monto_confirmado": 2982.7
+      "monto_confirmado": 3091.7
     },
     "total_historico": {
-      "total": 3273,
-      "conectables": 3086,
-      "confirmadas": 183,
+      "total": 3277,
+      "conectables": 3090,
+      "confirmadas": 184,
       "reprogramadas": 24,
       "canceladas": 43,
-      "no_contesta": 2763,
+      "no_contesta": 2766,
       "errores": 187,
       "tasa_confirmacion_pct": 6,
-      "monto_confirmado": 27600.1
+      "monto_confirmado": 27709.1
     }
   },
   "confirmados_extra": {
@@ -482,9 +482,330 @@
       "ultimo_resultado": "NO CONTESTA",
       "estado": "Pendiente · D1 · Ronda 3",
       "_conv": "conv_4501mb270sa4es7t1h8d1vhr1cbe"
+    },
+    {
+      "pedido_id": "46545",
+      "cliente": "Breidy",
+      "celular": "+51972893885",
+      "producto": "un collar A mi esposa con proyección Te amo, con dedicatoria personalizada",
+      "monto_texto": "S/109",
+      "fecha_entrega": "—",
+      "courier": "Shalom",
+      "envio_texto": "Agencia (adelanto) · Puerto Maldonado",
+      "ciclo": "D1/X2",
+      "proximo": "D1 · Ronda 3",
+      "ultima_llamada": "29/12/2026 7:58:37 pm",
+      "ultimo_resultado": "NO CONTESTA",
+      "estado": "Pendiente · D1 · Ronda 3",
+      "_conv": "conv_6401mb279hete2vsg7y8yjww8dhc"
     }
   ],
   "llamadas": [
+    {
+      "id": "conv_6401mb279hete2vsg7y8yjww8dhc",
+      "fecha_unix": 1798592317,
+      "fecha_iso": "2026-12-29",
+      "fecha_corta": "29/12/2026",
+      "hora_lima": "7:58:37 pm",
+      "fecha_hora_lima": "29/12/2026 7:58:37 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Breidy",
+      "celular": "+51972893885",
+      "celular_digits": "51972893885",
+      "celular_mask": "+51 972 *** 885",
+      "celular_ult4": "3885",
+      "pedido_id": "46545",
+      "producto": "un collar A mi esposa con proyección Te amo, con dedicatoria personalizada",
+      "monto_num": 109.0,
+      "monto_texto": "S/109",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Puerto Maldonado",
+      "agencia": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Puerto Maldonado",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 0,
+      "duracion_texto": "0 s",
+      "resumen": "Sin resumen disponible.",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "",
+      "costo_usd": 0.0,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 2,
+      "courier": "Shalom",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_3901mb2785tcftm9acw5n6rp4v52",
+      "fecha_unix": 1798592284,
+      "fecha_iso": "2026-12-29",
+      "fecha_corta": "29/12/2026",
+      "hora_lima": "7:58:04 pm",
+      "fecha_hora_lima": "29/12/2026 7:58:04 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Breidy",
+      "celular": "+51972893885",
+      "celular_digits": "51972893885",
+      "celular_mask": "+51 972 *** 885",
+      "celular_ult4": "3885",
+      "pedido_id": "46545",
+      "producto": "un collar A mi esposa con proyección Te amo, con dedicatoria personalizada",
+      "monto_num": 109.0,
+      "monto_texto": "S/109",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Puerto Maldonado",
+      "agencia": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Puerto Maldonado",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 6,
+      "duracion_texto": "6 s",
+      "resumen": "La conversación comienza con el agente saludando y el usuario respondiendo. El agente procede a indicar el motivo de su llamada, marcando el inicio de la interacción.",
+      "titulo": "Inicio de Llamada",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0092,
+      "audio_url": "audio/conv_3901mb2785tcftm9acw5n6rp4v52.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 3,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 5,
+          "rol": "agente",
+          "texto": "Hola, le llamo para..."
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 1,
+      "courier": "Shalom",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_7901mb273kspft3947g29w3s877k",
+      "fecha_unix": 1798592138,
+      "fecha_iso": "2026-12-29",
+      "fecha_corta": "29/12/2026",
+      "hora_lima": "7:55:38 pm",
+      "fecha_hora_lima": "29/12/2026 7:55:38 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "David",
+      "celular": "+51921241226",
+      "celular_digits": "51921241226",
+      "celular_mask": "+51 921 *** 226",
+      "celular_ult4": "1226",
+      "pedido_id": "46543",
+      "producto": "un collar A mi esposa con proyección Te amo, con dedicatoria personalizada",
+      "monto_num": 109.0,
+      "monto_texto": "S/109",
+      "direccion": "Manzana B, lote 13, urbanización Los Rosales",
+      "fecha_entrega": "mañana miércoles 30 de diciembre, de 10 de la mañana a 6 de la tarde",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "CONFIRMADO",
+      "es_prueba": false,
+      "duracion_secs": 112,
+      "duracion_texto": "1 min 52 s",
+      "resumen": "El agente contactó al usuario para confirmar un pedido de un collar con un dije que proyecta el mensaje \"Te amo\", con presentación premium y dedicatoria personalizada para su esposa. El usuario corrigió el distrito de entrega de Lima a Comas, confirmando que la dirección es en Comas. Además, el usuario proporcionó \"Pamela\" como el nombre para la dedicatoria personalizada.\n\nEl costo total del collar es de 109 soles, y la entrega está programada para el 30 de diciembre entre las 10 AM y las 6 PM, con el motorizado coordinando la hora por WhatsApp. La conversación concluyó con la confirmación de los detalles y el agradecimiento del usuario.",
+      "titulo": "Confirmación Pedido Collar",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.177,
+      "audio_url": "audio/conv_7901mb273kspft3947g29w3s877k.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Aló, sí."
+        },
+        {
+          "segundo": 2,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido del collar A mi esposa para Lima, ¿correcto?"
+        },
+        {
+          "segundo": 9,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 10,
+          "rol": "agente",
+          "texto": "Excelente. Es un collar con un dije que proyecta el mensaje Te amo, con presentación premium para su esposa. Lleva dedicatoria personalizada. ¿Me confirma si los datos de entrega son correctos? La dirección es Manzana B, lote 13, urbanización Los Rosales, la referencia es Manzana B, lote 13, urbanización Los Rosales y el distrito es Lima."
+        },
+        {
+          "segundo": 37,
+          "rol": "cliente",
+          "texto": "Sí, está bien. Distrito Comas, perdón."
+        },
+        {
+          "segundo": 41,
+          "rol": "agente",
+          "texto": "Entiendo, entonces la dirección es Manzana B, lote 13, urbanización Los Rosales, referencia Manzana B, lote 13, urbanización Los Rosales, en el distrito de Comas. ¿Es correcto?"
+        },
+        {
+          "segundo": 58,
+          "rol": "cliente",
+          "texto": "..."
+        },
+        {
+          "segundo": 59,
+          "rol": "agente",
+          "texto": "¿Me confirma si es correcto, por favor?"
+        },
+        {
+          "segundo": 62,
+          "rol": "cliente",
+          "texto": "Sí, como le dije, solo en distritos Comas."
+        },
+        {
+          "segundo": 65,
+          "rol": "agente",
+          "texto": "Perfecto, queda anotado en el distrito de Comas. Como el pedido incluye una dedicatoria personalizada, ¿me indica el nombre o los nombres que desea para la dedicatoria, por favor?"
+        },
+        {
+          "segundo": 80,
+          "rol": "cliente",
+          "texto": "Pamela."
+        },
+        {
+          "segundo": 82,
+          "rol": "agente",
+          "texto": "Entonces sería Pamela, ¿correcto?"
+        },
+        {
+          "segundo": 88,
+          "rol": "cliente",
+          "texto": "Sí, sí."
+        },
+        {
+          "segundo": 90,
+          "rol": "agente",
+          "texto": "El total por el collar es de ciento nueve soles, la entrega es mañana miércoles treinta de diciembre, entre las diez de la mañana y las seis de la tarde, y el motorizado le escribirá por WhatsApp para coordinar la hora. Muchas gracias, David. Que tenga un excelente día."
+        },
+        {
+          "segundo": 109,
+          "rol": "cliente",
+          "texto": "Buenas noches. Gracias."
+        },
+        {
+          "segundo": 111,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 112,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió y esperé más de cinco segundos en silencio.]"
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 2,
+      "courier": "Contraentrega",
+      "categoria": "CONFIRMADO"
+    },
+    {
+      "id": "conv_0801mb2722tqfenrvjd498z66mh3",
+      "fecha_unix": 1798592092,
+      "fecha_iso": "2026-12-29",
+      "fecha_corta": "29/12/2026",
+      "hora_lima": "7:54:52 pm",
+      "fecha_hora_lima": "29/12/2026 7:54:52 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "David",
+      "celular": "+51921241226",
+      "celular_digits": "51921241226",
+      "celular_mask": "+51 921 *** 226",
+      "celular_ult4": "1226",
+      "pedido_id": "46543",
+      "producto": "un collar A mi esposa con proyección Te amo, con dedicatoria personalizada",
+      "monto_num": 109.0,
+      "monto_texto": "S/109",
+      "direccion": "Manzana B, lote 13, urbanización Los Rosales",
+      "fecha_entrega": "mañana miércoles 30 de diciembre, de 10 de la mañana a 6 de la tarde",
+      "ciudad": "Lima",
+      "agencia": "",
+      "tipo_envio": "CONTRAENTREGA",
+      "envio_texto": "Contraentrega · Lima",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 6,
+      "duracion_texto": "6 s",
+      "resumen": "La conversación consiste en un único saludo del agente, iniciando el contacto con un \"¿Aló?\".",
+      "titulo": "Saludo inicial",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0078,
+      "audio_url": "audio/conv_0801mb2722tqfenrvjd498z66mh3.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 1,
+      "courier": "Contraentrega",
+      "categoria": "SIN RESPUESTA"
+    },
     {
       "id": "conv_4501mb270sa4es7t1h8d1vhr1cbe",
       "fecha_unix": 1798592047,
