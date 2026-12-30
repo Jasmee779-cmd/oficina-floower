@@ -1,24 +1,24 @@
 {
-  "generado_lima": "2026-12-29 21:03:52 Lima (UTC-5)",
-  "generado_unix": 1798596232,
+  "generado_lima": "2026-12-29 21:09:57 Lima (UTC-5)",
+  "generado_unix": 1798596597,
   "ultima_llamada": {
-    "id": "conv_1801mb2azm6rf2vry7gnzjgqr4y1",
-    "cliente": "Gladys",
-    "pedido_id": "46514",
-    "fecha_hora_lima": "29/12/2026 9:03:23 pm",
-    "texto": "29/12/2026 9:03:23 pm Lima"
+    "id": "conv_3801mb2babkaftr8f830xf8vxyn5",
+    "cliente": "Raquel",
+    "pedido_id": "46532",
+    "fecha_hora_lima": "29/12/2026 9:09:10 pm",
+    "texto": "29/12/2026 9:09:10 pm Lima"
   },
   "ultima_ronda": {
     "fecha": "29/12/2026",
     "inicio_lima": "8:42:30 pm",
-    "fin_lima": "9:03:23 pm",
-    "llamadas": 27,
-    "texto": "29/12/2026 8:42–9:03 pm Lima · 27 llamadas"
+    "fin_lima": "9:09:10 pm",
+    "llamadas": 30,
+    "texto": "29/12/2026 8:42–9:09 pm Lima · 30 llamadas"
   },
   "conteos": {
-    "llamadas": 3308,
+    "llamadas": 3311,
     "confirmados": 88,
-    "seguimiento": 26,
+    "seguimiento": 27,
     "cola": 24
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
@@ -45,44 +45,44 @@
   },
   "twilio": {
     "numero_salida": "+51 928 416 727",
-    "saldo_usd": 14.52,
-    "saldo_nota": "En vivo desde Twilio · saldo al 29/12/2026 9:03 p. m. Lima",
+    "saldo_usd": 14.03,
+    "saldo_nota": "En vivo desde Twilio · saldo al 29/12/2026 9:09 p. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-29 21:03:07 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2026-12-29 21:09:30 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
     "fecha_referencia_lima": "2026-12-29",
     "hoy": {
-      "total": 112,
-      "conectables": 112,
+      "total": 115,
+      "conectables": 115,
       "confirmadas": 4,
       "reprogramadas": 0,
       "canceladas": 2,
-      "no_contesta": 105,
+      "no_contesta": 107,
       "errores": 0,
-      "tasa_confirmacion_pct": 4,
+      "tasa_confirmacion_pct": 3,
       "monto_confirmado": 476.9
     },
     "semana": {
-      "total": 897,
-      "conectables": 844,
+      "total": 900,
+      "conectables": 847,
       "confirmadas": 28,
       "reprogramadas": 3,
       "canceladas": 16,
-      "no_contesta": 788,
+      "no_contesta": 790,
       "errores": 53,
       "tasa_confirmacion_pct": 3,
       "monto_confirmado": 3091.7
     },
     "total_historico": {
-      "total": 3308,
-      "conectables": 3121,
+      "total": 3311,
+      "conectables": 3124,
       "confirmadas": 184,
       "reprogramadas": 24,
       "canceladas": 44,
-      "no_contesta": 2795,
+      "no_contesta": 2797,
       "errores": 187,
       "tasa_confirmacion_pct": 6,
       "monto_confirmado": 27709.1
@@ -228,22 +228,6 @@
       "_conv": "conv_4001mb2avagaef0r262a8es03xpy"
     },
     {
-      "pedido_id": "46514",
-      "cliente": "Gladys",
-      "celular": "+51964435108",
-      "producto": "dos collares Libro Eterno A mi nieta o nieto",
-      "monto_texto": "S/169.90",
-      "fecha_entrega": "—",
-      "courier": "Shalom",
-      "envio_texto": "Agencia (adelanto) · Huancayo",
-      "ciclo": "D1/X4",
-      "proximo": "D1 · Ronda 5",
-      "ultima_llamada": "29/12/2026 9:03:23 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D1 · Ronda 5",
-      "_conv": "conv_1801mb2azm6rf2vry7gnzjgqr4y1"
-    },
-    {
       "pedido_id": "46515",
       "cliente": "Domingo",
       "celular": "+51986494531",
@@ -354,6 +338,22 @@
       "ultimo_resultado": "NO CONTESTA",
       "estado": "Pendiente · D2 · Ronda 4",
       "_conv": "conv_1801mb264v5ze3p8dn1qbap5vjy5"
+    },
+    {
+      "pedido_id": "46532",
+      "cliente": "Raquel",
+      "celular": "+51966446425",
+      "producto": "un anillo Feng Shui Pixiu de la riqueza",
+      "monto_texto": "S/89",
+      "fecha_entrega": "—",
+      "courier": "Shalom",
+      "envio_texto": "Agencia (adelanto) · Urubamba",
+      "ciclo": "D1/X1",
+      "proximo": "D1 · Ronda 2",
+      "ultima_llamada": "29/12/2026 9:09:10 pm",
+      "ultimo_resultado": "NO CONTESTA",
+      "estado": "Pendiente · D1 · Ronda 2",
+      "_conv": "conv_3801mb2babkaftr8f830xf8vxyn5"
     },
     {
       "pedido_id": "46533",
@@ -486,6 +486,382 @@
   ],
   "llamadas": [
     {
+      "id": "conv_3801mb2babkaftr8f830xf8vxyn5",
+      "fecha_unix": 1798596550,
+      "fecha_iso": "2026-12-29",
+      "fecha_corta": "29/12/2026",
+      "hora_lima": "9:09:10 pm",
+      "fecha_hora_lima": "29/12/2026 9:09:10 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Raquel",
+      "celular": "+51966446425",
+      "celular_digits": "51966446425",
+      "celular_mask": "+51 966 *** 425",
+      "celular_ult4": "6425",
+      "pedido_id": "46532",
+      "producto": "un anillo Feng Shui Pixiu de la riqueza",
+      "monto_num": 89.0,
+      "monto_texto": "S/89",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Urubamba",
+      "agencia": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Urubamba",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 8,
+      "duracion_texto": "8 s",
+      "resumen": "La conversación inicia con el agente llamando al usuario para confirmar un pedido. El pedido es para un anillo Pixiu con destino a Urubamba. Este es el único tema abordado en el fragmento proporcionado.",
+      "titulo": "Confirmación Anillo Pixiu",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0122,
+      "audio_url": "audio/conv_3801mb2babkaftr8f830xf8vxyn5.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 1,
+          "rol": "cliente",
+          "texto": "Aló."
+        },
+        {
+          "segundo": 2,
+          "rol": "agente",
+          "texto": "Hola, le llamo para confirmar su pedido de un anillo Pixiu para Urubamba,..."
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 1,
+      "courier": "Shalom",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
+      "id": "conv_7701mb2b2np8ej581j17wxt6d3k0",
+      "fecha_unix": 1798596302,
+      "fecha_iso": "2026-12-29",
+      "fecha_corta": "29/12/2026",
+      "hora_lima": "9:05:02 pm",
+      "fecha_hora_lima": "29/12/2026 9:05:02 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Gladys",
+      "celular": "+51964435108",
+      "celular_digits": "51964435108",
+      "celular_mask": "+51 964 *** 108",
+      "celular_ult4": "5108",
+      "pedido_id": "46514",
+      "producto": "dos collares Libro Eterno A mi nieta o nieto",
+      "monto_num": 169.9,
+      "monto_texto": "S/169.90",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Huancayo",
+      "agencia": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Huancayo",
+      "acepta_adelanto": null,
+      "resultado": "CONSULTA PENDIENTE",
+      "es_prueba": false,
+      "duracion_secs": 213,
+      "duracion_texto": "3 min 33 s",
+      "resumen": "La agente contactó a Gladys para confirmar un pedido de collares \"Libro Eterno\". Gladys solicitó un tercer collar para su nieto y mencionó no haber recibido los modelos prometidos por WhatsApp. La agente se disculpó y se comprometió a enviar las fotos de los modelos por WhatsApp. Se confirmó el grabado de nombres compuestos (Jorge Rodrigo, Amelia Victoria, Emma Sofía) en los tres collares. Gladys preguntó por el precio total de 254.85 soles y solicitó un descuento por la compra de tres unidades. La agente indicó que consultaría la posibilidad de un descuento y lo comunicaría por WhatsApp.",
+      "titulo": "Pedido Collares Personalizados Descuento",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "end_call tool was called.",
+      "costo_usd": 0.3544,
+      "audio_url": "audio/conv_7701mb2b2np8ej581j17wxt6d3k0.mp3",
+      "transcripcion": [
+        {
+          "segundo": 0,
+          "rol": "agente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 0,
+          "rol": "cliente",
+          "texto": "¿Aló?"
+        },
+        {
+          "segundo": 2,
+          "rol": "agente",
+          "texto": "¿Hola? Le llamo para confirmar su pedido..."
+        },
+        {
+          "segundo": 4,
+          "rol": "cliente",
+          "texto": "Eh, ¿qué quieres?"
+        },
+        {
+          "segundo": 5,
+          "rol": "agente",
+          "texto": "Hola, le saluda..."
+        },
+        {
+          "segundo": 6,
+          "rol": "cliente",
+          "texto": "Ah, dime. Dime, dime."
+        },
+        {
+          "segundo": 10,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar..."
+        },
+        {
+          "segundo": 11,
+          "rol": "cliente",
+          "texto": "Buenas noches."
+        },
+        {
+          "segundo": 13,
+          "rol": "agente",
+          "texto": "Buenas noches. Le llamo para confirmar su..."
+        },
+        {
+          "segundo": 15,
+          "rol": "cliente",
+          "texto": "Sí, sí."
+        },
+        {
+          "segundo": 16,
+          "rol": "agente",
+          "texto": "Le llamo para confirmar su pedido de los dos collares Libro Eterno, ¿correcto?"
+        },
+        {
+          "segundo": 24,
+          "rol": "cliente",
+          "texto": "Sí, está-- señorita, le mandé preguntar si había para nieto, para varoncito también. Quiero para dos nietas y un nieto."
+        },
+        {
+          "segundo": 36,
+          "rol": "agente",
+          "texto": "Entiendo, Gladys. Le..."
+        },
+        {
+          "segundo": 37,
+          "rol": "cliente",
+          "texto": "Sí."
+        },
+        {
+          "segundo": 40,
+          "rol": "agente",
+          "texto": "Entiendo,..."
+        },
+        {
+          "segundo": 40,
+          "rol": "cliente",
+          "texto": "Y me dijeron que al WhatsApp me iban a mandar el modelo de-- para el, el-- la medallita para el varoncito. Me man-- la señorita, cuando me llamó, me dijo de que le voy a mandar al WhatsApp. He estado buscando en el WhatsApp, no, no me enviaron nada."
+        },
+        {
+          "segundo": 57,
+          "rol": "agente",
+          "texto": "Le ofrezco una disculpa por la demora, Gladys. Con mucho gusto le enviaremos las fotos por WhatsApp para que pueda confirmar los modelos para sus nietas y su nieto, así que esté atenta a su WhatsApp en un momento. Que tenga un excelente día."
+        },
+        {
+          "segundo": 72,
+          "rol": "cliente",
+          "texto": "Y le pregunto, disculpe, ¿le ponen también el-- las iniciales del nombre de los bebés?"
+        },
+        {
+          "segundo": 79,
+          "rol": "agente",
+          "texto": "Sobre el grabado, le comento que podemos realizar la personalización con el nombre de corrido, de preferencia un nombre, para que quede perfecto en el collar. Dígame, ¿qué nombre le gustaría grabar para cada uno de ellos?"
+        },
+        {
+          "segundo": 93,
+          "rol": "cliente",
+          "texto": "Es que el problema, tienen el nombre, este, compuesto. Por ejemplo, el varoncito es Jorge Rodrigo, la otra bebé es Amelia Victoria, la otra es Emma Sofía. Entonces, ¿cómo haría?"
+        },
+        {
+          "segundo": 108,
+          "rol": "agente",
+          "texto": "Entiendo perfectamente, Gladys. Como son nombres compuestos, podemos grabarlos de corrido para que queden muy bien en los collares. Por favor, confírmeme si los nombres serían Jorge Rodrigo, Amelia Victoria y Emma Sofía, ¿es correcto?"
+        },
+        {
+          "segundo": 123,
+          "rol": "cliente",
+          "texto": "Sí, perfecto."
+        },
+        {
+          "segundo": 126,
+          "rol": "agente",
+          "texto": "Excelente. Entonces, para confirmar, el pedido es por los tres collares Libro Eterno con los nombres..."
+        },
+        {
+          "segundo": 132,
+          "rol": "cliente",
+          "texto": "Sí, sí."
+        },
+        {
+          "segundo": 134,
+          "rol": "agente",
+          "texto": "Perfecto, Gladys. Entonces..."
+        },
+        {
+          "segundo": 136,
+          "rol": "cliente",
+          "texto": "Jorge Rodrigo."
+        },
+        {
+          "segundo": 137,
+          "rol": "agente",
+          "texto": "Entendido, queda anotado el nombre de Jorge Rodrigo para uno de los collares. ¿Me confirma los nombres para los otros dos collares, por favor?"
+        },
+        {
+          "segundo": 148,
+          "rol": "cliente",
+          "texto": "En el WhatsApp le envío eso. Este, Ema Sofía y Amelia Victoria."
+        },
+        {
+          "segundo": 155,
+          "rol": "agente",
+          "texto": "Está bien, Gladys. Quedan anotados los nombres de Amelia Victoria y Emma Sofía para los otros dos collares. Le enviaremos los detalles por WhatsApp para que pueda confirmar todo, incluyendo las fotos que..."
+        },
+        {
+          "segundo": 168,
+          "rol": "cliente",
+          "texto": "Dios."
+        },
+        {
+          "segundo": 170,
+          "rol": "agente",
+          "texto": "Le agradezco mucho por..."
+        },
+        {
+          "segundo": 170,
+          "rol": "cliente",
+          "texto": "Sí, le pregunto, los tres, los tres collares, ¿cuánto me sale?"
+        },
+        {
+          "segundo": 175,
+          "rol": "agente",
+          "texto": "El monto total por los tres collares es de doscientos cincuenta y cuatro soles con ochenta y cinco céntimos, ya que cada unidad tiene un precio de ochenta y cuatro soles con noventa y cinco céntimos. Le enviaremos toda la información..."
+        },
+        {
+          "segundo": 188,
+          "rol": "cliente",
+          "texto": "Que no hay."
+        },
+        {
+          "segundo": 190,
+          "rol": "agente",
+          "texto": "Entiendo,..."
+        },
+        {
+          "segundo": 190,
+          "rol": "cliente",
+          "texto": "¿Y no hay descuento por comprar tres collares?"
+        },
+        {
+          "segundo": 194,
+          "rol": "agente",
+          "texto": "Déjeme consultar con la tienda si le podemos dejar un precio aún más bajo por llevar los tres collares. Le escribiré por WhatsApp en un momento para darle seguimiento a su pedido y confirmarle si es posible..."
+        },
+        {
+          "segundo": 200,
+          "rol": "cliente",
+          "texto": "Claro."
+        },
+        {
+          "segundo": 200,
+          "rol": "cliente",
+          "texto": "Claro. Gracias."
+        },
+        {
+          "segundo": 208,
+          "rol": "agente",
+          "texto": "Muchas gracias, Gladys. Que tenga un excelente día."
+        },
+        {
+          "segundo": 211,
+          "rol": "cliente",
+          "texto": "Gracias."
+        },
+        {
+          "segundo": 212,
+          "rol": "sistema",
+          "texto": "[herramienta: end_call]"
+        },
+        {
+          "segundo": 212,
+          "rol": "sistema",
+          "texto": "[end_call: El cliente se despidió y han pasado más de cinco segundos de silencio.]"
+        }
+      ],
+      "ciclo_dia": 1,
+      "ciclo_x": 6,
+      "courier": "Shalom",
+      "categoria": "CONSULTA PENDIENTE"
+    },
+    {
+      "id": "conv_1401mb2b0zw7ebhaerw73eg1pxzp",
+      "fecha_unix": 1798596245,
+      "fecha_iso": "2026-12-29",
+      "fecha_corta": "29/12/2026",
+      "hora_lima": "9:04:05 pm",
+      "fecha_hora_lima": "29/12/2026 9:04:05 pm",
+      "canal": "Teléfono Twilio",
+      "source": "twilio",
+      "cliente": "Gladys",
+      "celular": "+51964435108",
+      "celular_digits": "51964435108",
+      "celular_mask": "+51 964 *** 108",
+      "celular_ult4": "5108",
+      "pedido_id": "46514",
+      "producto": "dos collares Libro Eterno A mi nieta o nieto",
+      "monto_num": 169.9,
+      "monto_texto": "S/169.90",
+      "direccion": "—",
+      "fecha_entrega": "—",
+      "ciudad": "Huancayo",
+      "agencia": "",
+      "tipo_envio": "AGENCIA_ADELANTO",
+      "envio_texto": "Agencia (adelanto) · Huancayo",
+      "acepta_adelanto": null,
+      "resultado": "NO CONTESTA",
+      "es_prueba": false,
+      "duracion_secs": 25,
+      "duracion_texto": "25 s",
+      "resumen": "Sin transcripción ni audio útil (llamada no conectada o sin respuesta).",
+      "titulo": "Llamada de confirmación",
+      "es_recordatorio": false,
+      "resultado_recordatorio": null,
+      "nuevo_monto_adelanto": null,
+      "nuevo_monto_texto": "",
+      "fecha_adelanto_prometida": null,
+      "nota": "",
+      "nueva_fecha": null,
+      "motivo_cancelacion": null,
+      "terminacion": "Call ended by remote party",
+      "costo_usd": 0.0334,
+      "audio_url": null,
+      "transcripcion": [],
+      "ciclo_dia": 1,
+      "ciclo_x": 5,
+      "courier": "Shalom",
+      "categoria": "SIN RESPUESTA"
+    },
+    {
       "id": "conv_1801mb2azm6rf2vry7gnzjgqr4y1",
       "fecha_unix": 1798596203,
       "fecha_iso": "2026-12-29",
@@ -514,8 +890,8 @@
       "es_prueba": false,
       "duracion_secs": 4,
       "duracion_texto": "4 s",
-      "resumen": "Call ended by remote party",
-      "titulo": "Llamada de confirmación",
+      "resumen": "La conversación consistió en saludos iniciales entre el agente y el usuario, sin que se abordara ningún tema específico más allá del establecimiento de contacto.",
+      "titulo": "Saludos iniciales",
       "es_recordatorio": false,
       "resultado_recordatorio": null,
       "nuevo_monto_adelanto": null,
