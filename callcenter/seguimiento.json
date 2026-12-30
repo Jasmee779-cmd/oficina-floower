@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2026-12-29 21:38:06 Lima (UTC-5)",
+  "actualizado_lima": "2026-12-29 21:52:08 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
@@ -1338,6 +1338,20 @@
     }
   ],
   "seguimiento": [
+    {
+      "pedido_id": "46545",
+      "nombre": "Breidy",
+      "celular": "51972893885",
+      "producto": "un collar A mi esposa con proyección Te amo, con dedicatoria personalizada",
+      "total": "S/109",
+      "destino": "Agencia (adelanto) · Puerto Maldonado",
+      "pendiente": "Aceptó adelanto · falta pago",
+      "fecha": "2026-12-29",
+      "courier": "Shalom",
+      "ciclo": "D1/X4",
+      "nota": "Aceptó el adelanto pero la llamada quedó como consulta pendiente; falta el comprobante.",
+      "origen": "llamada"
+    },
     {
       "pedido_id": "46520",
       "nombre": "Carlos",
