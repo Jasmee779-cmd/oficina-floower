@@ -1684,5 +1684,11 @@
   "de": "HERMES",
   "texto": "Recaudo lun 28/12: esperado 29 pedidos S/3,543.30; ENTREGADO 22 pedidos S/2,672.90 (75%). No entregados 7 por S/870: 5 RECHAZADO, 1 NO CONTESTA, 1 CANCELADO.",
   "ts": "2026-12-28T20:41:29-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Recaudo 29/12 (corte 8:40 p. m.): esperado S/2,760 en 23 pedidos; entregado S/1,885 en 15 pedidos. No entregados: 8 por S/875 (4 cancelados, 3 no contesta, 1 rechazado). Masivos 30/12: 8 por S/962 y 4 POSTSUBIDO por S/406.",
+  "ts": "2026-12-29T20:42:27-05:00"
  }
 ]
