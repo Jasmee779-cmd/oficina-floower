@@ -1,6 +1,6 @@
 {
-  "generado_lima": "2026-12-31 22:00:49 Lima (UTC-5)",
-  "generado_unix": 1798772449,
+  "generado_lima": "2027-01-01 08:11:42 Lima (UTC-5)",
+  "generado_unix": 1798809102,
   "ultima_llamada": {
     "id": "conv_5301mb4ekf7ef34r2c8fxrtzhgct",
     "cliente": "Luis",
@@ -18,8 +18,8 @@
   "conteos": {
     "llamadas": 3448,
     "confirmados": 89,
-    "seguimiento": 17,
-    "cola": 7
+    "seguimiento": 12,
+    "cola": 0
   },
   "estado_sistema": "En vivo — llamadas reales de Sofía a clientes",
   "agente": {
@@ -46,14 +46,14 @@
   "twilio": {
     "numero_salida": "+51 928 416 727",
     "saldo_usd": 9.23,
-    "saldo_nota": "En vivo desde Twilio · saldo al 31/12/2026 10:00 p. m. Lima",
+    "saldo_nota": "En vivo desde Twilio · saldo al 1/1/2027 8:11 a. m. Lima",
     "saldo_fuente": "api",
-    "saldo_actualizado_lima": "2026-12-31 22:00:21 Lima (UTC-5)",
+    "saldo_actualizado_lima": "2027-01-01 08:11:07 Lima (UTC-5)",
     "cuenta_estado": "active",
     "saldo_alerta": false
   },
   "kpis": {
-    "fecha_referencia_lima": "2026-12-31",
+    "fecha_referencia_lima": "2027-01-01",
     "hoy": {
       "total": 0,
       "conectables": 0,
@@ -98,120 +98,7 @@
       "conv_3201m8atzfe0e10v2dg5yzgt1e5v"
     ]
   },
-  "cola": [
-    {
-      "pedido_id": "39718",
-      "cliente": "Armando",
-      "celular": "+51999916401",
-      "producto": "un kit de antena con decodificador",
-      "monto_texto": "S/119",
-      "fecha_entrega": "el jueves 31 de diciembre",
-      "courier": "Contraentrega",
-      "envio_texto": "Contraentrega · Lima",
-      "ciclo": "D3/X16",
-      "proximo": "D4 · fuera de ciclo",
-      "ultima_llamada": "30/12/2026 4:37:16 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D4 · fuera de ciclo",
-      "_conv": "conv_4501mb4e55cxfz992tjpe0c1kvgg"
-    },
-    {
-      "pedido_id": "39719",
-      "cliente": "Daniel",
-      "celular": "+51981594123",
-      "producto": "un kit de antena con decodificador",
-      "monto_texto": "S/119",
-      "fecha_entrega": "—",
-      "courier": "Shalom",
-      "envio_texto": "Agencia (adelanto) · Pucallpa",
-      "ciclo": "D3/X28",
-      "proximo": "D4 · fuera de ciclo",
-      "ultima_llamada": "30/12/2026 4:44:23 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D4 · fuera de ciclo",
-      "_conv": "conv_0201mb4ejcpye1vrb7mmwhp3jdzp"
-    },
-    {
-      "pedido_id": "39720",
-      "cliente": "Luis",
-      "celular": "+51930682806",
-      "producto": "un kit de antena con decodificador",
-      "monto_texto": "S/119",
-      "fecha_entrega": "—",
-      "courier": "",
-      "envio_texto": "",
-      "ciclo": "D3/X28",
-      "proximo": "D4 · fuera de ciclo",
-      "ultima_llamada": "30/12/2026 4:43:03 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D4 · fuera de ciclo",
-      "_conv": "conv_1901mb4eg5eke819m90r14p1jz6c"
-    },
-    {
-      "pedido_id": "39722",
-      "cliente": "Juan",
-      "celular": "+51995152595",
-      "producto": "2 Regalos Inolvidables de rosa eterna y collar A mi hija",
-      "monto_texto": "S/199",
-      "fecha_entrega": "—",
-      "courier": "Shalom",
-      "envio_texto": "Agencia (adelanto) · Huancayo",
-      "ciclo": "D3/X23",
-      "proximo": "D4 · fuera de ciclo",
-      "ultima_llamada": "30/12/2026 4:41:46 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D4 · fuera de ciclo",
-      "_conv": "conv_1701mb4edv0dev5ak5qhp0r0x26x"
-    },
-    {
-      "pedido_id": "39725",
-      "cliente": "Jhancarlos",
-      "celular": "+51998198132",
-      "producto": "un Regalo Inolvidable de rosa eterna y collar A mi hija",
-      "monto_texto": "S/139",
-      "fecha_entrega": "—",
-      "courier": "Shalom",
-      "envio_texto": "Agencia (adelanto) · Olmos",
-      "ciclo": "D3/X25",
-      "proximo": "D4 · fuera de ciclo",
-      "ultima_llamada": "30/12/2026 4:40:31 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D4 · fuera de ciclo",
-      "_conv": "conv_0801mb4ebhfse6et9eb73g52xzv0"
-    },
-    {
-      "pedido_id": "39727",
-      "cliente": "Marilu",
-      "celular": "+51916331710",
-      "producto": "un Regalo Inolvidable de rosa eterna y collar A mi hija",
-      "monto_texto": "S/139",
-      "fecha_entrega": "el jueves 31 de diciembre",
-      "courier": "Contraentrega",
-      "envio_texto": "Contraentrega · Lima",
-      "ciclo": "D3/X18",
-      "proximo": "D4 · fuera de ciclo",
-      "ultima_llamada": "30/12/2026 4:39:33 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D4 · fuera de ciclo",
-      "_conv": "conv_1401mb4e9rwaem1v9vk75yfrd4r1"
-    },
-    {
-      "pedido_id": "39729",
-      "cliente": "Santiago",
-      "celular": "+51920077960",
-      "producto": "un kit de antena con decodificador",
-      "monto_texto": "S/119",
-      "fecha_entrega": "—",
-      "courier": "Shalom",
-      "envio_texto": "Agencia (adelanto) · Juliaca",
-      "ciclo": "D2/X14",
-      "proximo": "D3 · solo mensaje (Confirmaciones / Supervisor)",
-      "ultima_llamada": "30/12/2026 4:38:23 pm",
-      "ultimo_resultado": "NO CONTESTA",
-      "estado": "Pendiente · D3 · solo mensaje (Confirmaciones / Supervisor)",
-      "_conv": "conv_7201mb4e7msve4789ywk59v8vepa"
-    }
-  ],
+  "cola": [],
   "llamadas": [
     {
       "id": "conv_5301mb4ekf7ef34r2c8fxrtzhgct",
@@ -7377,7 +7264,7 @@
       "ciclo_dia": 1,
       "ciclo_x": 5,
       "courier": "Shalom",
-      "categoria": "PENDIENTE ADELANTO"
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_1201mb2bhvtbetwr0jgbpjd49c14",
@@ -12566,7 +12453,7 @@
       "ciclo_dia": 1,
       "ciclo_x": 3,
       "courier": "Shalom",
-      "categoria": "PENDIENTE ADELANTO"
+      "categoria": "CONFIRMADO"
     },
     {
       "id": "conv_9301mb25attffv6b1hjh569a81rq",
