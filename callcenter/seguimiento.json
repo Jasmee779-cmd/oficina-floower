@@ -1,5 +1,5 @@
 {
-  "actualizado_lima": "2027-01-01 16:45:42 Lima (UTC-5)",
+  "actualizado_lima": "2027-01-01 17:03:14 Lima (UTC-5)",
   "notas": "Generado por sync.py: Confirmados = contraentrega confirmada por Sofía + envíos con adelanto validado (estado-manual.json). Seguimiento = aceptó adelanto/consulta pendiente sin pago validado. Un cliente confirmado o cancelado no aparece en Seguimiento.",
   "confirmados": [
     {
