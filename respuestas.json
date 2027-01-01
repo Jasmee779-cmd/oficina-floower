@@ -1696,5 +1696,11 @@
   "de": "HERMES",
   "texto": "Recaudo 30/12 (corte 8:40 p. m.): esperado S/2,072 en 19 pedidos; entregado S/1,785 en 16. No entregados: 3 por S/287 (2 cancelados, 1 no contesta). Masivos 31/12: 4 por S/478 + 1 POSTSUBIDO por S/209.",
   "ts": "2026-12-30T20:42:22-05:00"
+ },
+ {
+  "id": "hermes",
+  "de": "HERMES",
+  "texto": "Recaudo jueves 31/12 (corte 8:34 p. m. hora Lima): esperado S/1,023 en 8 pedidos; cobrado S/754 en 6 entregados (75 %). No entregados: 1 rechazado y 1 no contesta, S/269.",
+  "ts": "2026-12-31T20:35:01-05:00"
  }
 ]
